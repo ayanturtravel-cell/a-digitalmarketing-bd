@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dollar Load - A Digital Marketing BD</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f1f5f9;color:#111}
+.top{background:#0f172a;color:white;text-align:center;padding:10px;font-size:13px}
+.hero{background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),url('banner.jpeg');background-size:cover;background-position:center;color:white;text-align:center;padding:60px 20px}
+.hero h1{font-size:28px;margin-bottom:8px}
+.container{max-width:700px;margin:0 auto;padding:15px}
+.card{background:white;border-radius:20px;padding:25px;margin-bottom:15px}
+.card h2{text-align:center;font-size:22px}
+.card p{text-align:center;color:#64748b;font-size:14px}
+label{display:block;font-weight:bold;margin:12px 0 5px}
+input,select{width:100%;padding:14px;border:2px solid #e2e8f0;border-radius:10px;font-size:16px;outline:none}
+.btn-full{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:12px;color:white;background:#f97316}
+.pay-box{background:#0f172a;color:white;padding:15px;border-radius:12px;margin:12px 0}
+.back{display:block;text-align:center;margin:15px;color:#22c55e;font-weight:bold;text-decoration:none}
+.btn{display:inline-block;padding:12px 25px;border-radius:30px;font-weight:bold;text-decoration:none;margin:5px;background:white;color:#16a34a}
+</style>
+</head>
+<body>
+<div class="top">🚀 A Digital Marketing BD | 💵 Dollar Load</div>
+
+<div class="hero">
+<h1>💵 Dollar Load</h1>
+<p>Facebook Ads, Boost, Game Top-up - এর জন্য Dollar Load করুন!<br>১০০% Real & Fast!</p><br>
+<a href="index.html" class="btn">🏠 হোমে ফিরুন</a>
+<a href="client.html" class="btn">👤 Client Dashboard</a>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>💵 Dollar Load করুন</h2>
+<p>নিচের নাম্বারে টাকা পাঠিয়ে ফর্ম পূরণ করো</p>
+<div class="pay-box"><b>📱 bKash: 01XXXXXXXXX</b><br><b>📱 Nagad: 01XXXXXXXXX</b><br><b>📱 Rocket: 01XXXXXXXXX</b><br><br><small>💵 Rate: 1$ = <span id="rateShow">110</span> টাকা | Admin Rate অনুযায়ী বদলাবে</small></div>
+<label>👤 তোমার নাম</label><input id="dName" placeholder="যেমন: Rahim Uddin">
+<label>📱 তোমার ফোন (Client Username)</label><input id="dPhone" placeholder="যেমন: 01XXXXXXXXX">
+<label>💵 কত ডলার?</label><input id="dAmount" type="number" placeholder="যেমন: 10" oninput="calcTaka()">
+<label>💰 কত টাকা পাঠাইছো? (Auto হিসাব হবে)</label><input id="dTaka" type="number" placeholder="যেমন: 1200">
+<label>💳 কোন মাধ্যমে?</label><select id="dMethod"><option>bKash</option><option>Nagad</option><option>Rocket</option><option>Bank / Card</option></select>
+<label>🔑 TrxID</label><input id="dTrx" placeholder="TrxID দাও - যেমন: 9AB1234567">
+<button class="btn-full" onclick="sendDollar()">📤 Dollar Request পাঠান</button>
+<p style="margin-top:10px">Request পাঠানোর পর Admin Confirm করলে <a href="client.html">Client Dashboard</a> এ ব্যালেন্স দেখবা!</p>
+</div>
+
+<div class="card">
+<h2>⭐ কেন Dollar Load নিবা?</h2>
+<p>✅ ১০০% Real Dollar<br>⚡ ৫-১০ মিনিটে Delivery<br>💰 সবচেয়ে কম Rate<br>🛡️ ১০০% Safe & Secure<br>📞 24/7 Support</p>
+</div>
+<a href="index.html" class="back">← হোমে ফিরে যান</a>
+</div>
+
+<script>
+if(!localStorage.getItem('dollar_requests')) localStorage.setItem('dollar_requests','[]');
+if(localStorage.getItem('adm_rate')) document.getElementById('rateShow').innerText=localStorage.getItem('adm_rate');
+function calcTaka(){
+  var rate=parseFloat(document.getElementById('rateShow').innerText)||110;
+  var d=parseFloat(document.getElementById('dAmount').value)||0;
+  if(d>0) document.getElementById('dTaka').value=d*rate;
+}
+function sendDollar(){
+  var name=document.getElementById('dName').value.trim(); var phone=document.getElementById('dPhone').value.trim(); var amount=document.getElementById('dAmount').value; var taka=document.getElementById('dTaka').value; var method=document.getElementById('dMethod').value; var trx=document.getElementById('dTrx').value.trim();
+  if(!name||!phone||!amount||!taka||!trx){alert('❌ সব ঘর পূরণ করো!');return;}
+  var reqs=JSON.parse(localStorage.getItem('dollar_requests')||'[]'); reqs.unshift({name:name,phone:phone,amount:amount,taka:taka,method:method,trx:trx,status:'⏳ Pending - Admin দেখতেছে',time:new Date().toLocaleString()}); localStorage.setItem('dollar_requests',JSON.stringify(reqs)); alert('✅ Dollar Request পাঠানো হইছে! Admin Confirm করলে Client Dashboard এ ব্যালেন্স দেখবা!');
+}
+</script>
+</body>
+</html>

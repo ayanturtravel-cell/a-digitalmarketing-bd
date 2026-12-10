@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Services - A Digital Marketing BD</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f1f5f9;color:#111}
+.top{background:#0f172a;color:white;text-align:center;padding:10px;font-size:13px}
+.hero{background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),url('banner.jpeg');background-size:cover;background-position:center;color:white;text-align:center;padding:60px 20px}
+.hero h1{font-size:28px;margin-bottom:8px}
+.container{max-width:700px;margin:0 auto;padding:15px}
+.card{background:white;border-radius:20px;padding:25px;margin-bottom:15px}
+.card h2{text-align:center;font-size:22px}
+.card p{text-align:center;color:#64748b;font-size:14px}
+label{display:block;font-weight:bold;margin:12px 0 5px}
+input,select{width:100%;padding:14px;border:2px solid #e2e8f0;border-radius:10px;font-size:16px;outline:none}
+.btn-full{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:12px;color:white;background:#ff0000}
+.service{background:#f8fafc;border:2px solid #e2e8f0;border-radius:15px;padding:15px;margin-top:12px;display:flex;justify-content:space-between;align-items:center}
+.service b{font-size:16px}.service span{color:#64748b;font-size:13px}
+.service button{padding:10px 18px;border:none;border-radius:20px;background:#ff0000;color:white;font-weight:bold;cursor:pointer}
+.back{display:block;text-align:center;margin:15px;color:#22c55e;font-weight:bold;text-decoration:none}
+.btn{display:inline-block;padding:12px 25px;border-radius:30px;font-weight:bold;text-decoration:none;margin:5px;background:white;color:#16a34a}
+</style>
+</head>
+<body>
+<div class="top">🚀 A Digital Marketing BD | ▶️ YouTube Services</div>
+
+<div class="hero">
+<h1>▶️ YouTube Services</h1>
+<p>Subscribers, Watch Time, Views - Monetization পর্যন্ত!<br>১০০% Real & Safe!</p><br>
+<a href="index.html" class="btn">🏠 হোমে ফিরুন</a>
+<a href="client.html" class="btn">👤 Client Dashboard</a>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>▶️ YouTube সার্ভিস</h2>
+<p>যেকোনো সার্ভিসে ক্লিক করে অর্ডার করো</p>
+<div class="service"><div><b>👥 YouTube Subscribers</b><br><span>1000 = 1200 টাকা | Real</span></div><button onclick="sel('YouTube Subscribers')">Order</button></div>
+<div class="service"><div><b>👀 YouTube Views</b><br><span>10000 = 800 টাকা | Real</span></div><button onclick="sel('YouTube Views')">Order</button></div>
+<div class="service"><div><b>⏰ YouTube Watch Time - 4000 Hours</b><br><span>Monetization Package | 8000 টাকা</span></div><button onclick="sel('YouTube Watch Time')">Order</button></div>
+<div class="service"><div><b>👍 YouTube Likes</b><br><span>1000 = 400 টাকা</span></div><button onclick="sel('YouTube Likes')">Order</button></div>
+<div class="service"><div><b>💬 YouTube Comments</b><br><span>100 = 500 টাকা | Real</span></div><button onclick="sel('YouTube Comments')">Order</button></div>
+<div class="service"><div><b>✅ YouTube Monetization Full Package</b><br><span>1000 Subs + 4000 Hours | 9000 টাকা</span></div><button onclick="sel('YouTube Monetization Package')">Order</button></div>
+<div class="service"><div><b>🎬 YouTube Shorts Views</b><br><span>10000 = 500 টাকা | Fast</span></div><button onclick="sel('YouTube Shorts Views')">Order</button></div>
+</div>
+
+<div class="card" id="order">
+<h2>🛒 অর্ডার করুন</h2>
+<label>▶️ সার্ভিস</label><select id="oService"><option>YouTube Subscribers</option><option>YouTube Views</option><option>YouTube Watch Time</option><option>YouTube Likes</option><option>YouTube Comments</option><option>YouTube Monetization Package</option><option>YouTube Shorts Views</option></select>
+<label>👤 তোমার নাম</label><input id="oName" placeholder="যেমন: Rahim Uddin">
+<label>📱 ফোন (Client Username)</label><input id="oPhone" placeholder="01XXXXXXXXX">
+<label>🔢 পরিমাণ</label><input id="oAmount" type="number" placeholder="যেমন: 1000">
+<label>🔗 YouTube লিংক</label><input id="oLink" placeholder="https://youtube.com/...">
+<button class="btn-full" onclick="placeOrder()">✅ অর্ডার করুন</button>
+<p style="margin-top:10px">অর্ডার করার পর Admin Confirm করবে। <a href="client.html">Client Dashboard</a> এ Status দেখতে পারবা!</p>
+</div>
+
+<div class="card">
+<h2>⭐ কেন YouTube সার্ভিস নিবা?</h2>
+<p>✅ ১০০% Real Subscribers<br>⚡ Monetization পর্যন্ত Full Support<br>💰 সবচেয়ে কম দাম<br>🛡️ ১০০% Safe - Channel Safe থাকবে!</p>
+</div>
+<a href="index.html" class="back">← হোমে ফিরে যান</a>
+</div>
+
+<script>
+if(!localStorage.getItem('adm_orders')) localStorage.setItem('adm_orders','[]');
+function sel(n){document.getElementById('oService').value=n;document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+function placeOrder(){
+  var s=document.getElementById('oService').value; var n=document.getElementById('oName').value.trim(); var p=document.getElementById('oPhone').value.trim(); var a=document.getElementById('oAmount').value; var l=document.getElementById('oLink').value.trim();
+  if(!n||!p||!a||!l){alert('❌ সব ঘর পূরণ করো!');return;}
+  var o=JSON.parse(localStorage.getItem('adm_orders')||'[]'); o.push({name:n,client:p,service:s,amount:a,link:l,status:'⏳ Pending'}); localStorage.setItem('adm_orders',JSON.stringify(o)); alert('✅ অর্ডার পাঠানো হইছে!');
+}
+</script>
+</body>
+</html>

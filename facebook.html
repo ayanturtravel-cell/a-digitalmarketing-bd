@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Facebook Services - A Digital Marketing BD</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f1f5f9;color:#111}
+.top{background:#0f172a;color:white;text-align:center;padding:12px;font-size:13px}
+.hero{background:linear-gradient(rgba(0,0,0,0.88),rgba(0,0,0,0.88)),url('banner.jpeg');background-size:cover;background-position:center;color:white;text-align:center;padding:60px 20px}
+.hero h1{font-size:28px;margin-bottom:10px;text-shadow:3px 3px 6px #000}
+.hero p{font-size:15px;line-height:1.7;text-shadow:2px 2px 4px #000}
+.container{max-width:700px;margin:0 auto;padding:15px}
+.card{background:white;border-radius:20px;padding:25px;margin-bottom:15px}
+.card h2{text-align:center;font-size:22px}
+.card p{text-align:center;color:#64748b;font-size:14px}
+label{display:block;font-weight:bold;margin:12px 0 5px}
+input,select{width:100%;padding:14px;border:2px solid #e2e8f0;border-radius:10px;font-size:16px;outline:none}
+.btn-full{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:12px;color:white;background:#1877F2}
+.service{background:#f8fafc;border:2px solid #e2e8f0;border-radius:15px;padding:15px;margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.service b{font-size:16px}
+.service span{color:#64748b;font-size:13px}
+.service button{padding:10px 18px;border:none;border-radius:20px;background:#1877F2;color:white;font-weight:bold;cursor:pointer;white-space:nowrap}
+.back{display:block;text-align:center;margin:15px;color:#22c55e;font-weight:bold;text-decoration:none}
+.btn{display:inline-block;padding:12px 25px;border-radius:30px;font-weight:bold;text-decoration:none;margin:5px;background:white;color:#16a34a;cursor:pointer;border:none}
+.logo{width:38px;vertical-align:middle;background:white;padding:3px;border-radius:8px}
+.logo-sm{width:22px;vertical-align:middle;background:white;padding:2px;border-radius:5px}
+.badge{display:inline-block;background:#22c55e;color:white;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold;margin:2px}
+</style>
+</head>
+<body>
+<div class="top">🚀 A Digital Marketing BD | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Facebook Services</div>
+
+<!-- LANGUAGE -->
+<div style="background:white;text-align:center;padding:12px">
+<label style="font-weight:bold;display:inline">🌍 Language : </label>
+<select id="langSelect" style="padding:10px 15px;border-radius:20px;border:2px solid #1877F2;font-weight:bold;font-size:16px;width:200px">
+<option value="bn">🇧🇩 বাংলা</option>
+<option value="en">🇺🇸 English</option>
+</select>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<h1 id="heroTitle"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo"> ফেসবুক সার্ভিস</h1>
+<p id="heroSub">ফলোয়ার্স, লাইকস, ভিউস, অ্যাডস - সব কিছু!<br>১০০% রিয়েল ও নিরাপদ!</p><br>
+<div><span class="badge" id="b1">✅ ১০০% রিয়েল</span><span class="badge" id="b2">⚡ দ্রুত ডেলিভারি</span><span class="badge" id="b3">💰 কম দাম</span></div><br><br>
+<button class="btn" onclick="window.location.href='index.html'" id="btnHome">🏠 হোমে ফিরুন</button>
+<button class="btn" onclick="window.location.href='client.html'" id="btnClient">👤 ক্লায়েন্ট ড্যাশবোর্ড</button>
+</div>
+
+<div class="container">
+<div class="card">
+<h2 id="serviceTitle"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo"> ফেসবুক সার্ভিস</h2>
+<p id="serviceSub">যেকোনো সার্ভিসে ক্লিক করে অর্ডার করো</p>
+
+<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Facebook Followers</b><br><span>1000 = 350 টাকা | Real</span></div><button onclick="sel('Facebook Followers')" class="ordBtn">Order</button></div>
+<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Page Likes</b><br><span>1000 = 300 টাকা</span></div><button onclick="sel('Facebook Page Likes')" class="ordBtn">Order</button></div>
+<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Post Likes</b><br><span>1000 = 250 টাকা</span></div><button onclick="sel('Facebook Post Likes')" class="ordBtn">Order</button></div>
+<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Video Views</b><br><span>10000 = 300 টাকা</span></div><button onclick="sel('Facebook Video Views')" class="ordBtn">Order</button></div>
+<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Comments</b><br><span>100 = 400 টাকা</span></div><button onclick="sel('Facebook Comments')" class="ordBtn">Order</button></div>
+<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Facebook Ads / Boost</b><br><span>Boost / Ads Campaign</span></div><button onclick="sel('Facebook Ads')" class="ordBtn">Order</button></div>
+<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Page Monetization</b><br><span>Full Setup</span></div><button onclick="sel('Facebook Page Monetization')" class="ordBtn">Order</button></div>
+</div>
+
+<div class="card" id="order">
+<h2 id="orderTitle">🛒 অর্ডার করুন</h2>
+<label id="l1">🛒 সার্ভিস</label>
+<select id="oService"><option>Facebook Followers</option><option>Facebook Page Likes</option><option>Facebook Post Likes</option><option>Facebook Video Views</option><option>Facebook Comments</option><option>Facebook Ads</option><option>Facebook Page Monetization</option></select>
+<label id="l2">👤 তোমার নাম</label><input id="oName" placeholder="তোমার নাম">
+<label id="l3">📱 ফোন (Client Username)</label><input id="oPhone" placeholder="01XXXXXXXXX">
+<label id="l4">🔢 পরিমাণ</label><input id="oAmount" type="number" placeholder="1000">
+<label id="l5">🔗 Facebook লিংক</label><input id="oLink" placeholder="https://facebook.com/...">
+<button class="btn-full" onclick="placeOrder()" id="orderBtn">✅ অর্ডার করুন</button>
+<p style="margin-top:10px" id="orderNote">অর্ডার করার পর Admin Confirm করবে। <a href="client.html">Client Dashboard</a> এ Status দেখতে পারবা!</p>
+</div>
+
+<div class="card">
+<h2 id="whyTitle">⭐ কেন ফেসবুক সার্ভিস নিবা?</h2>
+<p id="whySub">✅ ১০০% রিয়েল ফলোয়ার্স<br>⚡ সুপার ফাস্ট ডেলিভারি<br>💰 সবচেয়ে কম দাম<br>🛡️ ১০০% নিরাপদ - Password লাগে না!</p>
+</div>
+<a href="index.html" class="back" id="backLink">← হোমে ফিরে যান</a>
+</div>
+
+<script>
+function sel(n){ document.getElementById('oService').value=n; document.getElementById('order').scrollIntoView({behavior:'smooth'}); }
+function placeOrder(){
+  var s=document.getElementById('oService').value; var n=document.getElementById('oName').value.trim(); var p=document.getElementById('oPhone').value.trim(); var a=document.getElementById('oAmount').value; var l=document.getElementById('oLink').value.trim();
+  if(!n||!p||!a||!l){alert('❌ সব ঘর পূরণ করো!');return;}
+  var o=JSON.parse(localStorage.getItem('adm_orders')||'[]'); o.push({name:n,client:p,service:s,amount:a,link:l,status:'⏳ Pending'}); localStorage.setItem('adm_orders',JSON.stringify(o)); alert('✅ অর্ডার প

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Development - A Digital Marketing BD</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f1f5f9;color:#111}
+.top{background:#0f172a;color:white;text-align:center;padding:10px;font-size:13px}
+.hero{background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),url('banner.jpeg');background-size:cover;background-position:center;color:white;text-align:center;padding:60px 20px}
+.hero h1{font-size:28px;margin-bottom:8px}
+.container{max-width:700px;margin:0 auto;padding:15px}
+.card{background:white;border-radius:20px;padding:25px;margin-bottom:15px}
+.card h2{text-align:center;font-size:22px}
+.card p{text-align:center;color:#64748b;font-size:14px}
+label{display:block;font-weight:bold;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:14px;border:2px solid #e2e8f0;border-radius:10px;font-size:16px;outline:none}
+.btn-full{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:12px;color:white;background:#3b82f6}
+.service{background:#f8fafc;border:2px solid #e2e8f0;border-radius:15px;padding:15px;margin-top:12px;display:flex;justify-content:space-between;align-items:center}
+.service b{font-size:16px}.service span{color:#64748b;font-size:13px}
+.service button{padding:10px 18px;border:none;border-radius:20px;background:#3b82f6;color:white;font-weight:bold;cursor:pointer}
+.back{display:block;text-align:center;margin:15px;color:#22c55e;font-weight:bold;text-decoration:none}
+.btn{display:inline-block;padding:12px 25px;border-radius:30px;font-weight:bold;text-decoration:none;margin:5px;background:white;color:#16a34a}
+.price{color:#16a34a;font-weight:bold;font-size:15px}
+</style>
+</head>
+<body>
+<div class="top">🚀 A Digital Marketing BD | 🌐 Web Development</div>
+
+<div class="hero">
+<h1>🌐 Web Development</h1>
+<p>প্রফেশনাল ওয়েবসাইট বানিয়ে নাও!<br>Business, Shop, Portfolio - সব ধরনের ওয়েবসাইট!</p><br>
+<a href="index.html" class="btn">🏠 হোমে ফিরুন</a>
+<a href="client.html" class="btn">👤 Client Dashboard</a>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>🌐 Web Development সার্ভিস</h2>
+<p>যেকোনো ওয়েবসাইটে ক্লিক করে অর্ডার করো</p>
+<div class="service"><div><b>🌐 Business Website</b><br><span>Full Responsive + SEO | <span class="price">5000 টাকা থেকে</span></span><br><small>✅ 5-7 পেজ | ✅ Mobile Friendly | ✅ Contact Form</small></div><button onclick="sel('Business Website')">Order</button></div>
+<div class="service"><div><b>📄 Landing Page</b><br><span>High Converting | <span class="price">2000 টাকা থেকে</span></span><br><small>✅ 1 পেজ | ✅ Fast Loading | ✅ WhatsApp Button</small></div><button onclick="sel('Landing Page')">Order</button></div>
+<div class="service"><div><b>🛒 E-Commerce Website</b><br><span>Online Shop | <span class="price">10000 টাকা থেকে</span></span><br><small>✅ Product Add | ✅ Cart + Payment | ✅ Order System</small></div><button onclick="sel('E-Commerce Website')">Order</button></div>
+<div class="service"><div><b>🎓 Portfolio Website</b><br><span>Personal / CV | <span class="price">3000 টাকা থেকে</span></span><br><small>✅ About + Skills + Projects | ✅ Contact</small></div><button onclick="sel('Portfolio Website')">Order</button></div>
+<div class="service"><div><b>📰 Blog / News Website</b><br><span><span class="price">6000 টাকা থেকে</span></span><br><small>✅ News Post System | ✅ Admin Panel</small></div><button onclick="sel('Blog Website')">Order</button></div>
+<div class="service"><div><b>📱 Web App Development</b><br><span>Custom Web App | <span class="price">আলোচনা সাপেক্ষে</span></span><br><small>✅ Dashboard | ✅ Login System | ✅ Database</small></div><button onclick="sel('Web App Development')">Order</button></div>
+<div class="service"><div><b>🔧 Website Fix / Redesign</b><br><span>পুরানো সাইট ঠিক করা | <span class="price">1500 টাকা থেকে</span></span><br><small>✅ Bug Fix | ✅ Speed + Design</small></div><button onclick="sel('Website Fix / Redesign')">Order</button></div>
+</div>
+
+<div class="card" id="order">
+<h2>🛒 ওয়েবসাইট অর্ডার করুন</h2>
+<p>সার্ভিস Select করে ফর্ম পূরণ করো</p>
+<label>🌐 কোন ওয়েবসাইট চাও?</label><select id="oService"><option>Business Website</option><option>Landing Page</option><option>E-Commerce Website</option><option>Portfolio Website</option><option>Blog Website</option><option>Web App Development</option><option>Website Fix / Redesign</option></select>
+<label>👤 তোমার নাম</label><input id="oName" placeholder="যেমন: Rahim Uddin">
+<label>📱 ফোন (Client Username)</label><input id="oPhone" placeholder="01XXXXXXXXX">
+<label>🏢 ব্যবসার নাম / ওয়েবসাইটের নাম</label><input id="oBusiness" placeholder="যেমন: Rahim Fashion House">
+<label>📝 ওয়েবসাইটে কি কি থাকবে? (বিস্তারিত লিখো)</label><textarea id="oDetails" rows="4" placeholder="যেমন: আমার একটা কাপড়ের দোকানের ওয়েবসাইট লাগবে, ২০টা প্রোডাক্ট থাকবে, bKash পেমেন্ট থাকবে..."></textarea>
+<label>💰 বাজেট (যদি থাকে)</label><input id="oBudget" placeholder="যেমন: 5000 টাকা">
+<button class="btn-full" onclick="placeOrder()">✅ ওয়েবসাইট অর্ডার করুন</button>
+<p style="margin-top:10px">অর্ডার করার পর Admin তোমাকে WhatsApp এ মেসেজ করবে। <a href="client.html">Client Dashboard</a> এ Status দেখতে পারবা!</p>
+</div>
+
+<div class="card">
+<h2>⭐ কেন আমাদের থেকে ওয়েবসাইট বানাবা?</h2>
+<p>✅ ১০০% Responsive - মোবাইল + কম্পিউটার<br>⚡ Super Fast Loading<br>💰 সবচেয়ে কম দাম<br>🛡️ ১ মাস Free Support<br>📞 24/7 WhatsApp Support</p>
+</div>
+<a href="index.html" class="back">← হোমে ফিরে যান</a>
+</div>
+
+<script>
+if(!localStorage.getItem('adm_orders')) localStorage.setItem('adm_orders','[]');
+function sel(n){document.getElementById('oService').value=n;document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+function placeOrder(){
+  var s=document.getElementById('oService').value; var n=document.getElementById('oName').value.trim(); var p=document.getElementById('oPhone').value.trim(); var b=document.getElementById('oBusiness').value.trim(); var d=document.getElementById('oDetails').value.trim(); var budget=document.getElementById('oBudget').value.trim();
+  if(!n||!p||!b||!d){alert('❌ সব ঘর পূরণ করো!');return;}
+  var o=JSON.parse(localStorage.getItem('adm_orders')||'[]'); o.push({name:n,client:p,service:s,amount:budget||'আলোচনা সাপেক্ষে',link:b+' | Details: '+d,status:'⏳ Pending'}); localStorage.setItem('adm_orders',JSON.stringify(o)); alert('✅ ওয়েবসাইট অর্ডার পাঠানো হইছে! Admin তোমাকে WhatsApp এ মেসেজ করবে!');
+}
+</script>
+</body>
+</html>

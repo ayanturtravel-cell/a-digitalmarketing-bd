@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Super Admin Panel</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f1f5f9}
+.login-wrap{background:#0f172a;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:15px}
+.login-card{background:white;padding:30px;border-radius:20px;width:380px;text-align:center}
+.login-card input{width:100%;padding:12px;margin:8px 0;border:2px solid #e2e8f0;border-radius:10px}
+.login-btn{width:100%;padding:13px;background:#22c55e;color:white;border:none;border-radius:12px;font-weight:bold;cursor:pointer;margin-top:5px}
+.login-btn2{background:#3b82f6}
+.switch{font-size:13px;color:#64748b;margin-top:12px;cursor:pointer;color:#3b82f6;font-weight:bold}
+.top{background:#0f172a;color:white;padding:15px;text-align:center}
+.lang-bar{background:#0f172a;text-align:center;padding:10px}
+.lang-btn{padding:7px 11px;border:none;border-radius:20px;font-weight:bold;cursor:pointer;margin:3px;font-size:13px;background:white}
+.lang-btn.active{background:#22c55e;color:white}
+.menu{background:white;display:flex;gap:8px;overflow-x:auto;padding:10px;white-space:nowrap;position:sticky;top:0}
+.menu button{border:none;background:#e2e8f0;padding:10px 15px;border-radius:20px;font-weight:bold;cursor:pointer;font-size:13px;white-space:nowrap}
+.menu button.active{background:#22c55e;color:white}
+.wrap{max-width:700px;margin:0 auto;padding:15px}
+.card{background:white;padding:20px;border-radius:18px;margin-bottom:15px}
+.card h3{margin-bottom:10px}
+label{display:block;font-weight:bold;margin:12px 0 5px;font-size:14px}
+input,select{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:10px;font-size:14px}
+.btn{width:100%;padding:13px;border:none;border-radius:12px;font-weight:bold;cursor:pointer;color:white;margin-top:12px}
+.btn-green{background:#22c55e}.btn-blue{background:#3b82f6}.btn-red{background:#ef4444}.btn-dark{background:#0f172a}
+.order{border:2px solid #e2e8f0;border-radius:15px;padding:15px;margin-bottom:12px}
+.order p{font-size:13px;color:#64748b;line-height:1.7}
+.badge{display:inline-block;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:bold;color:white}
+.pay-row{display:flex;gap:10px;align-items:center;margin-bottom:10px;background:#f8fafc;padding:12px;border-radius:12px}
+.pay-row input{flex:1}.pay-row select{width:90px}
+.rate-row{display:flex;gap:10px;align-items:center;margin-bottom:10px;background:#f8fafc;padding:12px;border-radius:12px}
+.rate-row b{flex:1;font-size:14px}.rate-row input{width:110px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+
+<div id="loginPage" class="login-wrap">
+<div class="login-card">
+<div id="loginForm">
+<h2>🔐 অ্যাডমিন লগইন</h2><p style="color:#64748b;font-size:13px;margin:8px">A Digital Marketing BD</p>
+<input id="u" placeholder="Gmail লিখো">
+<input id="p" type="password" placeholder="Password লিখো">
+<button class="login-btn" onclick="login()">✅ লগইন করুন</button>
+<p style="font-size:12px;color:#94a3b8;margin-top:10px">সুপার অ্যাডমিন: ayanturtravel@gmail.com</p>
+<div class="switch" onclick="showApply()">👉 নতুন অ্যাডমিন? এখানে আবেদন করো</div>
+</div>
+
+<div id="applyForm" class="hidden">
+<h2>📝 অ্যাডমিন আবেদন ফরম</h2><p style="color:#64748b;font-size:13px;margin:8px">তোমার Gmail + Password দিয়ে আবেদন করো</p>
+<input id="aName" placeholder="👤 তোমার পুরা নাম">
+<input id="aGmail" placeholder="📧 তোমার Gmail">
+<input id="aPhone" placeholder="📱 ফোন নম্বর">
+<input id="aPass" type="password" placeholder="🔐 পাসওয়ার্ড বানাও">
+<input id="aPass2" type="password" placeholder="🔐 আবার পাসওয়ার্ড দাও">
+<button class="login-btn login-btn2" onclick="applyAdmin()">📩 আবেদন জমা দাও</button>
+<div class="switch" onclick="showLogin()">👉 ইতিমধ্যে অ্যাকাউন্ট আছে? লগইন করো</div>
+</div>
+
+<a href="index.html" style="display:block;margin-top:12px;color:#22c55e;font-weight:bold;text-decoration:none">← হোমে ফিরে যান</a>
+</div>
+</div>
+
+<div id="panel" class="hidden">
+<div class="top">👑 <span id="topTitle">সুপার অ্যাডমিন প্যানেল</span> | A Digital Marketing BD</div>
+<div class="lang-bar">
+<button class="lang-btn active" onclick="setLang('bn',this)">🇧🇩 বাংলা</button>
+<button class="lang-btn" onclick="setLang('en',this)">🇺🇸 English</button>
+<button class="lang-btn" onclick="setLang('hi',this)">🇮🇳 Hindi</button>
+<button class="lang-btn" onclick="setLang('ur',this)">🇵🇰 Urdu</button>
+<button class="lang-btn" onclick="setLang('ar',this)">🇸🇦 Arabic</button>
+<button class="lang-btn" onclick="setLang('es',this)">🇪🇸 Spanish</button>
+<button class="lang-btn" onclick="setLang('fr',this)">🇫🇷 French</button>
+<button class="lang-btn" onclick="setLang('de',this)">🇩🇪 German</button>
+<button class="lang-btn" onclick="setLang('zh',this)">🇨🇳 Chinese</button>
+<button class="lang-btn" onclick="setLang('pt',this)">🇵🇹 Portuguese</button>
+</div>
+<div class="menu">
+<button class="active" onclick="showTab('dash',this)">📊 Dashboard</button>
+<button onclick="showTab('orders',this)">📦 Orders</button>
+<button onclick="showTab('clients',this)">👥 Clients</button>
+<button onclick="showTab('payments',this)">💵 Payments</button>
+<button onclick="showTab('payset',this)">⚙️ Payment Method</button>
+<button onclick="showTab('rates',this)">💲 Service Rate</button>
+<button onclick="showTab('admins',this)">🧑‍💼 Admin আবেদন</button>
+<button onclick="logout()">🚪 Logout</button>
+</div>
+
+<div class="wrap">
+<div id="tab-dash" class="card"><h3>📊 Dashboard Overview</h3><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center"><div style="background:#f8fafc;padding:15px;border-radius:12px"><b id="cOrder" style="font-size:26px">0</b><br>মোট অর্ডার</div><div style="background:#f8fafc;padding:15px;border-radius:12px"><b id="cClient" style="font-size:26px">0</b><br>মোট ক্লাইন্ট</div><div style="background:#f8fafc;padding:15px;border-radius:12px"><b id="cPending" style="font-size:26px">0</b><br>⏳ Pending</div><div style="background:#f8fafc;padding:15px;border-radius:12px"><b id="cDone" style="font-size:26px">0</b><br>✅ Delivered</div></div></div>
+<div id="tab-orders" class="card hidden"><h3>📦 Orders Management</h3><div id="orderList"></div></div>
+<div id="tab-clients" class="card hidden"><h3>👥 Clients Management</h3><div id="clientList"></div></div>
+<div id="tab-payments" class="card hidden"><h3>💵 Payments Management</h3><div id="payList"></div></div>
+
+<div id="tab-payset" class="card hidden">
+<h3>⚙️ Payment Method - সুপার অ্যাডমিন চেঞ্জ করো</h3>
+<label>💗 বিকাশ - bKash</label><div class="pay-row"><input id="numBkash" placeholder="017XXXXXXXX"><select id="bkashOn"><option value="on">ON ✅</option><option value="off">OFF ❌</option></select></div>
+<label>🧡 নগদ - Nagad</label><div class="pay-row"><input id="numNagad" placeholder="017XXXXXXXX"><select id="nagadOn"><option value="on">ON ✅</option><option value="off">OFF ❌</option></select></div>
+<label>💜 রকেট - Rocket</label><div class="pay-row"><input id="numRocket" placeholder="017XXXXXXXX"><select id="rocketOn"><option value="on">ON ✅</option><option value="off">OFF ❌</option></select></div>
+<label>🏦 ব্যাংক - Bank</label><div class="pay-row"><input id="numBank" placeholder="Bank Account"><select id="bankOn"><option value="on">ON ✅</option><option value="off">OFF ❌</option></select></div>
+<label>💳 কার্ড - Card</label><div class="pay-row"><input id="numCard" placeholder="Card Info"><select id="cardOn"><option value="on">ON ✅</option><option value="off">OFF ❌</option></select></div>
+<button class="btn btn-green" onclick="savePay()">✅ পেমেন্ট মেথড সেভ করো</button>
+</div>
+
+<div id="tab-rates" class="card hidden">
+<h3>💲 Service Rate - সুপার অ্যাডমিন রেট চেঞ্জ করো</h3>
+<div id="rateList"></div>
+<button class="btn btn-blue" onclick="saveRates()">✅ সার্ভিস রেট সেভ করো</button>
+<button class="btn btn-dark" onclick="resetRates()">🔄 ডিফল্ট রেটে ফিরাও</button>
+</div>
+
+<div id="tab-admins" class="card hidden">
+<h3>🧑‍💼 Admin আবেদন - Approve / Reject</h3>
+<p style="font-size:13px;color:#64748b">নতুন অ্যাডমিনরা এখানে আবেদন করবে। তুমি Approve করলেই তারা লগইন করতে পারবে।</p>
+<div id="adminList"></div>
+</div>
+
+</div>
+</div>
+
+<script>
+function showApply(){ document.getElementById("loginForm").classList.add("hidden"); document.getElementById("applyForm").classList.remove("hidden"); }
+function showLogin(){ document.getElementById("applyForm").classList.add("hidden"); document.getElementById("loginForm").classList.remove("hidden"); }
+
+function applyAdmin(){
+  var name=document.getElementById("aName").value.trim();
+  var gmail=document.getElementById("aGmail").value.trim();
+  var phone=document.getElementById("aPhone").value.trim();
+  var pass=document.getElementById("aPass").value;
+  var pass2=document.getElementById("aPass2").value;
+  if(!name||!gmail||!phone||!pass){ alert("❌ সব ঘর পূরণ করো!"); return; }
+  if(!gmail.includes("@")){ alert("❌ সঠিক Gmail দাও!"); return; }
+  if(pass.length<4){ alert("❌ পাসওয়ার্ড কমপক্ষে ৪ অক্ষরের হতে হবে!"); return; }
+  if(pass!==pass2){ alert("❌ ২টা পাসওয়ার্ড মিলে নাই!"); return; }
+  if(gmail.toLowerCase()==="ayanturtravel@gmail.com"){ alert("❌ এই Gmail সুপার অ্যাডমিনের! অন্য Gmail দাও!"); return; }
+  var list=JSON.parse(localStorage.getItem("adm_admins")||"[]");
+  for(var i=0;i<list.length;i++){ if(list[i].gmail===gmail){ alert("❌ এই Gmail দিয়ে আগেই আবেদন করা হইছে!"); return; } }
+  list.push({name:name,gmail:gmail,phone:phone,pass:pass,status:"⏳ Pending"});
+  localStorage.setItem("adm_admins", JSON.stringify(list));
+  alert("✅ আবেদন জমা হইছে! সুপার অ্যাডমিন Approve করলেই তুমি লগইন করতে পারবা!");
+  showLogin();
+  document.getElementById("u").value=gmail;
+}
+
+// ✅ ✅ ✅ সুপার অ্যাডমিন - তোমার Gmail + Password
+var SUPER_GMAIL = "ayanturtravel@gmail.com";
+var SUPER_PASS = "ayanahmed";
+
+function login(){
+  var u=document.getElementById("u").value.trim(); var p=document.getElementById("p").value;
+  // সুপার অ্যাডমিন - তোমার Gmail
+  if(u.toLowerCase()===SUPER_GMAIL && p===SUPER_PASS){
+    localStorage.setItem("adm_logged","yes"); localStorage.setItem("adm_role","super"); localStorage.setItem("adm_name","Super Admin");
+    showPanel(); return;
+  }
+  // সাধারণ অ্যাডমিন
+  var list=JSON.parse(localStorage.getItem("adm_admins")||"[]");
+  for(var i=0;i<list.length;i++){
+    if(list[i].gmail===u && list[i].pass===p){
+      if(list[i].status.indexOf("Approved")!==-1){
+        localStorage.setItem("adm_logged","yes"); localStorage.setItem("adm_role","normal"); localStorage.setItem("adm_name",list[i].name); showPanel(); return;
+      } else if(list[i].status.indexOf("Pending")!==-1){
+        alert("⏳ তোমার আবেদন এখনো Pending! সুপার অ্যাডমিন Approve করে নাই।"); return;
+      } else {
+        alert("❌ তোমার আবেদন Rejected হইছে!"); return;
+      }
+    }
+  }
+  alert("❌ ভুল Gmail / Password!");
+}
+function logout(){ localStorage.removeItem("adm_logged"); localStorage.removeItem("adm_role"); localStorage.removeItem("adm_name"); location.reload(); }
+function showPanel(){
+  document.getElementById("loginPage").classList.add("hidden");
+  document.getElementById("panel").classList.remove("hidden");
+  var role = localStorage.getItem("adm_role");
+  var name = localStorage.getItem("adm_name")||"Admin";
+  document.getElementById("topTitle").innerText = (role==="super" ? "👑 সুপার অ্যাডমিন প্যানেল - " : "🧑‍💼 অ্যাডমিন প্যানেল - ") + name;
+  if(role!=="super"){
+    var btns = document.querySelectorAll(".menu button");
+    for(var i=0;i<btns.length;i++){ if(btns[i].textContent.includes("Payment Method")||btns[i].textContent.includes("Service Rate")||btns[i].textContent.includes("Admin আবেদন")) btns[i].style.display="none"; }
+  }
+  loadAll();
+}
+if(localStorage.getItem("adm_logged")==="yes") showPanel();
+
+function setLang(lang, btn){
+  var btns=document.querySelectorAll(".lang-btn"); for(var i=0;i<btns.length;i++) btns[i].classList.remove("active"); if(btn) btn.classList.add("active");
+}
+function showTab(tab, btn){
+  var tabs=["dash","orders","clients","payments","payset","rates","admins"];
+  for(var i=0;i<tabs.length;i++) document.getElementById("tab-"+tabs[i]).classList.add("hidden");
+  document.getElementById("tab-"+tab).classList.remove("hidden");
+  var btns=document.querySelectorAll(".menu button"); for(var j=0;j<btns.length;j++) btns[j].classList.remove("active"); if(btn) btn.classList.add("active");
+  loadAll();
+}
+function getOrders(){ try{ return JSON.parse(localStorage.getItem("adm_orders")||"[]"); }catch(e){ return []; } }
+function saveOrders(o){ localStorage.setItem("adm_orders", JSON.stringify(o)); }
+function defaultRates(){ return [{name:"Facebook Followers",rate:120,unit:"/ 1000"},{name:"Facebook Likes",rate:90,unit:"/ 1000"},{name:"Instagram Followers",rate:150,unit:"/ 1000"},{name:"Instagram Likes",rate:80,unit:"/ 1000"},{name:"YouTube Subscribers",rate:350,unit:"/ 1000"},{name:"YouTube Views",rate:100,unit:"/ 1000"},{name:"TikTok Followers",rate:180,unit:"/ 1000"},{name:"TikTok Likes",rate:70,unit:"/ 1000"}]; }
+function getRates(){ try{ var r=JSON.parse(localStorage.getItem("adm_rates")||"null"); if(!r) return defaultRates(); return r; }catch(e){ return defaultRates(); } }
+function getPay(){ try{ return JSON.parse(localStorage.getItem("adm_payset")||"{}"); }catch(e){ return {}; } }
+
+function loadAll(){
+  var orders=getOrders();
+  document.getElementById("cOrder").innerText=orders.length;
+  var clients=new Set(orders.map(x=>x.client)); document.getElementById("cClient").innerText=clients.size;
+  document.getElementById("cPending").innerText=orders.filter(x=>x.status&&x.status.indexOf("Pending")!==-1).length;
+  document.getElementById("cDone").innerText=orders.filter(x=>x.status&&x.status.indexOf("Delivered")!==-1).length;
+  var oh=""; if(orders.length==0) oh="<p style='text-align:center;color:#64748b'>কোনো অর্ডার নাই</p>";
+  for(var i=orders.length-1;i>=0;i--){ var o=orders[i]; var col="#f59e0b"; if(o.status&&o.status.indexOf("Approved")!==-1) col="#22c55e"; if(o.status&&o.status.indexOf("Delivered")!==-1) col="#3b82f6"; if(o.status&&o.status.indexOf("Rejected")!==-1) col="#ef4444";
+    oh+="<div class='order'><b>📦 "+o.service+"</b> <span class='badge' style='background:"+col+"'>"+o.status+"</span><p>👤 "+o.name+" | 📧 "+o.client+"<br>🔢 "+o.amount+" | 🔗 "+o.link+"<br>💵 "+o.payment+" | 🧾 "+o.trx+"</p><button class='btn btn-green' style='width:auto;padding:8px 12px' onclick=\"setStatus("+i+",'✅ Approved')\">Approve</button> <button class='btn btn-blue' style='width:auto;padding:8px 12px' onclick=\"setStatus("+i+",'🚀 Delivered')\">Delivered</button> <button class='btn btn-red' style='width:auto;padding:8px 12px' onclick=\"setStatus("+i+",'❌ Rejected')\">Reject</button> <button class='btn btn-red' style='width:auto;padding:8px 12px' onclick=\"delOrder("+i+")\">Delete</button></div>"; }
+  document.getElementById("orderList").innerHTML=oh;
+  var map={}; for(var k=0;k<orders.length;k++){ var key=orders[k].client; if(!map[key]) map[key]={name:orders[k].name,count:0}; map[key].count++; }
+  var ch=""; for(var key in map){ ch+="<div class='order'><b>👤 "+map[key].name+"</b><p>📧 "+key+"<br>📦 মোট অর্ডার: "+map[key].count+"</p></div>"; } if(ch=="") ch="<p style='text-align:center;color:#64748b'>কোনো ক্লাইন্ট নাই</p>"; document.getElementById("clientList").innerHTML=ch;
+  var ph=""; for(var j=orders.length-1;j>=0;j--){ var x=orders[j]; ph+="<div class='order'><b>💵 "+x.payment+" - "+x.status+"</b><p>👤 "+x.name+" | 📧 "+x.client+"<br>🧾 TrxID: "+x.trx+" | 📦 "+x.service+" ("+x.amount+")</p></div>"; } if(ph=="") ph="<p style='text-align:center;color:#64748b'>কোনো পেমেন্ট নাই</p>"; document.getElementById("payList").innerHTML=ph;
+  var pay=getPay();
+  if(pay.numBkash) document.getElementById("numBkash").value=pay.numBkash;
+  if(pay.numNagad) document.getElementById("numNagad").value=pay.numNagad;
+  if(pay.numRocket) document.getElementById("numRocket").value=pay.numRocket;
+  if(pay.numBank) document.getElementById("numBank").value=pay.numBank;
+  if(pay.numCard) document.getElementById("numCard").value=pay.numCard;
+  if(pay.bkash) document.getElementById("bkashOn").value=pay.bkash;
+  if(pay.nagad) document.getElementById("nagadOn").value=pay.nagad;
+  if(pay.rocket) document.getElementById("rocketOn").value=pay.rocket;
+  if(pay.bank) document.getElementById("bankOn").value=pay.bank;
+  if(pay.card) document.getElementById("cardOn").value=pay.card;
+  var rates=getRates(); var rh=""; for(var r=0;r<rates.length;r++){ rh+="<div class='rate-row'><b>"+rates[r].name+"</b><span>৳</span><input type='number' id='rate_"+r+"' value='"+rates[r].rate+"'><span>"+rates[r].unit+"</span></div>"; } document.getElementById("rateList").innerHTML=rh;
+  var admins=JSON.parse(localStorage.getItem("adm_admins")||"[]");
+  var ah=""; if(admins.length==0) ah="<p style='text-align:center;color:#64748b'>কোনো আবেদন নাই</p>";
+  for(var a=admins.length-1;a>=0;a--){ var ad=admins[a]; var idx=a; var acol="#f59e0b"; if(ad.status.indexOf("Approved")!==-1) acol="#22c55e"; if(ad.status.indexOf("Rejected")!==-1) acol="#ef4444";
+    ah+="<div class='order'><b>👤 "+ad.name+"</b> <span class='badge' style='background:"+acol+"'>"+ad.status+"</span><p>📧 "+ad.gmail+"<br>📱 "+ad.phone+"<br>🔐 Password: "+ad.pass+"</p><button class='btn btn-green' style='width:auto;padding:8px 12px' onclick=\"setAdmin("+idx+",'✅ Approved')\">✅ Approve</button> <button class='btn btn-red' style='width:auto;padding:8px 12px' onclick=\"setAdmin("+idx+",'❌ Rejected')\">❌ Reject</button> <button class='btn btn-red' style='width:auto;padding:8px 12px' onclick=\"delAdmin("+idx+")\">Delete</button></div>"; }
+  document.getElementById("adminList").innerHTML=ah;
+}
+function setStatus(i,s){ var o=getOrders(); o[i].status=s; saveOrders(o); loadAll(); alert("✅ স্ট্যাটাস বদলাইছে: "+s); }
+function delOrder(i){ if(confirm("ডিলিট করবা?")){ var o=getOrders(); o.splice(i,1); saveOrders(o); loadAll(); } }
+function setAdmin(i,s){ var l=JSON.parse(localStorage.getItem("adm_admins")||"[]"); l[i].status=s; localStorage.setItem("adm_admins", JSON.stringify(l)); loadAll(); alert("✅ অ্যাডমিন "+s+" হইছে! এখন সে লগইন করতে পারবে!"); }
+function delAdmin(i){ if(confirm("এই অ্যাডমিন ডিলিট করবা?")){ var l=JSON.parse(localStorage.getItem("adm_admins")||"[]"); l.splice(i,1); localStorage.setItem("adm_admins", JSON.stringify(l)); loadAll(); } }
+function savePay(){ var d={numBkash:document.getElementById("numBkash").value,numNagad:document.getElementById("numNagad").value,numRocket:document.getElementById("numRocket").value,numBank:document.getElementById("numBank").value,numCard:document.getElementById("numCard").value,bkash:document.getElementById("bkashOn").value,nagad:document.getElementById("nagadOn").value,rocket:document.getElementById("rocketOn").value,bank:document.getElementById("bankOn").value,card:document.getElementById("cardOn").value}; localStorage.setItem("adm_payset", JSON.stringify(d)); alert("✅ পেমেন্ট মেথড সেভ হইছে!"); }
+function saveRates(){ var rates=getRates(); for(var i=0;i<rates.length;i++){ var v=document.getElementById("rate_"+i).value; if(v) rates[i].rate=parseInt(v); } localStorage.setItem("adm_rates", JSON.stringify(rates)); alert("✅ সার্ভিস রেট সেভ হইছে!"); }
+function resetRates(){ if(confirm("ডিফল্ট রেটে ফিরাবা?")){ localStorage.setItem("adm_rates", JSON.stringify(defaultRates())); loadAll(); alert("✅ ডিফল্ট রেটে ফিরাইছি!"); } }
+</script>
+</body>
+</html>
