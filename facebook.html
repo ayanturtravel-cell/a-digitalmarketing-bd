@@ -1,91 +1,43 @@
 <!DOCTYPE html>
-<html lang="bn">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Facebook Services - A Digital Marketing BD</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f1f5f9;color:#111}
-.top{background:#0f172a;color:white;text-align:center;padding:12px;font-size:13px}
-.hero{background:linear-gradient(rgba(0,0,0,0.88),rgba(0,0,0,0.88)),url('banner.jpeg');background-size:cover;background-position:center;color:white;text-align:center;padding:60px 20px}
-.hero h1{font-size:28px;margin-bottom:10px;text-shadow:3px 3px 6px #000}
-.hero p{font-size:15px;line-height:1.7;text-shadow:2px 2px 4px #000}
-.container{max-width:700px;margin:0 auto;padding:15px}
-.card{background:white;border-radius:20px;padding:25px;margin-bottom:15px}
-.card h2{text-align:center;font-size:22px}
-.card p{text-align:center;color:#64748b;font-size:14px}
-label{display:block;font-weight:bold;margin:12px 0 5px}
-input,select{width:100%;padding:14px;border:2px solid #e2e8f0;border-radius:10px;font-size:16px;outline:none}
-.btn-full{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:12px;color:white;background:#1877F2}
-.service{background:#f8fafc;border:2px solid #e2e8f0;border-radius:15px;padding:15px;margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.service b{font-size:16px}
-.service span{color:#64748b;font-size:13px}
-.service button{padding:10px 18px;border:none;border-radius:20px;background:#1877F2;color:white;font-weight:bold;cursor:pointer;white-space:nowrap}
-.back{display:block;text-align:center;margin:15px;color:#22c55e;font-weight:bold;text-decoration:none}
-.btn{display:inline-block;padding:12px 25px;border-radius:30px;font-weight:bold;text-decoration:none;margin:5px;background:white;color:#16a34a;cursor:pointer;border:none}
-.logo{width:38px;vertical-align:middle;background:white;padding:3px;border-radius:8px}
-.logo-sm{width:22px;vertical-align:middle;background:white;padding:2px;border-radius:5px}
-.badge{display:inline-block;background:#22c55e;color:white;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold;margin:2px}
-</style>
-</head>
+<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Facebook Campaign - A Digital Marketing BD</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}body{background:#f1f5f9}.top{background:#0f172a;color:#fff;padding:10px;text-align:center;font-size:13px}.lang{background:#0f172a;text-align:center;padding:10px}.lb{padding:6px 10px;border:none;border-radius:20px;font-weight:bold;margin:3px;font-size:12px;background:#fff;cursor:pointer}.lb.on{background:#1877F2;color:#fff}.bn{position:relative;height:200px;background:#1877F2}.bn img{width:100%;height:100%;object-fit:cover}.bo{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff}.bo img{width:65px;height:65px}.wrap{max-width:700px;margin:0 auto;padding:15px}.card{background:#fff;padding:18px;border-radius:16px;margin-bottom:12px}.sec{font-size:18px;text-align:center;margin:18px 0 12px}.sv{background:#f8fafc;border:2px solid #e2e8f0;border-radius:14px;padding:16px;text-align:center;margin-bottom:12px;position:relative}.hot{position:absolute;top:-10px;right:10px;background:#ef4444;color:#fff;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:bold}.best{position:absolute;top:-10px;right:10px;background:#16a34a;color:#fff;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:bold}.sv img{width:50px;height:50px}.sv ul{list-style:none;font-size:13px;color:#475569;line-height:1.8;text-align:left;margin:10px 0}.sv ul li:before{content:"✅ "}.pr{color:#16a34a;font-weight:bold;font-size:20px;margin:8px}.pr img{width:16px;height:16px}.old{color:#94a3b8;text-decoration:line-through;font-size:14px}.btn{display:block;background:#1877F2;color:#fff;text-align:center;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold}.btn2{background:#22c55e}.btn3{background:#f59e0b}.btn4{background:#8b5cf6}.back{color:#1877F2;font-weight:bold;text-decoration:none}</style></head>
 <body>
-<div class="top">🚀 A Digital Marketing BD | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Facebook Services</div>
-
-<!-- LANGUAGE -->
-<div style="background:white;text-align:center;padding:12px">
-<label style="font-weight:bold;display:inline">🌍 Language : </label>
-<select id="langSelect" style="padding:10px 15px;border-radius:20px;border:2px solid #1877F2;font-weight:bold;font-size:16px;width:200px">
-<option value="bn">🇧🇩 বাংলা</option>
-<option value="en">🇺🇸 English</option>
-</select>
+<div class="top">Facebook Campaign - Weekly & Monthly Package</div>
+<div class="lang">
+<button class="lb on" onclick="setLang('bn',this)">🇧🇩 বাংলা</button>
+<button class="lb" onclick="setLang('en',this)">🇺🇸 English</button>
+<button class="lb" onclick="setLang('hi',this)">🇮🇳 Hindi</button>
+<button class="lb" onclick="setLang('ur',this)">🇵🇰 Urdu</button>
+<button class="lb" onclick="setLang('ar',this)">🇸🇦 Arabic</button>
+<button class="lb" onclick="setLang('es',this)">🇪🇸 Spanish</button>
+<button class="lb" onclick="setLang('fr',this)">🇫🇷 French</button>
+<button class="lb" onclick="setLang('de',this)">🇩🇪 German</button>
+<button class="lb" onclick="setLang('zh',this)">🇨🇳 Chinese</button>
+<button class="lb" onclick="setLang('pt',this)">🇵🇹 Portuguese</button>
 </div>
+<div class="bn"><img src="banner.jpeg" onerror="this.style.display='none'"><div class="bo"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h1 id="t1">Facebook Campaign</h1><p id="t2">Weekly • Monthly • Boosting • Ads</p></div></div>
+<div class="wrap"><a href="index.html" class="back">← <span id="tback">হোমে ফিরুন</span></a><br><br>
+<div class="card"><h2 style="text-align:center" id="t3">Facebook Campaign সার্ভিস</h2>
 
-<!-- HERO -->
-<div class="hero">
-<h1 id="heroTitle"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo"> ফেসবুক সার্ভিস</h1>
-<p id="heroSub">ফলোয়ার্স, লাইকস, ভিউস, অ্যাডস - সব কিছু!<br>১০০% রিয়েল ও নিরাপদ!</p><br>
-<div><span class="badge" id="b1">✅ ১০০% রিয়েল</span><span class="badge" id="b2">⚡ দ্রুত ডেলিভারি</span><span class="badge" id="b3">💰 কম দাম</span></div><br><br>
-<button class="btn" onclick="window.location.href='index.html'" id="btnHome">🏠 হোমে ফিরুন</button>
-<button class="btn" onclick="window.location.href='client.html'" id="btnClient">👤 ক্লায়েন্ট ড্যাশবোর্ড</button>
+<h3 class="sec">📅 <span id="t-w">Weekly Campaign - ৭ দিনের প্যাকেজ</span></h3>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Weekly Basic - Boosting</h3><ul><li>৭ দিনের পোস্ট বুস্টিং</li><li>১০,০০০ - ২০,০০০ Reach</li><li>টার্গেট: বাংলাদেশ</li><li>Daily রিপোর্ট</li></ul><div class="pr"><span class="old">$20</span> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $15 / Weekly</div><a href="client.html" class="btn btn3"><span class="od">অর্ডার করো</span></a></div>
+<div class="sv"><div class="hot">🔥 POPULAR</div><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Weekly Pro - Sales Campaign</h3><ul><li>৭ দিনের সেলস ক্যাম্পেইন</li><li>৩০,০০০ - ৫০,০০০ Reach</li><li>Messenger এ মেসেজ আসবে</li><li>Page Likes + Followers বাড়বে</li><li>Daily রিপোর্ট + সাপোর্ট</li></ul><div class="pr"><span class="old">$45</span> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $30 / Weekly</div><a href="client.html" class="btn btn3"><span class="od">অর্ডার করো</span></a></div>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Weekly Premium - Lead Campaign</h3><ul><li>৭ দিনের লিড ক্যাম্পেইন</li><li>৫০,০০০+ Reach</li><li>কাস্টমারের নাম + নাম্বার পাবেন</li><li>Video + Post Boosting</li><li>VIP সাপোর্ট</li></ul><div class="pr"><span class="old">$70</span> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $50 / Weekly</div><a href="client.html" class="btn btn3"><span class="od">অর্ডার করো</span></a></div>
+
+<h3 class="sec">🗓️ <span id="t-m">Monthly Campaign - ৩০ দিনের প্যাকেজ</span></h3>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Monthly Basic - Page Growth</h3><ul><li>৩০ দিনের পেজ প্রমোশন</li><li>৫০,০০০ - ৮০,০০০ Reach</li><li>১,০০০+ Page Likes</li><li>সপ্তাহে ২টা পোস্ট বুস্ট</li><li>Weekly রিপোর্ট</li></ul><div class="pr"><span class="old">$70</span> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $49 / Monthly</div><a href="client.html" class="btn btn4"><span class="od">অর্ডার করো</span></a></div>
+<div class="sv"><div class="best">✅ BEST VALUE</div><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Monthly Pro - Business Growth</h3><ul><li>৩০ দিনের ফুল বিজনেস ক্যাম্পেইন</li><li>১,৫০,০০০+ Reach</li><li>সেলস + মেসেজ ক্যাম্পেইন</li><li>৩,০০০+ Page Likes</li><li>১০টা পোস্ট বুস্টিং</li><li>ডেডিকেটেড ম্যানেজার</li></ul><div class="pr"><span class="old">$150</span> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $99 / Monthly</div><a href="client.html" class="btn btn4"><span class="od">অর্ডার করো</span></a></div>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Monthly Premium - Brand Campaign</h3><ul><li>৩০ দিনের ব্র্যান্ড ক্যাম্পেইন</li><li>৩,০০,০০০+ Reach</li><li>লিড + সেলস + ব্র্যান্ডিং</li><li>৫,০০০+ Page Likes</li><li>আনলিমিটেড পোস্ট বুস্ট</li><li>ভিডিও এডস সহ</li><li>VIP ম্যানেজার + Daily রিপোর্ট</li></ul><div class="pr"><span class="old">$300</span> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $199 / Monthly</div><a href="client.html" class="btn btn4"><span class="od">অর্ডার করো</span></a></div>
+
+<h3 class="sec">📱 <span id="t-c1">Facebook Followers / Likes</span></h3>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Facebook Followers</h3><p>100% Real • Non Drop</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $1.20 / 1000</div><a href="client.html" class="btn"><span class="od">অর্ডার করো</span></a></div>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Facebook Page Likes</h3><p>Real Page Likes • Fast</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $0.90 / 1000</div><a href="client.html" class="btn"><span class="od">অর্ডার করো</span></a></div>
 </div>
-
-<div class="container">
-<div class="card">
-<h2 id="serviceTitle"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo"> ফেসবুক সার্ভিস</h2>
-<p id="serviceSub">যেকোনো সার্ভিসে ক্লিক করে অর্ডার করো</p>
-
-<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Facebook Followers</b><br><span>1000 = 350 টাকা | Real</span></div><button onclick="sel('Facebook Followers')" class="ordBtn">Order</button></div>
-<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Page Likes</b><br><span>1000 = 300 টাকা</span></div><button onclick="sel('Facebook Page Likes')" class="ordBtn">Order</button></div>
-<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Post Likes</b><br><span>1000 = 250 টাকা</span></div><button onclick="sel('Facebook Post Likes')" class="ordBtn">Order</button></div>
-<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Video Views</b><br><span>10000 = 300 টাকা</span></div><button onclick="sel('Facebook Video Views')" class="ordBtn">Order</button></div>
-<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Comments</b><br><span>100 = 400 টাকা</span></div><button onclick="sel('Facebook Comments')" class="ordBtn">Order</button></div>
-<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Facebook Ads / Boost</b><br><span>Boost / Ads Campaign</span></div><button onclick="sel('Facebook Ads')" class="ordBtn">Order</button></div>
-<div class="service"><div><b><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/512px-2021_Facebook_icon.svg.png" class="logo-sm"> Page Monetization</b><br><span>Full Setup</span></div><button onclick="sel('Facebook Page Monetization')" class="ordBtn">Order</button></div>
+<div class="card" style="text-align:center"><h3>💵 <span id="t4">পেমেন্ট</span></h3><p>💗 বিকাশ | 🧡 নগদ | 💜 রকেট | 💲 ডলার</p><p style="font-size:12px;color:#64748b;margin-top:8px" id="t-note">Weekly / Monthly প্যাকেজ নিলে আগে WhatsApp এ কথা বলে নিন!</p><br><a href="client.html" class="btn btn2" id="t5">🚀 এখনই অর্ডার করো</a></div>
 </div>
-
-<div class="card" id="order">
-<h2 id="orderTitle">🛒 অর্ডার করুন</h2>
-<label id="l1">🛒 সার্ভিস</label>
-<select id="oService"><option>Facebook Followers</option><option>Facebook Page Likes</option><option>Facebook Post Likes</option><option>Facebook Video Views</option><option>Facebook Comments</option><option>Facebook Ads</option><option>Facebook Page Monetization</option></select>
-<label id="l2">👤 তোমার নাম</label><input id="oName" placeholder="তোমার নাম">
-<label id="l3">📱 ফোন (Client Username)</label><input id="oPhone" placeholder="01XXXXXXXXX">
-<label id="l4">🔢 পরিমাণ</label><input id="oAmount" type="number" placeholder="1000">
-<label id="l5">🔗 Facebook লিংক</label><input id="oLink" placeholder="https://facebook.com/...">
-<button class="btn-full" onclick="placeOrder()" id="orderBtn">✅ অর্ডার করুন</button>
-<p style="margin-top:10px" id="orderNote">অর্ডার করার পর Admin Confirm করবে। <a href="client.html">Client Dashboard</a> এ Status দেখতে পারবা!</p>
-</div>
-
-<div class="card">
-<h2 id="whyTitle">⭐ কেন ফেসবুক সার্ভিস নিবা?</h2>
-<p id="whySub">✅ ১০০% রিয়েল ফলোয়ার্স<br>⚡ সুপার ফাস্ট ডেলিভারি<br>💰 সবচেয়ে কম দাম<br>🛡️ ১০০% নিরাপদ - Password লাগে না!</p>
-</div>
-<a href="index.html" class="back" id="backLink">← হোমে ফিরে যান</a>
-</div>
-
 <script>
-function sel(n){ document.getElementById('oService').value=n; document.getElementById('order').scrollIntoView({behavior:'smooth'}); }
-function placeOrder(){
-  var s=document.getElementById('oService').value; var n=document.getElementById('oName').value.trim(); var p=document.getElementById('oPhone').value.trim(); var a=document.getElementById('oAmount').value; var l=document.getElementById('oLink').value.trim();
-  if(!n||!p||!a||!l){alert('❌ সব ঘর পূরণ করো!');return;}
-  var o=JSON.parse(localStorage.getItem('adm_orders')||'[]'); o.push({name:n,client:p,service:s,amount:a,link:l,status:'⏳ Pending'}); localStorage.setItem('adm_orders',JSON.stringify(o)); alert('✅ অর্ডার প
+var L={bn:{t1:"Facebook Campaign",t2:"Weekly • Monthly • Boosting • Ads",t3:"Facebook Campaign সার্ভিস",t4:"পেমেন্ট",t5:"🚀 এখনই অর্ডার করো",back:"হোমে ফিরুন",od:"অর্ডার করো",w:"Weekly Campaign - ৭ দিনের প্যাকেজ",m:"Monthly Campaign - ৩০ দিনের প্যাকেজ",c1:"Facebook Followers / Likes",note:"Weekly / Monthly প্যাকেজ নিলে আগে WhatsApp এ কথা বলে নিন!"},en:{t1:"Facebook Campaign",t2:"Weekly • Monthly • Boosting • Ads",t3:"Facebook Campaign Services",t4:"Payment",t5:"🚀 Order Now",back:"Back to Home",od:"Order Now",w:"Weekly Campaign - 7 Days Package",m:"Monthly Campaign - 30 Days Package",c1:"Facebook Followers / Likes",note:"For Weekly / Monthly package, contact on WhatsApp first!"},hi:{t1:"Facebook Campaign",t2:"Weekly • Monthly • Boosting • Ads",t3:"Facebook Campaign सर्विस",t4:"पेमेंट",t5:"🚀 अभी ऑर्डर करो",back:"होम पर वापस",od:"ऑर्डर करो",w:"Weekly Campaign - 7 दिन का पैकेज",m:"Monthly Campaign - 30 दिन का पैकेज",c1:"Facebook Followers / Likes",note:"Weekly / Monthly पैकेज के लिए पहले WhatsApp पर बात करें!"},ur:{t1:"Facebook Campaign",t2:"Weekly • Monthly • Boosting • Ads",t3:"Facebook Campaign سروسز",t4:"ادائیگی",t5:"🚀 ابھی آرڈر کرو",back:"ہوم پر واپس",od:"آرڈر کرو",w:"Weekly Campaign - 7 دن کا پیکج",m:"Monthly Campaign - 30 دن کا پیکج",c1:"Facebook Followers / Likes",note:"Weekly / Monthly پیکج کے لیے پہلے WhatsApp پر بات کریں!"},ar:{t1:"حملة فيسبوك",t2:"أسبوعي • شهري • ترويج • إعلانات",t3:"خدمات حملة فيسبوك",t4:"الدفع",t5:"🚀 اطلب الآن",back:"العودة للرئيسية",od:"اطلب الآن",w:"حملة أسبوعية - باقة 7 أيام",m:"حملة شهرية - باقة 30 يوم",c1:"متابعو / إعجابات فيسبوك",note:"للباقة الأسبوعية / الشهرية تواصل على واتساب أولا!"},es:{t1:"Campaña Facebook",t2:"Semanal • Mensual • Boosting • Ads",t3:"Servicios Campaña Facebook",t4:"Pago",t5:"🚀 Ordenar Ahora",back:"Volver a Inicio",od:"Ordenar",w:"Campaña Semanal - Paquete 7 Días",m:"Campaña Mensual - Paquete 30 Días",c1:"Seguidores / Likes Facebook",note:"Para paquete Semanal / Mensual, contacta por WhatsApp primero!"},fr:{t1:"Campagne Facebook",t2:"Hebdomadaire • Mensuel • Boosting • Ads",t3:"Services Campagne Facebook",t4:"Paiement",t5:"🚀 Commander",back:"Retour Accueil",od:"Commander",w:"Campagne Hebdomadaire - 7 Jours",m:"Campagne Mensuelle - 30 Jours",c1:"Abonnés / Likes Facebook",note:"Pour forfait Hebdo / Mensuel, contactez sur WhatsApp d'abord!"},de:{t1:"Facebook Kampagne",t2:"Wöchentlich • Monatlich • Boosting • Ads",t3:"Facebook Kampagnen Services",t4:"Zahlung",t5:"🚀 Jetzt Bestellen",back:"Zurück Home",od:"Bestellen",w:"Wöchentliche Kampagne - 7 Tage Paket",m:"Monatliche Kampagne - 30 Tage Paket",c1:"Facebook Follower / Likes",note:"Für Wochen / Monats Paket zuerst auf WhatsApp kontaktieren!"},zh:{t1:"Facebook 活动",t2:"每周 • 每月 • 推广 • 广告",t3:"Facebook 活动服务",t4:"付款",t5:"🚀 立即订购",back:"返回首页",od:"订购",w:"每周活动 - 7 天套餐",m:"每月活动 - 30 天套餐",c1:"Facebook 粉丝 / 点赞",note:"周 / 月套餐请先在 WhatsApp 上联系!"},pt:{t1:"Campanha Facebook",t2:"Semanal • Mensal • Impulsionar • Ads",t3:"Serviços Campanha Facebook",t4:"Pagamento",t5:"🚀 Pedir Agora",back:"Voltar Home",od:"Pedir",w:"Campanha Semanal - Pacote 7 Dias",m:"Campanha Mensal - Pacote 30 Dias",c1:"Seguidores / Curtidas Facebook",note:"Para pacote Semanal / Mensal, fale no WhatsApp primeiro!"}};
+function setLang(l,b){localStorage.setItem("site_lang",l);apply(l,b);}
+function apply(l,b){var bs=document.querySelectorAll(".lb");for(var i=0;i<bs.length;i++)bs[i].classList.remove("on");if(b)b.classList.add("on");else{for(var k=0;k<bs.length;k++){if(bs[k].getAttribute("onclick").indexOf("'"+l+"'")!==-1)bs[k].classList.add("on");}}var t=L[l];if(!t)return;document.getElementById("t1").innerText=t.t1;document.getElementById("t2").innerText=t.t2;document.getElementById("t3").innerText=t.t3;document.getElementById("t4").innerText=t.t4;document.getElementById("t5").innerText=t.t5;document.getElementById("tback").innerText=t.back;document.getElementById("t-w").innerText=t.w;document.getElementById("t-m").innerText=t.m;document.getElementById("t-c1").innerText=t.c1;document.getElementById("t-note").innerText=t.note;var o=document.querySelectorAll(".od");for(var j=0;j<o.length;j++)o[j].innerText=t.od;}
+var s=localStorage.getItem("site_lang")||"bn";apply(s,null);
+</script></body></html>
