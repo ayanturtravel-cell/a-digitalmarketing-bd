@@ -7,9 +7,9 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{background:#f8f9ff;color:#222}
-header{background:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.08);position:sticky;top:0;z-index:99}
-.logo{font-size:22px;font-weight:900;color:#6a11cb}.logo span{color:#ff512f}
-.lang select{padding:7px 10px;border-radius:8px;border:1px solid #ddd;font-weight:700}
+header{background:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.08);position:sticky;top:0;z-index:99}
+.logo{font-size:20px;font-weight:900;color:#6a11cb}.logo span{color:#ff512f}
+.lang select{padding:8px 10px;border-radius:8px;border:1px solid #ddd;font-weight:700;max-width:150px;cursor:pointer}
 .hero{position:relative;width:100%;overflow:hidden;background:#111}
 .hero img{width:100%;height:auto;display:block;max-height:520px;object-fit:cover}
 .hero-btns{position:absolute;bottom:22px;left:0;right:0;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:0 15px}
@@ -34,56 +34,65 @@ header{background:#fff;padding:12px 20px;display:flex;justify-content:space-betw
 .contact a{color:#25D366;font-weight:800;text-decoration:none;font-size:18px}
 footer{text-align:center;padding:18px;color:#888;font-size:13px}
 footer a{color:#6a11cb;text-decoration:none;font-weight:700;margin:0 6px}
-@media(max-width:600px){.hero img{max-height:300px}.hero-btns{bottom:12px}.btn{padding:11px 18px;font-size:13px}}
+@media(max-width:600px){.hero img{max-height:300px}.hero-btns{bottom:12px}.btn{padding:11px 18px;font-size:13px}.logo{font-size:16px}}
 </style>
 </head>
 <body>
 
 <header>
   <div class="logo">A Digital <span>Marketing BD</span></div>
-  <div class="lang"><select onchange="changeLang(this.value)"><option value="en">🌍 English</option><option value="bn">🇧🇩 বাংলা</option></select></div>
+  <!-- ✅ 10 LANGUAGE - GLOBAL -->
+  <div class="lang">
+    <select id="langSelect" onchange="changeLang(this.value)">
+      <option value="en">🌍 English</option>
+      <option value="bn">🇧🇩 বাংলা - Bangla</option>
+      <option value="hi">🇮🇳 हिन्दी - Hindi</option>
+      <option value="ur">🇵🇰 اردو - Urdu</option>
+      <option value="ar">🇸🇦 العربية - Arabic</option>
+      <option value="es">🇪🇸 Español - Spanish</option>
+      <option value="fr">🇫🇷 Français - French</option>
+      <option value="de">🇩🇪 Deutsch - German</option>
+      <option value="zh">🇨🇳 中文 - Chinese</option>
+      <option value="ja">🇯🇵 日本語 - Japanese</option>
+    </select>
+  </div>
 </header>
 
-<!-- ✅ তোমার নিজের বানানো ব্যানার - banner.jpeg -->
+<!-- ✅ তোমার ব্যানার -->
 <div class="hero">
   <img src="banner.jpeg" alt="A Digital Marketing BD Banner">
   <div class="hero-btns">
-    <a class="btn btn-green" href="https://wa.me/8801325118555?text=Hi,%20I%20want%20to%20order" target="_blank">💬 WhatsApp: 01325118555</a>
-    <a class="btn btn-white" href="client.html">🛒 Order Now</a>
+    <a class="btn btn-green" id="waBtn" href="https://wa.me/8801325118555?text=Hi,%20I%20want%20to%20order" target="_blank">💬 WhatsApp: 01325118555</a>
+    <a class="btn btn-white" id="orderBtnTop" href="client.html">🛒 Order Now</a>
   </div>
 </div>
 
 <div class="wrap">
   <h2 class="section-title" id="serviceTitle">🔥 Our Best Services</h2>
-  <p class="sub">Trusted by 500+ Clients in Bangladesh</p>
+  <p class="sub" id="serviceSub">Trusted by 500+ Clients in Bangladesh</p>
 
   <div class="grid">
-    <!-- FACEBOOK - Original Logo -->
     <div class="card">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Facebook_f_logo_%282019%29.svg/600px-Facebook_f_logo_%282019%29.svg.png" alt="Facebook">
-      <h3>Facebook Marketing</h3><p>Page Setup, Boost, Ads, Followers, Likes</p><div class="price">From ৳499</div><a class="order-btn" href="client.html">Order Now →</a>
+      <h3>Facebook Marketing</h3><p id="s1">Page Setup, Boost, Ads, Followers, Likes</p><div class="price">From ৳499</div><a class="order-btn" href="client.html" data-order>Order Now →</a>
     </div>
-    <!-- YOUTUBE - Original Logo -->
     <div class="card">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/1024px-YouTube_full-color_icon_%282017%29.svg.png" alt="YouTube">
-      <h3>YouTube Marketing</h3><p>Subscribers, Views, Watch Time, Monetization</p><div class="price">From ৳999</div><a class="order-btn" href="client.html">Order Now →</a>
+      <h3>YouTube Marketing</h3><p id="s2">Subscribers, Views, Watch Time, Monetization</p><div class="price">From ৳999</div><a class="order-btn" href="client.html" data-order>Order Now →</a>
     </div>
-    <!-- TIKTOK - Original Logo -->
     <div class="card">
       <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/TikTok_logo.svg/1200px-TikTok_logo.svg.png" alt="TikTok">
-      <h3>TikTok Marketing</h3><p>Followers, Views, Likes, Viral Promotion</p><div class="price">From ৳499</div><a class="order-btn" href="client.html">Order Now →</a>
+      <h3>TikTok Marketing</h3><p id="s3">Followers, Views, Likes, Viral Promotion</p><div class="price">From ৳499</div><a class="order-btn" href="client.html" data-order>Order Now →</a>
     </div>
-    <!-- WEBSITE / SEO - Original Logo -->
     <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Googleplex-Patio-Aug-2014.JPG/1200px-Googleplex-Patio-Aug-2014.JPG" alt="Website SEO" style="border-radius:12px">
-      <h3>Website & SEO</h3><p>Business Website, Landing Page, Google Ranking</p><div class="price">From ৳2999</div><a class="order-btn" href="client.html">Order Now →</a>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Googleplex-Patio-Aug-2014.JPG/1200px-Googleplex-Patio-Aug-2014.JPG" alt="Website" style="border-radius:12px">
+      <h3>Website & SEO</h3><p id="s4">Business Website, Landing Page, Google Ranking</p><div class="price">From ৳2999</div><a class="order-btn" href="client.html" data-order>Order Now →</a>
     </div>
   </div>
 
-  <!-- PAYMENT - Original Logos -->
   <div class="pay-box">
-    <h2>💳 Payment Method</h2>
-    <p style="color:#666;margin-top:6px">Pay Easily With Your Favorite Method</p>
+    <h2 id="payTitle">💳 Payment Method</h2>
+    <p style="color:#666;margin-top:6px" id="paySub">Pay Easily With Your Favorite Method</p>
     <div class="logos">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/BKash_logo.png/320px-BKash_logo.png" alt="bKash">
       <img src="https://seeklogo.com/images/N/nagad-logo-7A70CCF4F3-seeklogo.com.png" alt="Nagad">
@@ -92,30 +101,27 @@ footer a{color:#6a11cb;text-decoration:none;font-weight:700;margin:0 6px}
     </div>
     <div class="num">01325 118555</div>
     <p style="margin-top:8px"><b>bKash / Nagad / Rocket</b> - Send Money To This Number<br>Same Number: <b>01325118555</b> | WhatsApp: <b>01325118555</b></p>
-    <p style="margin-top:8px;color:#28a745;font-weight:700">✅ All Payments 100% Secure & Verified</p>
-    <a class="btn btn-green" style="display:inline-block;margin-top:12px" href="client.html">Pay & Order Now →</a>
+    <p style="margin-top:8px;color:#28a745;font-weight:700" id="secureTxt">✅ All Payments 100% Secure & Verified</p>
+    <a class="btn btn-green" style="display:inline-block;margin-top:12px" href="client.html" id="payBtn">Pay & Order Now →</a>
   </div>
 
-  <!-- PRIVACY POLICY -->
   <div class="policy" id="privacy">
     <h2>🔒 Privacy Policy</h2>
     <p>Last Updated: 12 December 2026 | A Digital Marketing BD respects your privacy.</p>
-    <h3>1. What Information We Collect</h3>
-    <p>We only collect your Name, Phone / WhatsApp Number, and Order Details. We never collect your bKash / Nagad PIN or password.</p>
-    <h3>2. How We Use Your Information</h3>
-    <p>Your information is used only to deliver your order, confirm payment, and provide support via WhatsApp. We never sell or share your data.</p>
+    <h3>1. What We Collect</h3>
+    <p>Only Name, Phone / WhatsApp, Order Details. Never collect bKash / Nagad PIN or password.</p>
+    <h3>2. How We Use</h3>
+    <p>Only to deliver order, confirm payment, support via WhatsApp. Never sell or share data.</p>
     <h3>3. Payment Security</h3>
-    <p>All payments to official number <b>01325118555</b> (bKash / Nagad / Rocket). Never send money to any other number.</p>
-    <h3>4. Contact</h3>
-    <p>WhatsApp: <b>01325118555</b></p>
+    <p>Official number <b>01325118555</b> (bKash / Nagad / Rocket). Never send to other number.</p>
     <h2 style="margin-top:25px">📜 Terms & Conditions</h2>
-    <p>1. After payment, send Transaction ID on WhatsApp.<br>2. Delivery usually 1-24 hours.<br>3. Refund if we fail to deliver within promised time.<br>4. Fake payment screenshot = order cancelled.</p>
+    <p>1. Send Transaction ID on WhatsApp after payment.<br>2. Delivery 1-24 hours.<br>3. Refund if not delivered in time.<br>4. Fake screenshot = order cancelled.</p>
     <h2 style="margin-top:25px">💸 Refund Policy</h2>
-    <p>If order not delivered within 72 hours, full refund to same bKash / Nagad / Rocket number. WhatsApp: <b>01325118555</b></p>
+    <p>If not delivered in 72 hours, full refund to same number. WhatsApp: <b>01325118555</b></p>
   </div>
 
   <div class="contact">
-    <h3>📞 Contact Us Anytime</h3>
+    <h3 id="contactTitle">📞 Contact Us Anytime</h3>
     <p style="margin:10px 0">WhatsApp / bKash / Nagad / Rocket</p>
     <a href="https://wa.me/8801325118555">💬 01325 118555 - Chat on WhatsApp</a>
   </div>
@@ -126,10 +132,34 @@ footer a{color:#6a11cb;text-decoration:none;font-weight:700;margin:0 6px}
 © 2026 A Digital Marketing BD • All Rights Reserved 🇧🇩</footer>
 
 <script>
+const T = {
+en:{serviceTitle:"🔥 Our Best Services",serviceSub:"Trusted by 500+ Clients in Bangladesh",payTitle:"💳 Payment Method",paySub:"Pay Easily With Your Favorite Method",secureTxt:"✅ All Payments 100% Secure & Verified",payBtn:"Pay & Order Now →",contactTitle:"📞 Contact Us Anytime",orderBtnTop:"🛒 Order Now",waBtn:"💬 WhatsApp: 01325118555",order:"Order Now →"},
+bn:{serviceTitle:"🔥 আমাদের সেরা সার্ভিস",serviceSub:"বাংলাদেশের ৫০০+ ক্লায়েন্টের আস্থা",payTitle:"💳 পেমেন্ট মেথড",paySub:"তোমার পছন্দের মেথডে সহজে পে করো",secureTxt:"✅ সব পেমেন্ট ১০০% নিরাপদ",payBtn:"পে করে অর্ডার করো →",contactTitle:"📞 যেকোনো সময় যোগাযোগ করো",orderBtnTop:"🛒 অর্ডার করো",waBtn:"💬 হোয়াটসঅ্যাপ: 01325118555",order:"অর্ডার করো →"},
+hi:{serviceTitle:"🔥 हमारी बेस्ट सर्विस",serviceSub:"बांग्लादेश के 500+ क्लाइंट का भरोसा",payTitle:"💳 भुगतान विधि",paySub:"अपनी पसंदीदा विधि से आसानी से भुगतान करें",secureTxt:"✅ सभी भुगतान 100% सुरक्षित",payBtn:"भुगतान करें और ऑर्डर करें →",contactTitle:"📞 कभी भी संपर्क करें",orderBtnTop:"🛒 ऑर्डर करें",waBtn:"💬 व्हाट्सऐप: 01325118555",order:"ऑर्डर करें →"},
+ur:{serviceTitle:"🔥 ہماری بہترین سروس",serviceSub:"بنگلہ دیش کے 500+ کلائنٹس کا اعتماد",payTitle:"💳 ادائیگی کا طریقہ",paySub:"اپنے پسندیدہ طریقے سے آسانی سے ادائیگی کریں",secureTxt:"✅ تمام ادائیگیاں 100% محفوظ",payBtn:"ادائیگی کریں اور آرڈر کریں →",contactTitle:"📞 کسی بھی وقت رابطہ کریں",orderBtnTop:"🛒 آرڈر کریں",waBtn:"💬 واٹس ایپ: 01325118555",order:"آرڈر کریں →"},
+ar:{serviceTitle:"🔥 أفضل خدماتنا",serviceSub:"موثوق به من قبل أكثر من 500 عميل في بنغلاديش",payTitle:"💳 طريقة الدفع",paySub:"ادفع بسهولة بطريقتك المفضلة",secureTxt:"✅ جميع المدفوعات آمنة 100%",payBtn:"ادفع واطلب الآن →",contactTitle:"📞 اتصل بنا في أي وقت",orderBtnTop:"🛒 اطلب الآن",waBtn:"💬 واتساب: 01325118555",order:"اطلب الآن →"},
+es:{serviceTitle:"🔥 Nuestros Mejores Servicios",serviceSub:"Con la confianza de más de 500 clientes en Bangladesh",payTitle:"💳 Método de Pago",paySub:"Paga fácilmente con tu método favorito",secureTxt:"✅ Todos los pagos 100% seguros",payBtn:"Pagar y Pedir Ahora →",contactTitle:"📞 Contáctanos en Cualquier Momento",orderBtnTop:"🛒 Pedir Ahora",waBtn:"💬 WhatsApp: 01325118555",order:"Pedir Ahora →"},
+fr:{serviceTitle:"🔥 Nos Meilleurs Services",serviceSub:"Approuvé par plus de 500 clients au Bangladesh",payTitle:"💳 Méthode de Paiement",paySub:"Payez facilement avec votre méthode préférée",secureTxt:"✅ Tous les paiements 100% sécurisés",payBtn:"Payer et Commander →",contactTitle:"📞 Contactez-nous à Tout Moment",orderBtnTop:"🛒 Commander",waBtn:"💬 WhatsApp: 01325118555",order:"Commander →"},
+de:{serviceTitle:"🔥 Unsere Besten Dienstleistungen",serviceSub:"Vertraut von über 500 Kunden in Bangladesch",payTitle:"💳 Zahlungsmethode",paySub:"Bezahlen Sie einfach mit Ihrer Lieblingsmethode",secureTxt:"✅ Alle Zahlungen 100% sicher",payBtn:"Bezahlen & Bestellen →",contactTitle:"📞 Kontaktieren Sie uns Jederzeit",orderBtnTop:"🛒 Jetzt Bestellen",waBtn:"💬 WhatsApp: 01325118555",order:"Jetzt Bestellen →"},
+zh:{serviceTitle:"🔥 我们的最佳服务",serviceSub:"深受孟加拉国 500 多位客户信赖",payTitle:"💳 付款方式",paySub:"用您喜欢的方式轻松付款",secureTxt:"✅ 所有付款 100% 安全",payBtn:"付款并立即订购 →",contactTitle:"📞 随时联系我们",orderBtnTop:"🛒 立即订购",waBtn:"💬 WhatsApp: 01325118555",order:"立即订购 →"},
+ja:{serviceTitle:"🔥 私たちのベストサービス",serviceSub:"バングラデシュの500人以上のクライアントに信頼されています",payTitle:"💳 お支払い方法",paySub:"お好きな方法で簡単にお支払い",secureTxt:"✅ すべてのお支払いが100%安全",payBtn:"支払って今すぐ注文 →",contactTitle:"📞 いつでもお問い合わせください",orderBtnTop:"🛒 今すぐ注文",waBtn:"💬 WhatsApp: 01325118555",order:"今すぐ注文 →"}
+};
 function changeLang(v){
-  if(v==='bn'){ document.getElementById('serviceTitle').innerHTML='🔥 আমাদের সেরা সার্ভিস'; }
-  else{ location.reload(); }
+  const t = T[v] || T.en;
+  document.getElementById('serviceTitle').innerHTML = t.serviceTitle;
+  document.getElementById('serviceSub').innerHTML = t.serviceSub;
+  document.getElementById('payTitle').innerHTML = t.payTitle;
+  document.getElementById('paySub').innerHTML = t.paySub;
+  document.getElementById('secureTxt').innerHTML = t.secureTxt;
+  document.getElementById('payBtn').innerHTML = t.payBtn;
+  document.getElementById('contactTitle').innerHTML = t.contactTitle;
+  document.getElementById('orderBtnTop').innerHTML = t.orderBtnTop;
+  document.getElementById('waBtn').innerHTML = t.waBtn;
+  document.querySelectorAll('[data-order]').forEach(e=> e.innerHTML = t.order);
+  localStorage.setItem('siteLang', v);
 }
+const saved = localStorage.getItem('siteLang');
+if(saved){ document.getElementById('langSelect').value = saved; changeLang(saved); }
 </script>
 </body>
 </html>
