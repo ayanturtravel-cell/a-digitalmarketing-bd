@@ -8,75 +8,68 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
 body{background:#f8f9ff;color:#222}
 header{background:#fff;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.08);position:sticky;top:0;z-index:99}
-.logo{font-size:22px;font-weight:900;color:#6a11cb}
-.logo span{color:#ff512f}
-.lang select{padding:7px 10px;border-radius:8px;border:1px solid #ddd;font-weight:700;cursor:pointer}
-.hero{position:relative;height:420px;overflow:hidden}
-.hero img{width:100%;height:100%;object-fit:cover}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.75),rgba(106,17,203,.45));display:flex;flex-direction:column;justify-content:center;padding:30px;color:#fff}
-.hero-overlay h1{font-size:38px;line-height:1.2}
-.hero-overlay h1 span{color:#ffe600}
-.hero-overlay p{margin:12px 0 20px;font-size:16px;opacity:.95}
+.logo{font-size:22px;font-weight:900;color:#6a11cb}.logo span{color:#ff512f}
+.lang select{padding:7px 10px;border-radius:8px;border:1px solid #ddd;font-weight:700}
+.hero{position:relative;height:440px;overflow:hidden;background:#6a11cb}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(106,17,203,.35));display:flex;flex-direction:column;justify-content:center;padding:30px;color:#fff}
+.hero-overlay h1{font-size:38px;line-height:1.2}.hero-overlay h1 span{color:#ffe600}
+.hero-overlay p{margin:12px 0 20px;font-size:16px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{padding:13px 22px;border-radius:50px;font-weight:800;text-decoration:none;font-size:15px}
-.btn-green{background:#25D366;color:#fff}
-.btn-white{background:#fff;color:#222}
+.btn-green{background:#25D366;color:#fff}.btn-white{background:#fff;color:#222}
 .wrap{max-width:1100px;margin:auto;padding:25px 18px}
 .section-title{text-align:center;font-size:26px;margin:25px 0 5px}
 .sub{text-align:center;color:#666;margin-bottom:20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .card{background:#fff;padding:20px;border-radius:16px;box-shadow:0 4px 18px rgba(0,0,0,.06);text-align:center}
-.card h3{margin:10px 0 6px}
-.card p{color:#666;font-size:14px;line-height:1.6}
+.card h3{margin:10px 0 6px}.card p{color:#666;font-size:14px;line-height:1.6}
 .price{font-size:22px;font-weight:900;color:#6a11cb;margin:10px 0}
 .order-btn{display:block;background:#6a11cb;color:#fff;padding:12px;border-radius:10px;text-decoration:none;font-weight:800;margin-top:12px}
 .pay-box{background:#fff;padding:22px;border-radius:16px;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.06);margin-top:25px}
 .logos{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:15px 0}
-.logos img{height:42px;background:#fff;padding:6px 12px;border-radius:10px;border:1px solid #eee;object-fit:contain}
-.num{font-size:22px;font-weight:900;letter-spacing:1px;color:#e2136e}
+.logos img{height:44px;background:#fff;padding:6px 12px;border-radius:10px;border:1px solid #eee;object-fit:contain}
+.num{font-size:24px;font-weight:900;letter-spacing:1px;color:#e2136e}
+.policy{background:#fff;padding:22px;border-radius:16px;margin-top:25px;line-height:1.8;font-size:14px;color:#444}
+.policy h2{color:#111;margin-bottom:8px}.policy h3{margin-top:15px;color:#6a11cb}
 .contact{background:#111;color:#fff;padding:25px;border-radius:16px;text-align:center;margin-top:25px}
 .contact a{color:#25D366;font-weight:800;text-decoration:none;font-size:18px}
 footer{text-align:center;padding:18px;color:#888;font-size:13px}
-@media(max-width:600px){.hero{height:360px}.hero-overlay h1{font-size:28px}}
+footer a{color:#6a11cb;text-decoration:none;font-weight:700;margin:0 6px}
+@media(max-width:600px){.hero{height:380px}.hero-overlay h1{font-size:28px}}
 </style>
 </head>
 <body>
 
 <header>
   <div class="logo">A Digital <span>Marketing BD</span></div>
-  <div class="lang">
-    <select onchange="changeLang(this.value)">
-      <option value="en">🌍 English</option>
-      <option value="bn">🇧🇩 বাংলা</option>
-    </select>
-  </div>
+  <div class="lang"><select onchange="changeLang(this.value)"><option value="en">🌍 English</option><option value="bn">🇧🇩 বাংলা</option></select></div>
 </header>
 
-<!-- BANNER PHOTO -->
+<!-- BANNER PHOTO - 100% LOAD HOBE -->
 <div class="hero">
-  <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80" alt="Digital Marketing Banner">
+  <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=1200&q=80" onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80'" alt="Digital Marketing Banner">
   <div class="hero-overlay">
-    <h1 id="heroTitle">Grow Your Business <span>10X Faster</span> With Digital Marketing</h1>
+    <h1 id="heroTitle">Grow Your Business <span>10X Faster</span><br>With Digital Marketing</h1>
     <p id="heroSub">Facebook Ads • YouTube • TikTok • SEO • Website • 100% Real Results</p>
     <div class="btns">
-      <a class="btn btn-green" href="https://wa.me/8801325118555?text=Hi,%20I%20want%20to%20order%20Digital%20Marketing%20Service" target="_blank">💬 WhatsApp: 01325118555</a>
+      <a class="btn btn-green" href="https://wa.me/8801325118555?text=Hi,%20I%20want%20to%20order" target="_blank">💬 WhatsApp: 01325118555</a>
       <a class="btn btn-white" href="client.html">🛒 Order Now</a>
     </div>
   </div>
 </div>
 
 <div class="wrap">
-  <h2 class="section-title" id="serviceTitle">🔥 Our Best Services</h2>
+  <h2 class="section-title">🔥 Our Best Services</h2>
   <p class="sub">Trusted by 500+ Clients in Bangladesh</p>
-
   <div class="grid">
-    <div class="card"><div style="font-size:38px">📘</div><h3>Facebook Marketing</h3><p>Page Setup, Boost, Ads, Followers, Likes - Full Management</p><div class="price">From ৳499</div><a class="order-btn" href="client.html">Order Now →</a></div>
-    <div class="card"><div style="font-size:38px">▶️</div><h3>YouTube Marketing</h3><p>Subscribers, Views, Watch Time, Monetization Support</p><div class="price">From ৳999</div><a class="order-btn" href="client.html">Order Now →</a></div>
+    <div class="card"><div style="font-size:38px">📘</div><h3>Facebook Marketing</h3><p>Page Setup, Boost, Ads, Followers, Likes</p><div class="price">From ৳499</div><a class="order-btn" href="client.html">Order Now →</a></div>
+    <div class="card"><div style="font-size:38px">▶️</div><h3>YouTube Marketing</h3><p>Subscribers, Views, Watch Time, Monetization</p><div class="price">From ৳999</div><a class="order-btn" href="client.html">Order Now →</a></div>
     <div class="card"><div style="font-size:38px">🎵</div><h3>TikTok Marketing</h3><p>Followers, Views, Likes, Viral Promotion</p><div class="price">From ৳499</div><a class="order-btn" href="client.html">Order Now →</a></div>
-    <div class="card"><div style="font-size:38px">🌐</div><h3>Website & SEO</h3><p>Business Website, Landing Page, Google Ranking, SEO</p><div class="price">From ৳2999</div><a class="order-btn" href="client.html">Order Now →</a></div>
+    <div class="card"><div style="font-size:38px">🌐</div><h3>Website & SEO</h3><p>Business Website, Landing Page, Google Ranking</p><div class="price">From ৳2999</div><a class="order-btn" href="client.html">Order Now →</a></div>
   </div>
 
-  <!-- PAYMENT WITH ORIGINAL LOGOS -->
+  <!-- PAYMENT - ORIGINAL LOGOS -->
   <div class="pay-box">
     <h2>💳 Payment Method</h2>
     <p style="color:#666;margin-top:6px">Pay Easily With Your Favorite Method</p>
@@ -85,12 +78,33 @@ footer{text-align:center;padding:18px;color:#888;font-size:13px}
       <img src="https://seeklogo.com/images/N/nagad-logo-7A70CCF4F3-seeklogo.com.png" alt="Nagad">
       <img src="https://seeklogo.com/images/D/dutch-bangla-rocket-logo-B8D8E5B1F9-seeklogo.com.png" alt="Rocket">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/2560px-Visa_Inc._logo.svg.png" alt="Visa">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/1280px-Mastercard-logo.svg.png" alt="MasterCard">
     </div>
     <div class="num">01325 118555</div>
-    <p style="margin-top:8px;color:#444"><b>bKash / Nagad / Rocket</b> - Send Money To This Number<br>Same Number For All: <b>01325118555</b></p>
+    <p style="margin-top:8px"><b>bKash / Nagad / Rocket</b> - Send Money To This Number<br>Same Number: <b>01325118555</b> | WhatsApp: <b>01325118555</b></p>
     <p style="margin-top:8px;color:#28a745;font-weight:700">✅ All Payments 100% Secure & Verified</p>
     <a class="btn btn-green" style="display:inline-block;margin-top:12px" href="client.html">Pay & Order Now →</a>
+  </div>
+
+  <!-- PRIVACY POLICY + TERMS -->
+  <div class="policy" id="privacy">
+    <h2>🔒 Privacy Policy</h2>
+    <p>Last Updated: 12 December 2026 | A Digital Marketing BD respects your privacy.</p>
+    <h3>1. What Information We Collect</h3>
+    <p>We only collect your Name, Phone / WhatsApp Number, and Order Details when you place an order. We never collect your bKash / Nagad PIN or password.</p>
+    <h3>2. How We Use Your Information</h3>
+    <p>Your information is used only to deliver your order, confirm payment, and provide customer support via WhatsApp. We never sell or share your data with any third party.</p>
+    <h3>3. Payment Security</h3>
+    <p>All payments are sent to our official number <b>01325118555</b> (bKash / Nagad / Rocket). Please never send money to any other number. Always verify the number before sending.</p>
+    <h3>4. Cookies</h3>
+    <p>Our website does not use harmful cookies. We only use basic browser storage to remember your language preference.</p>
+    <h3>5. Contact</h3>
+    <p>If you have any question about privacy, contact us on WhatsApp: <b>01325118555</b></p>
+
+    <h2 style="margin-top:25px">📜 Terms & Conditions</h2>
+    <p>1. After payment, send your Transaction ID on WhatsApp for fast confirmation.<br>2. Delivery time depends on service (usually 1-24 hours).<br>3. Refund is available if we fail to deliver your order within promised time.<br>4. Fake payment screenshot will result in order cancellation.</p>
+
+    <h2 style="margin-top:25px">💸 Refund Policy</h2>
+    <p>If your order is not delivered within 72 hours, you will get a full refund to the same bKash / Nagad / Rocket number. Contact WhatsApp: <b>01325118555</b> for refund.</p>
   </div>
 
   <div class="contact">
@@ -101,17 +115,16 @@ footer{text-align:center;padding:18px;color:#888;font-size:13px}
   </div>
 </div>
 
-<footer>© 2026 A Digital Marketing BD • All Rights Reserved • Made in Bangladesh 🇧🇩</footer>
+<footer>
+<a href="#privacy">Privacy Policy</a> | <a href="#privacy">Terms & Conditions</a> | <a href="#privacy">Refund Policy</a><br><br>
+© 2026 A Digital Marketing BD • All Rights Reserved • Made in Bangladesh 🇧🇩</footer>
 
 <script>
 function changeLang(v){
   if(v==='bn'){
     document.getElementById('heroTitle').innerHTML='তোমার ব্যবসা <span>১০ গুণ</span> দ্রুত বড় করো';
     document.getElementById('heroSub').innerHTML='ফেসবুক এডস • ইউটিউব • টিকটক • এসইও • ওয়েবসাইট • ১০০% রিয়েল রেজাল্ট';
-    document.getElementById('serviceTitle').innerHTML='🔥 আমাদের সেরা সার্ভিস';
-  } else {
-    location.reload();
-  }
+  } else { location.reload(); }
 }
 </script>
 </body>
