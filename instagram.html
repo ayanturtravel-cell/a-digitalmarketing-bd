@@ -1,78 +1,33 @@
 <!DOCTYPE html>
-<html lang="bn">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Instagram Services - A Digital Marketing BD</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f1f5f9;color:#111}
-.top{background:#0f172a;color:white;text-align:center;padding:10px;font-size:13px}
-.hero{background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),url('banner.jpeg');background-size:cover;background-position:center;color:white;text-align:center;padding:60px 20px}
-.hero h1{font-size:28px;margin-bottom:8px}
-.container{max-width:700px;margin:0 auto;padding:15px}
-.card{background:white;border-radius:20px;padding:25px;margin-bottom:15px}
-.card h2{text-align:center;font-size:22px}
-.card p{text-align:center;color:#64748b;font-size:14px}
-label{display:block;font-weight:bold;margin:12px 0 5px}
-input,select{width:100%;padding:14px;border:2px solid #e2e8f0;border-radius:10px;font-size:16px;outline:none}
-.btn-full{width:100%;padding:15px;border:none;border-radius:12px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:12px;color:white;background:#e1306c}
-.service{background:#f8fafc;border:2px solid #e2e8f0;border-radius:15px;padding:15px;margin-top:12px;display:flex;justify-content:space-between;align-items:center}
-.service b{font-size:16px}.service span{color:#64748b;font-size:13px}
-.service button{padding:10px 18px;border:none;border-radius:20px;background:#e1306c;color:white;font-weight:bold;cursor:pointer}
-.back{display:block;text-align:center;margin:15px;color:#22c55e;font-weight:bold;text-decoration:none}
-.btn{display:inline-block;padding:12px 25px;border-radius:30px;font-weight:bold;text-decoration:none;margin:5px;background:white;color:#16a34a}
-</style>
-</head>
+<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Instagram - A Digital Marketing BD</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}body{background:#f1f5f9}.top{background:#0f172a;color:#fff;padding:10px;text-align:center;font-size:13px}.lang{background:#0f172a;text-align:center;padding:10px}.lb{padding:6px 10px;border:none;border-radius:20px;font-weight:bold;margin:3px;font-size:12px;background:#fff;cursor:pointer}.lb.on{background:#E1306C;color:#fff}.bn{position:relative;height:200px;background:#E1306C}.bn img{width:100%;height:100%;object-fit:cover}.bo{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff}.bo img{width:65px;height:65px;border-radius:14px}.wrap{max-width:700px;margin:0 auto;padding:15px}.card{background:#fff;padding:18px;border-radius:16px;margin-bottom:12px}.sv{background:#f8fafc;border:2px solid #e2e8f0;border-radius:14px;padding:16px;text-align:center;margin-bottom:12px}.sv img{width:50px;height:50px;border-radius:10px}.pr{color:#16a34a;font-weight:bold;font-size:18px;margin:8px}.pr img{width:16px;height:16px}.btn{display:block;background:#E1306C;color:#fff;text-align:center;padding:12px;border-radius:10px;text-decoration:none;font-weight:bold}.btn2{background:#22c55e}.back{color:#E1306C;font-weight:bold;text-decoration:none}</style></head>
 <body>
-<div class="top">🚀 A Digital Marketing BD | 📸 Instagram Services</div>
-
-<div class="hero">
-<h1>📸 Instagram Services</h1>
-<p>Followers, Likes, Views, Reels Views - সব কিছু!<br>১০০% Real & Safe!</p><br>
-<a href="index.html" class="btn">🏠 হোমে ফিরুন</a>
-<a href="client.html" class="btn">👤 Client Dashboard</a>
+<div class="top">Instagram Services - 100% Real</div>
+<div class="lang">
+<button class="lb on" onclick="setLang('bn',this)">🇧🇩 বাংলা</button>
+<button class="lb" onclick="setLang('en',this)">🇺🇸 English</button>
+<button class="lb" onclick="setLang('hi',this)">🇮🇳 Hindi</button>
+<button class="lb" onclick="setLang('ur',this)">🇵🇰 Urdu</button>
+<button class="lb" onclick="setLang('ar',this)">🇸🇦 Arabic</button>
+<button class="lb" onclick="setLang('es',this)">🇪🇸 Spanish</button>
+<button class="lb" onclick="setLang('fr',this)">🇫🇷 French</button>
+<button class="lb" onclick="setLang('de',this)">🇩🇪 German</button>
+<button class="lb" onclick="setLang('zh',this)">🇨🇳 Chinese</button>
+<button class="lb" onclick="setLang('pt',this)">🇵🇹 Portuguese</button>
 </div>
-
-<div class="container">
-<div class="card">
-<h2>📸 Instagram সার্ভিস</h2>
-<p>যেকোনো সার্ভিসে ক্লিক করে অর্ডার করো</p>
-<div class="service"><div><b>👥 Instagram Followers</b><br><span>1000 = 400 টাকা | Real</span></div><button onclick="sel('Instagram Followers')">Order</button></div>
-<div class="service"><div><b>❤️ Instagram Likes</b><br><span>1000 = 250 টাকা | Real</span></div><button onclick="sel('Instagram Likes')">Order</button></div>
-<div class="service"><div><b>👀 Instagram Views</b><br><span>10000 = 250 টাকা</span></div><button onclick="sel('Instagram Views')">Order</button></div>
-<div class="service"><div><b>🎬 Reels Views</b><br><span>10000 = 300 টাকা | Fast</span></div><button onclick="sel('Instagram Reels Views')">Order</button></div>
-<div class="service"><div><b>💬 Instagram Comments</b><br><span>100 = 450 টাকা | Real</span></div><button onclick="sel('Instagram Comments')">Order</button></div>
-<div class="service"><div><b>📤 Instagram Shares / Saves</b><br><span>1000 = 400 টাকা</span></div><button onclick="sel('Instagram Shares')">Order</button></div>
-<div class="service"><div><b>✅ Instagram Verification / Growth</b><br><span>Full Growth Package - আলোচনা সাপেক্ষে</span></div><button onclick="sel('Instagram Growth Package')">Order</button></div>
+<div class="bn"><img src="banner.jpeg" onerror="this.style.display='none'"><div class="bo"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"><h1 id="t1">Instagram Services</h1><p id="t2">Followers • Likes • Views</p></div></div>
+<div class="wrap"><a href="index.html" class="back">← <span id="tback">হোমে ফিরুন</span></a><br><br>
+<div class="card"><h2 style="text-align:center" id="t3">Instagram সার্ভিস</h2>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"><h3>Instagram Followers</h3><p>100% Real • High Quality</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $1.50 / 1000</div><a href="client.html" class="btn"><span class="od">অর্ডার করো</span></a></div>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"><h3>Instagram Likes</h3><p>Post / Reels Likes • Instant</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $0.80 / 1000</div><a href="client.html" class="btn"><span class="od">অর্ডার করো</span></a></div>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"><h3>Instagram Views</h3><p>Reels / Video Views</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $0.60 / 1000</div><a href="client.html" class="btn"><span class="od">অর্ডার করো</span></a></div>
+<div class="sv"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"><h3>Instagram Comments</h3><p>Real Comments • Custom</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $2.50 / 1000</div><a href="client.html" class="btn"><span class="od">অর্ডার করো</span></a></div>
 </div>
-
-<div class="card" id="order">
-<h2>🛒 অর্ডার করুন</h2>
-<label>📸 সার্ভিস</label><select id="oService"><option>Instagram Followers</option><option>Instagram Likes</option><option>Instagram Views</option><option>Instagram Reels Views</option><option>Instagram Comments</option><option>Instagram Shares</option><option>Instagram Growth Package</option></select>
-<label>👤 তোমার নাম</label><input id="oName" placeholder="যেমন: Rahim Uddin">
-<label>📱 ফোন (Client Username)</label><input id="oPhone" placeholder="01XXXXXXXXX">
-<label>🔢 পরিমাণ</label><input id="oAmount" type="number" placeholder="যেমন: 1000">
-<label>🔗 Instagram লিংক</label><input id="oLink" placeholder="https://instagram.com/...">
-<button class="btn-full" onclick="placeOrder()">✅ অর্ডার করুন</button>
-<p style="margin-top:10px">অর্ডার করার পর Admin Confirm করবে। <a href="client.html">Client Dashboard</a> এ Status দেখতে পারবা!</p>
+<div class="card" style="text-align:center"><h3>💵 <span id="t4">পেমেন্ট</span></h3><p>💗 বিকাশ | 🧡 নগদ | 💜 রকেট | 💲 ডলার</p><br><a href="client.html" class="btn btn2" id="t5">🚀 এখনই অর্ডার করো</a></div>
 </div>
-
-<div class="card">
-<h2>⭐ কেন Instagram সার্ভিস নিবা?</h2>
-<p>✅ ১০০% Real Followers<br>⚡ Super Fast Delivery<br>💰 সবচেয়ে কম দাম<br>🛡️ ১০০% Safe - No Password লাগে না!</p>
-</div>
-<a href="index.html" class="back">← হোমে ফিরে যান</a>
-</div>
-
 <script>
-if(!localStorage.getItem('adm_orders')) localStorage.setItem('adm_orders','[]');
-function sel(n){document.getElementById('oService').value=n;document.getElementById('order').scrollIntoView({behavior:'smooth'});}
-function placeOrder(){
-  var s=document.getElementById('oService').value; var n=document.getElementById('oName').value.trim(); var p=document.getElementById('oPhone').value.trim(); var a=document.getElementById('oAmount').value; var l=document.getElementById('oLink').value.trim();
-  if(!n||!p||!a||!l){alert('❌ সব ঘর পূরণ করো!');return;}
-  var o=JSON.parse(localStorage.getItem('adm_orders')||'[]'); o.push({name:n,client:p,service:s,amount:a,link:l,status:'⏳ Pending'}); localStorage.setItem('adm_orders',JSON.stringify(o)); alert('✅ অর্ডার পাঠানো হইছে!');
-}
-</script>
-</body>
-</html>
+var L={bn:{t1:"Instagram Services",t2:"Followers • Likes • Views",t3:"Instagram সার্ভিস",t4:"পেমেন্ট",t5:"🚀 এখনই অর্ডার করো",back:"হোমে ফিরুন",od:"অর্ডার করো"},en:{t1:"Instagram Services",t2:"Followers • Likes • Views",t3:"Instagram Services",t4:"Payment",t5:"🚀 Order Now",back:"Back to Home",od:"Order Now"},hi:{t1:"Instagram Services",t2:"Followers • Likes • Views",t3:"Instagram सर्विस",t4:"पेमेंट",t5:"🚀 अभी ऑर्डर करो",back:"होम पर वापस",od:"ऑर्डर करो"},ur:{t1:"Instagram Services",t2:"Followers • Likes • Views",t3:"Instagram سروسز",t4:"ادائیگی",t5:"🚀 ابھی آرڈر کرو",back:"ہوم پر واپس",od:"آرڈر کرو"},ar:{t1:"خدمات انستغرام",t2:"متابعون • إعجابات • مشاهدات",t3:"خدمات انستغرام",t4:"الدفع",t5:"🚀 اطلب الآن",back:"العودة للرئيسية",od:"اطلب الآن"},es:{t1:"Servicios Instagram",t2:"Seguidores • Likes • Vistas",t3:"Servicios Instagram",t4:"Pago",t5:"🚀 Ordenar Ahora",back:"Volver a Inicio",od:"Ordenar"},fr:{t1:"Services Instagram",t2:"Abonnés • Likes • Vues",t3:"Services Instagram",t4:"Paiement",t5:"🚀 Commander",back:"Retour Accueil",od:"Commander"},de:{t1:"Instagram Services",t2:"Follower • Likes • Views",t3:"Instagram Services",t4:"Zahlung",t5:"🚀 Jetzt Bestellen",back:"Zurück Home",od:"Bestellen"},zh:{t1:"Instagram 服务",t2:"粉丝 • 点赞 • 观看",t3:"Instagram 服务",t4:"付款",t5:"🚀 立即订购",back:"返回首页",od:"订购"},pt:{t1:"Serviços Instagram",t2:"Seguidores • Curtidas • Visualizações",t3:"Serviços Instagram",t4:"Pagamento",t5:"🚀 Pedir Agora",back:"Voltar Home",od:"Pedir"}};
+function setLang(l,b){localStorage.setItem("site_lang",l);apply(l,b);}
+function apply(l,b){var bs=document.querySelectorAll(".lb");for(var i=0;i<bs.length;i++)bs[i].classList.remove("on");if(b)b.classList.add("on");else{for(var k=0;k<bs.length;k++){if(bs[k].getAttribute("onclick").indexOf("'"+l+"'")!==-1)bs[k].classList.add("on");}}var t=L[l];if(!t)return;document.getElementById("t1").innerText=t.t1;document.getElementById("t2").innerText=t.t2;document.getElementById("t3").innerText=t.t3;document.getElementById("t4").innerText=t.t4;document.getElementById("t5").innerText=t.t5;document.getElementById("tback").innerText=t.back;var o=document.querySelectorAll(".od");for(var j=0;j<o.length;j++)o[j].innerText=t.od;}
+var s=localStorage.getItem("site_lang")||"bn";apply(s,null);
+</script></body></html>
