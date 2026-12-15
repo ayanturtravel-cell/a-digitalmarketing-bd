@@ -1,81 +1,90 @@
-<!DOCTYPE html>
-<html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Order - A Digital Marketing BD</title>
-<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}body{background:#f1f5f9}.top{background:#0f172a;color:#fff;padding:10px;text-align:center;font-size:13px}.lang{background:#0f172a;text-align:center;padding:10px}.lb{padding:6px 10px;border:none;border-radius:20px;font-weight:bold;margin:3px;font-size:12px;background:#fff;cursor:pointer}.lb.on{background:#22c55e;color:#fff}.wrap{max-width:700px;margin:0 auto;padding:15px}.card{background:#fff;padding:20px;border-radius:18px;margin-bottom:12px}.card h2{text-align:center;margin-bottom:12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sv{background:#f8fafc;border:2px solid #e2e8f0;border-radius:14px;padding:14px;text-align:center;cursor:pointer}.sv.on{border-color:#22c55e;background:#f0fdf4}.sv img{width:45px;height:45px;object-fit:contain}.sv h4{margin:6px 0 2px;font-size:14px}.sv p{font-size:11px;color:#64748b}.sv .pr{color:#16a34a;font-weight:bold;font-size:13px}.sv .pr img{width:13px;height:13px}label{font-weight:bold;font-size:14px;display:block;margin:12px 0 6px}input,select,textarea{width:100%;padding:12px;border:2px solid #e2e8f0;border-radius:10px;font-size:14px}input:focus,select:focus,textarea:focus{border-color:#22c55e;outline:none}.pay{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}.pay div{background:#f8fafc;border:2px solid #e2e8f0;border-radius:14px;padding:14px;text-align:center;cursor:pointer}.pay div.on{border-color:#e2136e;background:#fff1f2}.pay img{width:70px;height:35px;object-fit:contain}.pay b{font-size:13px;display:block;margin-top:6px}.pay small{font-size:11px;color:#64748b}.pay .num{font-size:13px;font-weight:bold;color:#0f172a;margin-top:4px}.btn{width:100%;background:#22c55e;color:#fff;border:none;padding:15px;border-radius:12px;font-weight:bold;font-size:16px;cursor:pointer;margin-top:14px}.btn2{background:#25D366}.back{color:#22c55e;font-weight:bold;text-decoration:none}.note{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px;font-size:13px;color:#475569;line-height:1.6}</style></head>
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Client Panel - A Digital Marketing</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}body{background:#f0f2f5}.top{background:#1877F2;color:#fff;text-align:center;padding:10px;font-weight:800}.header{background:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}.logo{font-size:19px;font-weight:900;color:#1877F2}.logo span{color:#25D366}.wa{background:#25D366;color:#fff;padding:9px 14px;border-radius:20px;text-decoration:none;font-weight:800;font-size:13px}.box{background:#fff;margin:12px;border-radius:18px;padding:16px;box-shadow:0 4px 12px rgba(0,0,0,.06)}.box h2{font-size:18px}.box p{font-size:14px;color:#555;margin-top:4px}label{display:block;font-weight:700;margin-top:12px;font-size:14px}input,select{width:100%;padding:12px;margin-top:5px;border:1px solid #ddd;border-radius:12px;font-size:15px}button{width:100%;padding:13px;background:#1877F2;color:#fff;border:none;border-radius:25px;font-weight:800;margin-top:12px;font-size:15px;cursor:pointer}.btn-green{background:#25D366}.btn-orange{background:#F6921E}.dollar{background:#fff3cd;border:2px solid #ffc107;text-align:center}.dollar .rate{font-size:24px;font-weight:900}.dollar .rate span{color:#25D366}.card{background:#fff;border-radius:16px;padding:14px;margin:10px 0;box-shadow:0 2px 8px rgba(0,0,0,.06);border-left:4px solid #1877F2}.card h3{font-size:16px}.price-box{background:#f8f9fa;padding:10px;border-radius:12px;font-size:14px;margin:8px 0}.total{font-weight:900;color:#25D366;font-size:16px}.sc{color:#1877F2}.order-card{background:#fff;border-radius:16px;padding:14px;margin:10px 0;box-shadow:0 2px 8px rgba(0,0,0,.08)}.badge{padding:4px 10px;border-radius:15px;font-size:12px;font-weight:800;color:#fff}.pending{background:#F6921E}.approved{background:#25D366}.tabs{display:flex;gap:8px;margin:12px}.tabs button{flex:1;background:#fff;color:#333;border:1px solid #ddd}.tabs button.active{background:#1877F2;color:#fff}.footer{background:#1c1e21;color:#fff;padding:18px;text-align:center;font-size:13px;margin-top:20px}.hide{display:none}</style></head>
 <body>
-<div class="top">🛒 <span id="t-top">অর্ডার করো - দ্রুত ডেলিভারি</span></div>
-<div class="lang">
-<button class="lb on" onclick="setLang('bn',this)">🇧🇩 বাংলা</button>
-<button class="lb" onclick="setLang('en',this)">🇺🇸 English</button>
-<button class="lb" onclick="setLang('hi',this)">🇮🇳 Hindi</button>
-<button class="lb" onclick="setLang('ur',this)">🇵🇰 Urdu</button>
-<button class="lb" onclick="setLang('ar',this)">🇸🇦 Arabic</button>
-<button class="lb" onclick="setLang('es',this)">🇪🇸 Spanish</button>
-<button class="lb" onclick="setLang('fr',this)">🇫🇷 French</button>
-<button class="lb" onclick="setLang('de',this)">🇩🇪 German</button>
-<button class="lb" onclick="setLang('zh',this)">🇨🇳 Chinese</button>
-<button class="lb" onclick="setLang('pt',this)">🇵🇹 Portuguese</button>
+<div class="top">👋 Welcome to Client Panel - A Digital Marketing</div>
+<div class="header"><div class="logo">A <span>Digital</span> Marketing <span style="font-size:12px;color:#666">| Client Panel</span></div><a class="wa" id="waBtn" href="#" target="_blank">💬 WhatsApp</a></div>
+
+<div class="box dollar"><h2>💵 আজকের ডলার রেট</h2><div class="rate">1 Dollar = <span id="showRate">135</span> ৳</div><p>সব দামে সার্ভিস চার্জ আলাদা দেখানো আছে - কোনো লুকানো চার্জ নাই!</p></div>
+
+<div class="tabs"><button id="tabOrder" class="active" onclick="showTab('order')">🛒 অর্ডার করুন</button><button id="tabTrack" onclick="showTab('track')">📦 আমার অর্ডার</button><button id="tabPrice" onclick="showTab('price')">💰 দাম দেখুন</button></div>
+
+<!-- ORDER TAB -->
+<div id="tab-order">
+<div class="box"><h2>🛒 নতুন অর্ডার করুন</h2><p>সার্ভিস বেছে নিন - বেস + সার্ভিস চার্জ সহ মোট দাম দেখতে পারবেন!</p>
+<label>সার্ভিস বেছে নিন</label><select id="serviceSelect" onchange="updateServicePrice()"></select>
+<div id="servicePriceBox"></div>
+<label>আপনার নাম</label><input id="cName" placeholder="আপনার নাম">
+<label>WhatsApp / ফোন নাম্বার</label><input id="cPhone" placeholder="01XXXXXXXXX">
+<label>পেমেন্ট মেথড</label><select id="cMethod" onchange="updatePay()"><option value="bKash">bKash</option><option value="Nagad">Nagad</option><option value="Rocket">Rocket</option></select>
+<div class="price-box" id="payBox">পেমেন্ট নাম্বার লোড হচ্ছে...</div>
+<label>Transaction ID (TrxID)</label><input id="cTrx" placeholder="পেমেন্টের পর TrxID">
+<label>লিংক / Page Link</label><input id="cLink" placeholder="https://facebook.com/...">
+<button class="btn-green" onclick="submitClientOrder()">✅ অর্ডার কনফার্ম করুন</button>
+<p style="font-size:12px;color:#666;text-align:center;margin-top:8px">অর্ডার করলে Admin দেখবে, Approve করলে কাজ শুরু হবে।</p></div>
 </div>
-<div class="wrap"><a href="index.html" class="back">← <span id="t-back">হোমে ফিরুন</span></a><br><br>
-<div class="card"><h2 id="t-title">🛒 অর্ডার ফর্ম</h2>
-<label id="l-sv">১. সার্ভিস সিলেক্ট করো</label>
-<div class="grid">
-<div class="sv on" onclick="sel(this,'Facebook Followers - $1.20/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h4>Facebook Followers</h4><p>100% Real</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $1.20 / 1000</div></div>
-<div class="sv" onclick="sel(this,'Facebook Page Likes - $0.90/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h4>Facebook Page Likes</h4><p>Real Likes</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $0.90 / 1000</div></div>
-<div class="sv" onclick="sel(this,'Facebook Campaign Weekly - $15')"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h4>FB Campaign Weekly</h4><p>7 Days - Boosting</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $15 / Weekly</div></div>
-<div class="sv" onclick="sel(this,'Facebook Campaign Monthly - $99')"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h4>FB Campaign Monthly</h4><p>30 Days - Business</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $99 / Monthly</div></div>
-<div class="sv" onclick="sel(this,'Instagram Followers - $1.50/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" style="border-radius:10px"><h4>Instagram Followers</h4><p>High Quality</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $1.50 / 1000</div></div>
-<div class="sv" onclick="sel(this,'Instagram Likes - $0.80/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" style="border-radius:10px"><h4>Instagram Likes</h4><p>Post / Reels</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $0.80 / 1000</div></div>
-<div class="sv" onclick="sel(this,'YouTube Subscribers - $3.50/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" style="width:65px;height:40px"><h4>YouTube Subscribers</h4><p>Monetization</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $3.50 / 1000</div></div>
-<div class="sv" onclick="sel(this,'YouTube Views - $1.00/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" style="width:65px;height:40px"><h4>YouTube Views</h4><p>High Retention</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $1.00 / 1000</div></div>
-<div class="sv" onclick="sel(this,'TikTok Followers - $1.00/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Tiktok_icon.svg"><h4>TikTok Followers</h4><p>Viral Growth</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $1.00 / 1000</div></div>
-<div class="sv" onclick="sel(this,'TikTok Views - $0.40/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Tiktok_icon.svg"><h4>TikTok Views</h4><p>For You Page</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $0.40 / 1000</div></div>
-<div class="sv" onclick="sel(this,'Telegram Members - $1.10/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"><h4>Telegram Members</h4><p>Channel / Group</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $1.10 / 1000</div></div>
-<div class="sv" onclick="sel(this,'WhatsApp Channel Followers - $2.00/1000')"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"><h4>WhatsApp Followers</h4><p>Channel Followers</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $2.00 / 1000</div></div>
-<div class="sv" onclick="sel(this,'Website Business - $49')"><div style="font-size:40px">🌐</div><h4>Website Business</h4><p>5-6 Page Website</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> $49</div></div>
-<div class="sv" onclick="sel(this,'Dollar Load 10$ - 1250 Taka')"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"><h4>Dollar Load 10$</h4><p>PayPal / Payoneer</p><div class="pr"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/United_States_Dollar_Sign.svg"> 10$ = 1,250৳</div></div>
+
+<!-- TRACK TAB -->
+<div id="tab-track" class="hide">
+<div class="box"><h2>📦 আমার অর্ডার ট্র্যাক করুন</h2><p>যেই ফোন নাম্বার দিয়ে অর্ডার করছিলেন, ওইটা লিখুন!</p>
+<label>আপনার ফোন নাম্বার</label><input id="trackPhone" placeholder="01XXXXXXXXX">
+<button onclick="trackOrder()">🔍 আমার অর্ডার দেখুন</button></div>
+<div id="trackResult" style="padding:0 12px"></div>
 </div>
-<label id="l-link">২. তোমার লিংক / ইউজারনেম দাও</label>
-<input id="link" placeholder="https://facebook.com/yourpage  বা  @username">
-<label id="l-qty">৩. পরিমাণ (Quantity)</label>
-<input id="qty" type="number" value="1000" min="100">
-<label id="l-name">৪. তোমার নাম</label>
-<input id="name" placeholder="তোমার নাম লিখো">
-<label id="l-phone">৫. WhatsApp / ফোন নাম্বার</label>
-<input id="phone" placeholder="01XXXXXXXXX">
-<label id="l-pay">৬. পেমেন্ট মেথড সিলেক্ট করো</label>
-<div class="pay">
-<div class="on" onclick="selPay(this,'বিকাশ')"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/BKash_Logo.png"><b>bKash - বিকাশ</b><small>Send Money</small><div class="num" id="bkash-num">017XXXXXXXX</div></div>
-<div onclick="selPay(this,'নগদ')"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Nagad-Logo.png"><b>Nagad - নগদ</b><small>Send Money</small><div class="num" id="nagad-num">017XXXXXXXX</div></div>
-<div onclick="selPay(this,'রকেট')"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Rocket_Logo.png"><b>Rocket - রকেট</b><small>Send Money</small><div class="num" id="rocket-num">017XXXXXXXX</div></div>
+
+<!-- PRICE TAB -->
+<div id="tab-price" class="hide">
+<div class="box"><h2>💰 সব সার্ভিসের দাম - সার্ভিস চার্জ সহ</h2><p>প্রত্যেক সার্ভিসে বেস + সার্ভিস চার্জ আলাদা দেখানো আছে!</p></div>
+<div style="padding:0 12px"><h3 style="margin:8px 0">💵 Dollar Load</h3><div id="priceDollar"></div>
+<h3 style="margin:12px 0 8px">📘 Facebook</h3><div id="priceFB"></div>
+<h3 style="margin:12px 0 8px">📸 Instagram</h3><div id="priceIG"></div>
+<h3 style="margin:12px 0 8px">🎵 TikTok</h3><div id="priceTT"></div>
+<h3 style="margin:12px 0 8px">▶️ YouTube</h3><div id="priceYT"></div></div>
 </div>
-<label id="l-trx">৭. TrxID / Transaction ID দাও</label>
-<input id="trx" placeholder="যেমন: 9HX123ABC - বিকাশ থেকে পাওয়া SMS এর ID">
-<div class="note" id="t-note">📌 <b>নির্দেশনা:</b> উপরে দেওয়া নাম্বারে টাকা পাঠিয়ে TrxID টা এখানে দাও। ভুল TrxID দিলে অর্ডার শুরু হবে না। অর্ডার ১০ মিনিট - ২৪ ঘণ্টার মধ্যে শুরু হবে।</div>
-<button class="btn" onclick="sendOrder()" id="t-btn">🚀 অর্ডার কনফার্ম করো</button>
-<button class="btn btn2" onclick="sendWA()" id="t-btn2">💬 WhatsApp এ অর্ডার করো</button>
-</div></div><script>
-var selectedService="Facebook Followers - $1.20/1000";var selectedPay="বিকাশ";
-function sel(el,v){var all=document.querySelectorAll(".sv");for(var i=0;i<all.length;i++)all[i].classList.remove("on");el.classList.add("on");selectedService=v;}
-function selPay(el,v){var all=document.querySelectorAll(".pay div");for(var i=0;i<all.length;i++)all[i].classList.remove("on");el.classList.add("on");selectedPay=v;}
-function getData(){var adm={};try{adm=JSON.parse(localStorage.getItem("adm_pay")||"{}")}catch(e){}var bk=adm.bkash||"01325118555";var ng=adm.nagad||"01325118555";var rk=adm.rocket||"01325118555";document.getElementById("bkash-num").innerText=bk;document.getElementById("nagad-num").innerText=ng;document.getElementById("rocket-num").innerText=rk;var wa={};try{wa=JSON.parse(localStorage.getItem("adm_whatsapp")||"{}")}catch(e){}return{waNum:wa.num||"01325118555"};}
-var D=getData();
-function sendOrder(){var link=document.getElementById("link").value;var qty=document.getElementById("qty").value;var name=document.getElementById("name").value;var phone=document.getElementById("phone").value;var trx=document.getElementById("trx").value;if(!link||!name||!phone||!trx){alert("সব ঘর পূরণ করো! লিংক, নাম, ফোন, TrxID লাগবে!");return;}var orders=JSON.parse(localStorage.getItem("adm_orders")||"[]");orders.push({service:selectedService,link:link,qty:qty,name:name,phone:phone,pay:selectedPay,trx:trx,time:new Date().toLocaleString(),status:"Pending"});localStorage.setItem("adm_orders",JSON.stringify(orders));alert("✅ অর্ডার সফল! আমরা ১০ মিনিট - ২৪ ঘণ্টার মধ্যে শুরু করবো।");document.getElementById("link").value="";document.getElementById("trx").value="";}
-function sendWA(){var link=document.getElementById("link").value;var qty=document.getElementById("qty").value;var name=document.getElementById("name").value;var phone=document.getElementById("phone").value;var trx=document.getElementById("trx").value;var msg="🛒 NEW ORDER%0A%0AService: "+encodeURIComponent(selectedService)+"%0ALink: "+encodeURIComponent(link)+"%0AQuantity: "+qty+"%0AName: "+encodeURIComponent(name)+"%0APhone: "+phone+"%0APayment: "+encodeURIComponent(selectedPay)+"%0ATrxID: "+trx;window.open("https://wa.me/88"+D.waNum+"?text="+msg,"_blank");}
-var L={
-bn:{top:"অর্ডার করো - দ্রুত ডেলিভারি",title:"🛒 অর্ডার ফর্ম",back:"হোমে ফিরুন",sv:"১. সার্ভিস সিলেক্ট করো",link:"২. তোমার লিংক / ইউজারনেম দাও",qty:"৩. পরিমাণ (Quantity)",name:"৪. তোমার নাম",phone:"৫. WhatsApp / ফোন নাম্বার",pay:"৬. পেমেন্ট মেথড সিলেক্ট করো",trx:"৭. TrxID / Transaction ID দাও",note:"📌 নির্দেশনা: উপরে দেওয়া নাম্বারে টাকা পাঠিয়ে TrxID টা এখানে দাও। ভুল TrxID দিলে অর্ডার শুরু হবে না। অর্ডার ১০ মিনিট - ২৪ ঘণ্টার মধ্যে শুরু হবে।",btn:"🚀 অর্ডার কনফার্ম করো",btn2:"💬 WhatsApp এ অর্ডার করো"},
-en:{top:"Order Now - Fast Delivery",title:"🛒 Order Form",back:"Back to Home",sv:"1. Select Service",link:"2. Your Link / Username",qty:"3. Quantity",name:"4. Your Name",phone:"5. WhatsApp / Phone Number",pay:"6. Select Payment Method",trx:"7. TrxID / Transaction ID",note:"📌 Instruction: Send money to above number and put TrxID here. Wrong TrxID will not start order. Order will start in 10 min - 24 hours.",btn:"🚀 Confirm Order",btn2:"💬 Order on WhatsApp"},
-hi:{top:"ऑर्डर करो - तेज़ डिलीवरी",title:"🛒 ऑर्डर फॉर्म",back:"होम पर वापस",sv:"1. सर्विस चुनो",link:"2. तुम्हारा लिंक / यूजरनेम",qty:"3. मात्रा (Quantity)",name:"4. तुम्हारा नाम",phone:"5. WhatsApp / फोन नंबर",pay:"6. पेमेंट मेथड चुनो",trx:"7. TrxID / Transaction ID",note:"📌 निर्देश: ऊपर दिए नंबर पर पैसा भेजकर TrxID यहाँ डालो। गलत TrxID पर ऑर्डर शुरू नहीं होगा।",btn:"🚀 ऑर्डर कन्फर्म करो",btn2:"💬 WhatsApp पर ऑर्डर करो"},
-ur:{top:"آرڈر کرو - تیز ڈیلیوری",title:"🛒 آرڈر فارم",back:"ہوم پر واپس",sv:"1. سروس منتخب کرو",link:"2. تمہارا لنک / یوزرنیم",qty:"3. مقدار",name:"4. تمہارا نام",phone:"5. WhatsApp / فون نمبر",pay:"6. ادائیگی کا طریقہ منتخب کرو",trx:"7. TrxID / Transaction ID",note:"📌 ہدایت: اوپر دیے نمبر پر پیسہ بھیج کر TrxID یہاں ڈالو۔ غلط TrxID پر آرڈر شروع نہیں ہوگا۔",btn:"🚀 آرڈر کنفرم کرو",btn2:"💬 WhatsApp پر آرڈر کرو"},
-ar:{top:"اطلب الآن - تسليم سريع",title:"🛒 نموذج الطلب",back:"العودة للرئيسية",sv:"1. اختر الخدمة",link:"2. الرابط / اسم المستخدم",qty:"3. الكمية",name:"4. اسمك",phone:"5. WhatsApp / رقم الهاتف",pay:"6. اختر طريقة الدفع",trx:"7. TrxID / رقم المعاملة",note:"📌 تعليمات: أرسل المال إلى الرقم أعلاه وضع TrxID هنا. TrxID خاطئ لن يبدأ الطلب.",btn:"🚀 تأكيد الطلب",btn2:"💬 اطلب على WhatsApp"},
-es:{top:"Ordenar Ahora - Entrega Rápida",title:"🛒 Formulario de Pedido",back:"Volver a Inicio",sv:"1. Selecciona Servicio",link:"2. Tu Enlace / Usuario",qty:"3. Cantidad",name:"4. Tu Nombre",phone:"5. WhatsApp / Teléfono",pay:"6. Selecciona Método de Pago",trx:"7. TrxID / ID de Transacción",note:"📌 Instrucción: Envía dinero al número de arriba y pon TrxID aquí. TrxID incorrecto no iniciará el pedido.",btn:"🚀 Confirmar Pedido",btn2:"💬 Pedir por WhatsApp"},
-fr:{top:"Commander - Livraison Rapide",title:"🛒 Formulaire de Commande",back:"Retour Accueil",sv:"1. Choisir Service",link:"2. Ton Lien / Nom d'utilisateur",qty:"3. Quantité",name:"4. Ton Nom",phone:"5. WhatsApp / Téléphone",pay:"6. Choisir Méthode de Paiement",trx:"7. TrxID / ID de Transaction",note:"📌 Instruction: Envoie l'argent au numéro ci-dessus et mets TrxID ici. Mauvais TrxID ne lancera pas la commande.",btn:"🚀 Confirmer Commande",btn2:"💬 Commander sur WhatsApp"},
-de:{top:"Jetzt Bestellen - Schnelle Lieferung",title:"🛒 Bestellformular",back:"Zurück Home",sv:"1. Service Wählen",link:"2. Dein Link / Benutzername",qty:"3. Menge",name:"4. Dein Name",phone:"5. WhatsApp / Telefon",pay:"6. Zahlungsmethode Wählen",trx:"7. TrxID / Transaktions-ID",note:"📌 Anleitung: Sende Geld an die obige Nummer und gib TrxID hier ein. Falsche TrxID startet die Bestellung nicht.",btn:"🚀 Bestellung Bestätigen",btn2:"💬 Auf WhatsApp Bestellen"},
-zh:{top:"立即订购 - 快速交付",title:"🛒 订购表格",back:"返回首页",sv:"1. 选择服务",link:"2. 你的链接 / 用户名",qty:"3. 数量",name:"4. 你的名字",phone:"5. WhatsApp / 电话",pay:"6. 选择付款方式",trx:"7. TrxID / 交易 ID",note:"📌 说明: 将钱发送到上面的号码并在此输入 TrxID。错误的 TrxID 不会开始订单。",btn:"🚀 确认订单",btn2:"💬 在 WhatsApp 上订购"},
-pt:{top:"Pedir Agora - Entrega Rápida",title:"🛒 Formulário de Pedido",back:"Voltar Home",sv:"1. Seleciona Serviço",link:"2. Teu Link / Usuário",qty:"3. Quantidade",name:"4. Teu Nome",phone:"5. WhatsApp / Telefone",pay:"6. Seleciona Método de Pagamento",trx:"7. TrxID / ID da Transação",note:"📌 Instrução: Envia dinheiro para o número acima e coloca TrxID aqui. TrxID errado não iniciará o pedido.",btn:"🚀 Confirmar Pedido",btn2:"💬 Pedir no WhatsApp"}
-};
-function setLang(l,b){localStorage.setItem("site_lang",l);applyLang(l,b);}
-function applyLang(l,b){var bs=document.querySelectorAll(".lb");for(var i=0;i<bs.length;i++)bs[i].classList.remove("on");if(b)b.classList.add("on");else{for(var k=0;k<bs.length;k++){if(bs[k].getAttribute("onclick").indexOf("'"+l+"'")!==-1)bs[k].classList.add("on");}}var t=L[l];if(!t)return;document.getElementById("t-top").innerText=t.top;document.getElementById("t-title").innerText=t.title;document.getElementById("t-back").innerText=t.back;document.getElementById("l-sv").innerText=t.sv;document.getElementById("l-link").innerText=t.link;document.getElementById("l-qty").innerText=t.qty;document.getElementById("l-name").innerText=t.name;document.getElementById("l-phone").innerText=t.phone;document.getElementById("l-pay").innerText=t.pay;document.getElementById("l-trx").innerText=t.trx;document.getElementById("t-note").innerHTML=t.note;document.getElementById("t-btn").innerText=t.btn;document.getElementById("t-btn2").innerText=t.btn2;}
-var saved=localStorage.getItem("site_lang")||"bn";applyLang(saved,null);
-</script>
-</body>
-</html>
+
+<div class="footer">© 2026 A Digital Marketing | Client Panel<br>কোনো সমস্যা হলে WhatsApp করুন - <span id="footerWa">8801XXXXXXXXX</span><br><a href="index.html" style="color:#25D366">← হোমপেজে ফিরে যান</a></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+import { getDatabase, ref, onValue, push } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
+const firebaseConfig={apiKey:"AIzaSyA0ssLPZJTHnMojfVjwrReK87tPceAIgaQ",authDomain:"a-digital-marketing.firebaseapp.com",databaseURL:"https://a-digital-marketing-default-rtdb.firebaseio.com",projectId:"a-digital-marketing",storageBucket:"a-digital-marketing.firebasestorage.app",messagingSenderId:"43578485394",appId:"1:43578485394:web:65316a7f0b95def417544b",measurementId:"G-WJT0FX3EMN"};
+const app=initializeApp(firebaseConfig);const db=getDatabase(app);
+let D={rate:135,fb:{},ig:{},tt:{},yt:{},dollar:{},payments:{}};
+let services=[];
+function num(v,d){let n=parseFloat(v);return isNaN(n)?d:n}
+function calc(dollar,sc){let base=Math.round(dollar*D.rate);let s=num(sc,0);return {base,sc:s,total:base+s}}
+function priceHtml(base,sc,total,dollar){return `<div class="price-box">বেস: <b>${base} ৳</b> ${dollar?`(${dollar}$ x ${D.rate} ৳)`:''}<br><span class="sc">🧾 সার্ভিস চার্জ: ${sc} ৳</span><br><span class="total">✅ মোট: ${total} ৳</span></div>`}
+function buildServices(){
+ services=[];
+ // Dollar
+ let dl=D.dollar;[{k:'5',l:'$5 Dollar Load',b:dl.dollar_5_base,s:dl.dollar_5_sc},{k:'10',l:'$10 Dollar Load',b:dl.dollar_10_base,s:dl.dollar_10_sc},{k:'20',l:'$20 Dollar Load',b:dl.dollar_20_base,s:dl.dollar_20_sc},{k:'50',l:'$50 Dollar Load',b:dl.dollar_50_base,s:dl.dollar_50_sc},{k:'100',l:'$100 Dollar Load',b:dl.dollar_100_base,s:dl.dollar_100_sc}].forEach(x=>{let b=num(x.b,0)||parseInt(x.k)*D.rate;let s=num(x.s,0);services.push({name:x.l,base:b,sc:s,total:b+s,isTaka:true})});
+ // Facebook
+ let f=D.fb;[{n:'Facebook Weekly Basic',d:f.fb_weekly_basic,dd:15,s:f.fb_weekly_basic_sc},{n:'Facebook Weekly Pro',d:f.fb_weekly_pro,dd:30,s:f.fb_weekly_pro_sc},{n:'Facebook Weekly Premium',d:f.fb_weekly_premium,dd:50,s:f.fb_weekly_premium_sc},{n:'Facebook Monthly Basic',d:f.fb_monthly_basic,dd:49,s:f.fb_monthly_basic_sc},{n:'Facebook Monthly Pro',d:f.fb_monthly_pro,dd:99,s:f.fb_monthly_pro_sc},{n:'Facebook Monthly Premium',d:f.fb_monthly_premium,dd:199,s:f.fb_monthly_premium_sc},{n:'Facebook Followers 1000',d:f.fb_followers,dd:1.20,s:f.fb_followers_sc},{n:'Facebook Page Likes 1000',d:f.fb_page_likes,dd:0.90,s:f.fb_page_likes_sc}].forEach(x=>{let c=calc(num(x.d,x.dd),x.s);services.push({name:x.n,base:c.base,sc:c.sc,total:c.total,dollar:num(x.d,x.dd)})});
+ let ig=D.ig;[{n:'Instagram Followers 1000',d:ig.ig_followers,dd:1.5,s:ig.ig_followers_sc},{n:'Instagram Likes 1000',d:ig.ig_likes,dd:0.8,s:ig.ig_likes_sc},{n:'Instagram Views 1000',d:ig.ig_views,dd:0.5,s:ig.ig_views_sc}].forEach(x=>{let c=calc(num(x.d,x.dd),x.s);services.push({name:x.n,base:c.base,sc:c.sc,total:c.total,dollar:num(x.d,x.dd)})});
+ let tt=D.tt;[{n:'TikTok Followers 1000',d:tt.tt_followers,dd:1.2,s:tt.tt_followers_sc},{n:'TikTok Likes 1000',d:tt.tt_likes,dd:0.6,s:tt.tt_likes_sc},{n:'TikTok Views 1000',d:tt.tt_views,dd:0.3,s:tt.tt_views_sc}].forEach(x=>{let c=calc(num(x.d,x.dd),x.s);services.push({name:x.n,base:c.base,sc:c.sc,total:c.total,dollar:num(x.d,x.dd)})});
+ let yt=D.yt;[{n:'YouTube Subscriber 1000',d:yt.yt_sub,dd:8,s:yt.yt_sub_sc},{n:'YouTube Views 1000',d:yt.yt_views,dd:1.5,s:yt.yt_views_sc}].forEach(x=>{let c=calc(num(x.d,x.dd),x.s);services.push({name:x.n,base:c.base,sc:c.sc,total:c.total,dollar:num(x.d,x.dd)})});
+ // Select
+ let sel=document.getElementById('serviceSelect');sel.innerHTML=services.map((s,i)=>`<option value="${i}">${s.name} - ${s.total} ৳ (সার্ভিস চার্জ সহ)</option>`).join('');
+ updateServicePrice();renderPriceTab();
+}
+window.showTab=function(t){['order','track','price'].forEach(x=>{document.getElementById('tab-'+x).classList.toggle('hide',x!==t);document.getElementById('tab'+x.charAt(0).toUpperCase()+x.slice(1)).classList.toggle('active',x===t)})};
+window.updateServicePrice=function(){let i=parseInt(document.getElementById('serviceSelect').value||0);let s=services[i];if(!s)return;document.getElementById('servicePriceBox').innerHTML=`<div class="card"><h3>${s.name}</h3>${priceHtml(s.base,s.sc,s.total,s.dollar)}</div>`;updatePay()};
+window.updatePay=function(){let m=document.getElementById('cMethod').value;let n=D.payments[m.toLowerCase()]||D.payments.bkash||'';let i=parseInt(document.getElementById('serviceSelect').value||0);let s=services[i];document.getElementById('payBox').innerHTML=`<b>${m} নাম্বার:</b> ${n}<br><b>পাঠাবেন:</b> ${s?s.total:0} ৳ (বেস + সার্ভিস চার্জ সহ)`};
+function renderPriceTab(){
+ let h='';
+ services.filter(s=>s.name.includes('Dollar')).forEach(s=>{h+=`<div class="card"><h3>${s.name}</h3>${priceHtml(s.base,s.sc,s.total)}</div>`});document.getElementById('priceDollar').innerHTML=h;
+ h='';services.filter(s=>s.name.includes('Facebook')).forEach(s=>{h+=`<div class="card"><h3>${s.name}</h3>${priceHtml(s.base,s.sc,s.total,s.dollar)}</div>`});document.getElementById('priceFB').innerHTML=h;
+ h='';services.filter(s=>s.name.includes('Instagram')).forEach(s=>{h+=`<div class="card"><h3>${s.name}</h3>${priceHtml(s.base,s.sc,s.total,s.dollar)}</div>`});document.getElementById('priceIG').innerHTML=h;
+ h='';services.filter(s=>s.name.includes('TikTok')).forEach(s=>{h+=`<div class="card"><h3>${s.name}</h3>${priceHtml(s.base,s.sc,s.total,s.dollar)}</div>`});document.getElementById('priceTT').innerHTML=h;
+ h='';services.filter(s=>s.name.includes('YouTube')).forEach(s=>{h+=`<div class="card"><h3>${s.name}</h3>${priceHtml(s.base,s.sc,s.total,s.dollar)}</div>`});document.getElementById('priceYT').innerHTML=h;
+}
+window.submitClientOrder=function(){let i=parseInt(document.getElementById('serviceSelect').value||0);let s=services[i];let name=document.getElementById('cName').value.trim();let phone=document.getElementById('cPhone').value.trim();let trx=document.getElementById('cTrx').value.trim();let link=document.getElementById('cLink').value.trim();if(!name||!phone||!trx){alert('নাম, ফোন, TrxID লিখুন!');return}push(ref(db,'orders/'),{name,phone,method:document.getElementById('cMethod').value,amount:s.total,base:s.base,serviceCharge:s.sc,service:s.name,trx,link,status:'pending',time:new Date().toISOString()}).then(()=>{alert('✅ অর্ডার হইছে! My Order ট্যাবে গিয়ে ট্র্যাক করতে পারবেন!');showTab('track');document.getElementById('trackPhone').value=phone})};
+window.trackOrder=function(){let ph=document.getElementById('trackPhone').value.trim();if(!ph){alert('ফোন নাম্বার লিখুন!');return}onValue(ref(db,'orders/'),(snap)=>{let d=snap.val();let box=document.getElementById('trackResult');box.innerHTML='';if(!d){box.innerHTML='<p>কোনো অর্ডার পাওয়া যায় নাই</p>';return}let found=false;for(let id in d){let o=d[id];if(o.phone==ph){found=true;let badge=o.status=='approved'?'<span class="badge approved">✅ Approved - কাজ চলছে</span>':'<span class="badge pending">⏳ Pending - Admin দেখছে</span>';box.innerHTML+=`<div class="order-card"><b>${o.service||o.name}</b> ${badge}<br>💰 মোট: <b>${o.amount} ৳</b> (বেস ${o.base||''} + চার্জ ${o.serviceCharge||''})<br>🔑 TrxID: ${o.trx||''}<br>📱 ${o.phone||''} | 💳 ${o.method||''}</div>`}}if(!found)box.innerHTML='<p style="text-align:center;padding:12px">এই নাম্বারে কোনো অর্ডার নাই!</p>'},{onlyOnce:true})};
+onValue(ref(db,'settings/dollarRate'),(s)=>{if(s.val()&&s.val().dollarRate){D.rate=num(s.val().dollarRate,135);document.getElementById('showRate').innerText=D.rate;buildServices()}});
+onValue(ref(db,'packages/facebook/'),(s)=>{if(s.val()){D.fb=s.val();buildServices()}});
+onValue(ref(db,'packages/instagram/'),(s)=>{if(s.val()){D.ig=s.val();buildServices()}});
+onValue(ref(db,'packages/tiktok/'),(s)=>{if(s.val()){D.tt=s.val();buildServices()}});
+onValue(ref(db,'packages/youtube/'),(s)=>{if(s.val()){D.yt=s.val();buildServices()}});
+onValue(ref(db,'packages/dollar/'),(s)=>{if(s.val()){D.dollar=s.val();buildServices()}});
+onValue(ref(db,'payments/'),(s)=>{if(s.val()){D.payments=s.val();document.getElementById('footerWa').innerText=s.val().whatsapp||'';document.getElementById('waBtn').href='https://wa.me/'+(s.val().whatsapp||'')}});
+buildServices();
+</script></body></html>
