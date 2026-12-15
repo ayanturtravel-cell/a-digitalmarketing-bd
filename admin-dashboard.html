@@ -1,34 +1,80 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Panel - Edit All</title>
-<style>body{font-family:Arial;background:#f0f2f5;padding:15px;margin:0}h1{text-align:center}.box{background:#fff;padding:20px;border-radius:20px;max-width:600px;margin:15px auto;box-shadow:0 4px 12px rgba(0,0,0,.08)}h2{margin-top:0}label{font-weight:700;display:block;margin-top:13px}input{width:100%;padding:12px;margin-top:5px;border:1px solid #ddd;border-radius:12px;font-size:15px;box-sizing:border-box}button{width:100%;padding:14px;background:#25D366;color:#fff;border:none;border-radius:25px;font-weight:800;margin-top:16px;font-size:16px;cursor:pointer}.btn-blue{background:#1877F2}.btn-orange{background:#F6921E}.btn-purple{background:#8A2A8B}.btn-red{background:#ff3b30;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.btn-green{background:#25D366;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.order{background:#fff;padding:15px;border-radius:15px;margin:10px auto;max-width:600px;box-shadow:0 2px 8px rgba(0,0,0,.1)}.edit-row{display:flex;gap:8px;align-items:center}.edit-row input{flex:1}.edit-row button{width:90px;padding:11px;margin-top:5px}.ok{background:#d4edda;padding:12px;border-radius:10px;text-align:center;margin-top:12px;display:none}</style></head>
-<body><h1>🔐 Admin Panel - Edit All</h1>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin - All Services Rate</title>
+<style>body{font-family:Arial;background:#f0f2f5;padding:12px;margin:0}h1{text-align:center;font-size:20px}.box{background:#fff;padding:18px;border-radius:18px;max-width:600px;margin:12px auto;box-shadow:0 4px 12px rgba(0,0,0,.08)}h2{margin:0}h3{margin:20px 0 5px;color:#1877F2}label{font-weight:700;display:block;margin-top:12px;font-size:14px}input{width:100%;padding:12px;margin-top:5px;border:1px solid #ddd;border-radius:12px;font-size:15px;box-sizing:border-box}button{width:100%;padding:14px;background:#25D366;color:#fff;border:none;border-radius:25px;font-weight:800;margin-top:15px;font-size:16px;cursor:pointer}.btn-blue{background:#1877F2}.btn-purple{background:#8A2A8B}.btn-orange{background:#F6921E}.btn-red{background:#ff3b30;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.btn-green{background:#25D366;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.order{background:#fff;padding:15px;border-radius:15px;margin:10px auto;max-width:600px;box-shadow:0 2px 8px rgba(0,0,0,.1)}.edit-row{display:flex;gap:8px}.edit-row input{flex:1}.edit-row button{width:90px;padding:11px;margin-top:5px}.ok{background:#d4edda;padding:12px;border-radius:10px;text-align:center;margin-top:12px;display:none}</style></head>
+<body><h1>🔐 Admin - সকল সার্ভিসের রেট Edit</h1>
 
-<div class="box"><h2>💰 Price Edit - রেট চেঞ্জ</h2>
-<label>Facebook Price</label><input id="facebook" type="number" placeholder="499">
-<label>Instagram Price</label><input id="instagram" type="number" placeholder="499">
-<label>TikTok Price</label><input id="tiktok" type="number" placeholder="499">
-<label>YouTube Price</label><input id="youtube" type="number" placeholder="999">
-<label>WhatsApp Price</label><input id="whatsapp" type="number" placeholder="499">
-<label>Telegram Price</label><input id="telegram" type="number" placeholder="399">
-<label>Website Price</label><input id="web" type="number" placeholder="2999">
-<button onclick="savePrice()">💾 Save Price - পুরো সাইটে লাইভ হবে</button></div>
+<div class="box"><h2>🏠 Homepage From Price</h2>
+<label>Facebook From</label><input id="facebook" type="number">
+<label>Instagram From</label><input id="instagram" type="number">
+<label>TikTok From</label><input id="tiktok" type="number">
+<label>YouTube From</label><input id="youtube" type="number">
+<label>WhatsApp From</label><input id="whatsapp" type="number">
+<label>Telegram From</label><input id="telegram" type="number">
+<label>Website From</label><input id="web" type="number">
+<button onclick="savePrice()">💾 Save Homepage Price</button></div>
+
+<div class="box"><h2>📘 Facebook - সব সার্ভিস</h2>
+<label>Weekly Basic ($)</label><input id="fb_weekly_basic" type="number" placeholder="15">
+<label>Weekly Pro ($)</label><input id="fb_weekly_pro" type="number" placeholder="30">
+<label>Weekly Premium ($)</label><input id="fb_weekly_premium" type="number" placeholder="50">
+<label>Monthly Basic ($)</label><input id="fb_monthly_basic" type="number" placeholder="49">
+<label>Monthly Pro ($)</label><input id="fb_monthly_pro" type="number" placeholder="99">
+<label>Monthly Premium ($)</label><input id="fb_monthly_premium" type="number" placeholder="199">
+<label>Followers $ / 1000</label><input id="fb_followers" type="number" step="0.01" placeholder="1.20">
+<label>Page Likes $ / 1000</label><input id="fb_page_likes" type="number" step="0.01" placeholder="0.90">
+<button class="btn-blue" onclick="saveFB()">💾 Save Facebook</button></div>
+
+<div class="box"><h2>📸 Instagram - সব সার্ভিস</h2>
+<label>Followers $ / 1000</label><input id="ig_followers" type="number" step="0.01" placeholder="1.50">
+<label>Post Like $ / 1000</label><input id="ig_likes" type="number" step="0.01" placeholder="0.80">
+<label>Reels Views $ / 1000</label><input id="ig_views" type="number" step="0.01" placeholder="0.50">
+<label>Story Views $ / 1000</label><input id="ig_story" type="number" step="0.01" placeholder="0.40">
+<button class="btn-purple" onclick="saveIG()">💾 Save Instagram</button></div>
+
+<div class="box"><h2>🎵 TikTok - সব সার্ভিস</h2>
+<label>Followers $ / 1000</label><input id="tt_followers" type="number" step="0.01" placeholder="1.20">
+<label>Likes $ / 1000</label><input id="tt_likes" type="number" step="0.01" placeholder="0.60">
+<label>Views $ / 1000</label><input id="tt_views" type="number" step="0.01" placeholder="0.30">
+<button style="background:#000" onclick="saveTT()">💾 Save TikTok</button></div>
+
+<div class="box"><h2>▶️ YouTube - সব সার্ভিস</h2>
+<label>Subscriber $ / 1000</label><input id="yt_sub" type="number" step="0.01" placeholder="8.00">
+<label>Views $ / 1000</label><input id="yt_views" type="number" step="0.01" placeholder="1.50">
+<label>Likes $ / 1000</label><input id="yt_likes" type="number" step="0.01" placeholder="0.90">
+<label>Watch Time $ / 1000 hrs</label><input id="yt_watch" type="number" step="0.01" placeholder="12.00">
+<button class="btn-red" style="width:100%" onclick="saveYT()">💾 Save YouTube</button></div>
+
+<div class="box"><h2>💚 WhatsApp - সব সার্ভিস</h2>
+<label>Channel Followers $ / 1000</label><input id="wa_followers" type="number" step="0.01" placeholder="1.00">
+<label>Bulk Message $ / 1000</label><input id="wa_bulk" type="number" step="0.01" placeholder="5.00">
+<label>Group Members $ / 1000</label><input id="wa_group" type="number" step="0.01" placeholder="2.00">
+<button onclick="saveWA()">💾 Save WhatsApp</button></div>
+
+<div class="box"><h2>✈️ Telegram - সব সার্ভিস</h2>
+<label>Channel Members $ / 1000</label><input id="tg_members" type="number" step="0.01" placeholder="1.10">
+<label>Post Views $ / 1000</label><input id="tg_views" type="number" step="0.01" placeholder="0.35">
+<label>Reactions $ / 1000</label><input id="tg_react" type="number" step="0.01" placeholder="0.50">
+<button class="btn-blue" onclick="saveTG()">💾 Save Telegram</button></div>
+
+<div class="box"><h2>🌐 Website - সব সার্ভিস</h2>
+<label>Landing Page ($)</label><input id="web_landing" type="number" placeholder="49">
+<label>Business Website ($)</label><input id="web_business" type="number" placeholder="99">
+<label>E-Commerce Website ($)</label><input id="web_ecom" type="number" placeholder="199">
+<button class="btn-orange" onclick="saveWEB()">💾 Save Website</button></div>
 
 <div class="box"><h2>💳 Payment Number Edit</h2>
-<label>bKash Number</label><div class="edit-row"><input id="bkashNum" placeholder="01325-118555"><button class="btn-blue" onclick="saveOnePayment('bkash')">Edit</button></div>
-<label>Nagad Number</label><div class="edit-row"><input id="nagadNum" placeholder="01325-118555"><button class="btn-blue" onclick="saveOnePayment('nagad')">Edit</button></div>
-<label>Rocket Number</label><div class="edit-row"><input id="rocketNum" placeholder="01325-118555"><button class="btn-blue" onclick="saveOnePayment('rocket')">Edit</button></div>
-<label>WhatsApp Number</label><div class="edit-row"><input id="waNum" placeholder="8801325118555"><button class="btn-blue" onclick="saveOnePayment('whatsapp')">Edit</button></div>
-<button onclick="saveAllPayment()">💾 Save All Payment Numbers</button></div>
+<label>bKash</label><div class="edit-row"><input id="bkashNum"><button class="btn-blue" onclick="saveOnePayment('bkash')">Edit</button></div>
+<label>Nagad</label><div class="edit-row"><input id="nagadNum"><button class="btn-blue" onclick="saveOnePayment('nagad')">Edit</button></div>
+<label>Rocket</label><div class="edit-row"><input id="rocketNum"><button class="btn-blue" onclick="saveOnePayment('rocket')">Edit</button></div>
+<label>WhatsApp</label><div class="edit-row"><input id="waNum"><button class="btn-blue" onclick="saveOnePayment('whatsapp')">Edit</button></div>
+<button onclick="saveAllPayment()">💾 Save All Payments</button></div>
 
-<div class="box"><h2>🖼️ Banner Edit</h2>
-<label>Banner Image Link</label><input id="bannerUrl" placeholder="https://.../banner.jpg">
-<button class="btn-purple" onclick="saveBanner()">💾 Save Banner</button></div>
-
-<div class="box"><h2>📢 Notice / Offer Edit</h2>
-<label>হোমপেজে দেখানো নোটিশ</label><input id="noticeText" placeholder="ঈদ অফার - ২০% ছাড় চলতেছে!">
+<div class="box"><h2>🖼️ Banner / Notice</h2>
+<label>Banner Link</label><input id="bannerUrl">
+<button class="btn-purple" onclick="saveBanner()">💾 Save Banner</button>
+<label>Notice</label><input id="noticeText">
 <button class="btn-orange" onclick="saveNotice()">💾 Save Notice</button></div>
 
-<h2 style="text-align:center">📩 Payment Orders - Approve / Edit</h2>
-<div id="orders"></div>
+<h2 style="text-align:center">📩 Orders</h2><div id="orders"></div>
 <div id="okMsg" class="ok">✅ Saved!</div>
 
 <script type="module">
@@ -37,17 +83,25 @@ import { getDatabase, ref, set, onValue, update, remove } from "https://www.gsta
 const firebaseConfig={apiKey:"AIzaSyA0ssLPZJTHnMojfVjwrReK87tPceAIgaQ",authDomain:"a-digital-marketing.firebaseapp.com",databaseURL:"https://a-digital-marketing-default-rtdb.firebaseio.com",projectId:"a-digital-marketing",storageBucket:"a-digital-marketing.firebasestorage.app",messagingSenderId:"43578485394",appId:"1:43578485394:web:65316a7f0b95def417544b",measurementId:"G-WJT0FX3EMN"};
 const app=initializeApp(firebaseConfig);const db=getDatabase(app);
 function showOk(){let e=document.getElementById('okMsg');e.style.display='block';setTimeout(()=>e.style.display='none',2500)}
-onValue(ref(db,'prices/'),(s)=>{let d=s.val();if(!d)return;for(let k in d){if(document.getElementById(k))document.getElementById(k).value=d[k]}});
-onValue(ref(db,'payments/'),(s)=>{let d=s.val();if(!d)return;if(document.getElementById('bkashNum'))document.getElementById('bkashNum').value=d.bkash||'';if(document.getElementById('nagadNum'))document.getElementById('nagadNum').value=d.nagad||'';if(document.getElementById('rocketNum'))document.getElementById('rocketNum').value=d.rocket||'';if(document.getElementById('waNum'))document.getElementById('waNum').value=d.whatsapp||'';});
-onValue(ref(db,'settings/banner'),(s)=>{if(s.val()&&document.getElementById('bannerUrl'))document.getElementById('bannerUrl').value=s.val()});
-onValue(ref(db,'settings/notice'),(s)=>{if(s.val()&&document.getElementById('noticeText'))document.getElementById('noticeText').value=s.val()});
-window.savePrice=function(){let data={facebook:document.getElementById('facebook').value||499,instagram:document.getElementById('instagram').value||499,tiktok:document.getElementById('tiktok').value||499,youtube:document.getElementById('youtube').value||999,whatsapp:document.getElementById('whatsapp').value||499,telegram:document.getElementById('telegram').value||399,web:document.getElementById('web').value||2999};set(ref(db,'prices/'),data).then(()=>{showOk();alert('✅ Price Saved! পুরো সাইটে চেঞ্জ হয়ে গেছে!')})};
-window.saveOnePayment=function(key){let map={bkash:'bkashNum',nagad:'nagadNum',rocket:'rocketNum',whatsapp:'waNum'};let val=document.getElementById(map[key]).value;update(ref(db,'payments/'),{[key]:val}).then(()=>{showOk();alert('✅ '+key+' Number Saved: '+val)})};
-window.saveAllPayment=function(){let data={bkash:document.getElementById('bkashNum').value,nagad:document.getElementById('nagadNum').value,rocket:document.getElementById('rocketNum').value,whatsapp:document.getElementById('waNum').value};set(ref(db,'payments/'),data).then(()=>{showOk();alert('✅ All Payment Numbers Saved!')})};
-window.saveBanner=function(){let v=document.getElementById('bannerUrl').value;set(ref(db,'settings/banner'),v).then(()=>{showOk();alert('✅ Banner Saved!')})};
-window.saveNotice=function(){let v=document.getElementById('noticeText').value;set(ref(db,'settings/notice'),v).then(()=>{showOk();alert('✅ Notice Saved!')})};
-onValue(ref(db,'orders/'),(s)=>{let d=s.val();let box=document.getElementById('orders');box.innerHTML='';if(!d){box.innerHTML='<p style="text-align:center">কোনো অর্ডার নাই</p>';return;}for(let id in d){let o=d[id];box.innerHTML+=`<div class="order"><b>${o.method} - ${o.amount}৳</b><br>👤 ${o.name||''} | 📱 ${o.phone||''}<br>🔑 TrxID: <b>${o.trx||''}</b> ${o.cardLast4? '| 💳 ....'+o.cardLast4:''}<br>📌 Status: <b>${o.status}</b><br><button class="btn-green" onclick="approveOrder('${id}')">✅ Approve</button><button class="btn-red" onclick="rejectOrder('${id}')">❌ Reject</button><button class="btn-blue" style="width:auto;padding:9px 16px;border-radius:20px;margin-top:5px" onclick="editOrder('${id}','${o.trx||''}')">✏️ Edit TrxID</button></div>`}});
+function loadTo(path){onValue(ref(db,path),(s)=>{let d=s.val();if(!d)return;for(let k in d){if(document.getElementById(k))document.getElementById(k).value=d[k]}})}
+loadTo('prices/');loadTo('packages/facebook/');loadTo('packages/instagram/');loadTo('packages/tiktok/');loadTo('packages/youtube/');loadTo('packages/whatsapp/');loadTo('packages/telegram/');loadTo('packages/website/');
+onValue(ref(db,'payments/'),(s)=>{let d=s.val();if(!d)return;document.getElementById('bkashNum').value=d.bkash||'';document.getElementById('nagadNum').value=d.nagad||'';document.getElementById('rocketNum').value=d.rocket||'';document.getElementById('waNum').value=d.whatsapp||''});
+onValue(ref(db,'settings/banner'),(s)=>{if(s.val())document.getElementById('bannerUrl').value=s.val()});
+onValue(ref(db,'settings/notice'),(s)=>{if(s.val())document.getElementById('noticeText').value=s.val()});
+function get(id,def){return document.getElementById(id).value||def}
+window.savePrice=function(){set(ref(db,'prices/'),{facebook:get('facebook',499),instagram:get('instagram',499),tiktok:get('tiktok',499),youtube:get('youtube',999),whatsapp:get('whatsapp',499),telegram:get('telegram',399),web:get('web',2999)}).then(()=>{showOk();alert('✅ Homepage Saved!')})};
+window.saveFB=function(){set(ref(db,'packages/facebook/'),{fb_weekly_basic:get('fb_weekly_basic',15),fb_weekly_pro:get('fb_weekly_pro',30),fb_weekly_premium:get('fb_weekly_premium',50),fb_monthly_basic:get('fb_monthly_basic',49),fb_monthly_pro:get('fb_monthly_pro',99),fb_monthly_premium:get('fb_monthly_premium',199),fb_followers:get('fb_followers',1.20),fb_page_likes:get('fb_page_likes',0.90)}).then(()=>{showOk();alert('✅ Facebook Saved!')})};
+window.saveIG=function(){set(ref(db,'packages/instagram/'),{ig_followers:get('ig_followers',1.5),ig_likes:get('ig_likes',0.8),ig_views:get('ig_views',0.5),ig_story:get('ig_story',0.4)}).then(()=>{showOk();alert('✅ Instagram Saved!')})};
+window.saveTT=function(){set(ref(db,'packages/tiktok/'),{tt_followers:get('tt_followers',1.2),tt_likes:get('tt_likes',0.6),tt_views:get('tt_views',0.3)}).then(()=>{showOk();alert('✅ TikTok Saved!')})};
+window.saveYT=function(){set(ref(db,'packages/youtube/'),{yt_sub:get('yt_sub',8),yt_views:get('yt_views',1.5),yt_likes:get('yt_likes',0.9),yt_watch:get('yt_watch',12)}).then(()=>{showOk();alert('✅ YouTube Saved!')})};
+window.saveWA=function(){set(ref(db,'packages/whatsapp/'),{wa_followers:get('wa_followers',1),wa_bulk:get('wa_bulk',5),wa_group:get('wa_group',2)}).then(()=>{showOk();alert('✅ WhatsApp Saved!')})};
+window.saveTG=function(){set(ref(db,'packages/telegram/'),{tg_members:get('tg_members',1.10),tg_views:get('tg_views',0.35),tg_react:get('tg_react',0.5)}).then(()=>{showOk();alert('✅ Telegram Saved!')})};
+window.saveWEB=function(){set(ref(db,'packages/website/'),{web_landing:get('web_landing',49),web_business:get('web_business',99),web_ecom:get('web_ecom',199)}).then(()=>{showOk();alert('✅ Website Saved!')})};
+window.saveOnePayment=function(key){let map={bkash:'bkashNum',nagad:'nagadNum',rocket:'rocketNum',whatsapp:'waNum'};update(ref(db,'payments/'),{[key]:document.getElementById(map[key]).value}).then(()=>{showOk();alert('✅ '+key+' Saved!')})};
+window.saveAllPayment=function(){set(ref(db,'payments/'),{bkash:get('bkashNum',''),nagad:get('nagadNum',''),rocket:get('rocketNum',''),whatsapp:get('waNum','')}).then(()=>{showOk();alert('✅ All Payments Saved!')})};
+window.saveBanner=function(){set(ref(db,'settings/banner'),get('bannerUrl','')).then(()=>{showOk();alert('✅ Banner Saved!')})};
+window.saveNotice=function(){set(ref(db,'settings/notice'),get('noticeText','')).then(()=>{showOk();alert('✅ Notice Saved!')})};
+onValue(ref(db,'orders/'),(s)=>{let d=s.val();let box=document.getElementById('orders');box.innerHTML='';if(!d){box.innerHTML='<p style="text-align:center">কোনো অর্ডার নাই</p>';return;}for(let id in d){let o=d[id];box.innerHTML+=`<div class="order"><b>${o.method} - ${o.amount}৳</b><br>👤 ${o.name||''} | 📱 ${o.phone||''}<br>🔑 TrxID: <b>${o.trx||''}</b><br>📌 Status: <b>${o.status}</b><br><button class="btn-green" onclick="approveOrder('${id}')">✅ Approve</button><button class="btn-red" onclick="rejectOrder('${id}')">❌ Reject</button></div>`}});
 window.approveOrder=function(id){update(ref(db,'orders/'+id),{status:'approved'});alert('✅ Approved!')};
 window.rejectOrder=function(id){if(confirm('Reject করবা?'))remove(ref(db,'orders/'+id))};
-window.editOrder=function(id,oldTrx){let n=prompt('নতুন TrxID দাও:',oldTrx);if(n)update(ref(db,'orders/'+id),{trx:n}).then(()=>alert('✅ TrxID Edit Done!'))};
 </script></body></html>
