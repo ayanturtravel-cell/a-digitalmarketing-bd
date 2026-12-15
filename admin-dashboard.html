@@ -1,7 +1,53 @@
-<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Dashboard</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#f1f5f9}.top{background:#0f172a;color:white;padding:15px;text-align:center}.menu{background:white;display:flex;gap:8px;overflow-x:auto;padding:10px;white-space:nowrap}.menu a{text-decoration:none;background:#e2e8f0;color:#111;padding:10px 15px;border-radius:20px;font-weight:bold;font-size:13px}.menu a.active{background:#22c55e;color:white}.wrap{max-width:700px;margin:0 auto;padding:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.box{background:white;padding:20px;border-radius:18px;text-align:center}.box b{font-size:28px;display:block}.lang{margin-top:10px;text-align:center}.lang button{padding:7px 10px;margin:2px;border:none;border-radius:20px;cursor:pointer;font-weight:bold}</style></head><body>
-<script>if(localStorage.getItem("adm_logged")!=="yes") location.href="admin.html";</script>
-<div class="top">📊 Dashboard Overview | A Digital Marketing BD</div>
-<div class="menu"><a href="admin-dashboard.html" class="active">📊 Dashboard</a><a href="admin-orders.html">📦 Orders</a><a href="admin-clients.html">👥 Clients</a><a href="admin-payments.html">💵 Payments</a><a href="admin-settings.html">⚙️ Settings</a><a href="index.html">🌐 Website</a><a href="#" onclick="logout()">🚪 Logout</a></div>
-<div class="wrap"><div class="grid"><div class="box"><b id="tOrder">0</b><span>📦 মোট অর্ডার</span></div><div class="box"><b id="tClient">0</b><span>👥 মোট ক্লাইন্ট</span></div><div class="box"><b id="tPending">0</b><span>⏳ Pending</span></div><div class="box"><b id="tDone">0</b><span>✅ Delivered</span></div></div>
-<div class="lang"><button onclick="setLang('bn')">🇧🇩 বাংলা</button><button onclick="setLang('en')">🇺🇸 English</button><button onclick="setLang('hi')">🇮🇳 Hindi</button><button onclick="setLang('ur')">🇵🇰 Urdu</button><button onclick="setLang('ar')">🇸🇦 Arabic</button><button onclick="setLang('es')">🇪🇸 Spanish</button><button onclick="setLang('fr')">🇫🇷 French</button><button onclick="setLang('de')">🇩🇪 German</button><button onclick="setLang('zh')">🇨🇳 Chinese</button><button onclick="setLang('pt')">🇵🇹 Portuguese</button></div></div>
-<script>function logout(){localStorage.removeItem("adm_logged");location.href="admin.html";}function setLang(l){localStorage.setItem("adm_lang",l);alert("ভাষা বদলাইছে: "+l);}var o=JSON.parse(localStorage.getItem("adm_orders")||"[]");document.getElementById("tOrder").innerText=o.length;var c=new Set(o.map(x=>x.client));document.getElementById("tClient").innerText=c.size;document.getElementById("tPending").innerText=o.filter(x=>x.status.includes("Pending")).length;document.getElementById("tDone").innerText=o.filter(x=>x.status.includes("Delivered")).length;</script></body></html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Panel - Edit All</title>
+<style>body{font-family:Arial;background:#f0f2f5;padding:15px;margin:0}h1{text-align:center}.box{background:#fff;padding:20px;border-radius:20px;max-width:600px;margin:15px auto;box-shadow:0 4px 12px rgba(0,0,0,.08)}h2{margin-top:0}label{font-weight:700;display:block;margin-top:13px}input{width:100%;padding:12px;margin-top:5px;border:1px solid #ddd;border-radius:12px;font-size:15px;box-sizing:border-box}button{width:100%;padding:14px;background:#25D366;color:#fff;border:none;border-radius:25px;font-weight:800;margin-top:16px;font-size:16px;cursor:pointer}.btn-blue{background:#1877F2}.btn-orange{background:#F6921E}.btn-purple{background:#8A2A8B}.btn-red{background:#ff3b30;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.btn-green{background:#25D366;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.order{background:#fff;padding:15px;border-radius:15px;margin:10px auto;max-width:600px;box-shadow:0 2px 8px rgba(0,0,0,.1)}.edit-row{display:flex;gap:8px;align-items:center}.edit-row input{flex:1}.edit-row button{width:90px;padding:11px;margin-top:5px}.ok{background:#d4edda;padding:12px;border-radius:10px;text-align:center;margin-top:12px;display:none}</style></head>
+<body><h1>🔐 Admin Panel - Edit All</h1>
+
+<div class="box"><h2>💰 Price Edit - রেট চেঞ্জ</h2>
+<label>Facebook Price</label><input id="facebook" type="number" placeholder="499">
+<label>Instagram Price</label><input id="instagram" type="number" placeholder="499">
+<label>TikTok Price</label><input id="tiktok" type="number" placeholder="499">
+<label>YouTube Price</label><input id="youtube" type="number" placeholder="999">
+<label>WhatsApp Price</label><input id="whatsapp" type="number" placeholder="499">
+<label>Telegram Price</label><input id="telegram" type="number" placeholder="399">
+<label>Website Price</label><input id="web" type="number" placeholder="2999">
+<button onclick="savePrice()">💾 Save Price - পুরো সাইটে লাইভ হবে</button></div>
+
+<div class="box"><h2>💳 Payment Number Edit</h2>
+<label>bKash Number</label><div class="edit-row"><input id="bkashNum" placeholder="01325-118555"><button class="btn-blue" onclick="saveOnePayment('bkash')">Edit</button></div>
+<label>Nagad Number</label><div class="edit-row"><input id="nagadNum" placeholder="01325-118555"><button class="btn-blue" onclick="saveOnePayment('nagad')">Edit</button></div>
+<label>Rocket Number</label><div class="edit-row"><input id="rocketNum" placeholder="01325-118555"><button class="btn-blue" onclick="saveOnePayment('rocket')">Edit</button></div>
+<label>WhatsApp Number</label><div class="edit-row"><input id="waNum" placeholder="8801325118555"><button class="btn-blue" onclick="saveOnePayment('whatsapp')">Edit</button></div>
+<button onclick="saveAllPayment()">💾 Save All Payment Numbers</button></div>
+
+<div class="box"><h2>🖼️ Banner Edit</h2>
+<label>Banner Image Link</label><input id="bannerUrl" placeholder="https://.../banner.jpg">
+<button class="btn-purple" onclick="saveBanner()">💾 Save Banner</button></div>
+
+<div class="box"><h2>📢 Notice / Offer Edit</h2>
+<label>হোমপেজে দেখানো নোটিশ</label><input id="noticeText" placeholder="ঈদ অফার - ২০% ছাড় চলতেছে!">
+<button class="btn-orange" onclick="saveNotice()">💾 Save Notice</button></div>
+
+<h2 style="text-align:center">📩 Payment Orders - Approve / Edit</h2>
+<div id="orders"></div>
+<div id="okMsg" class="ok">✅ Saved!</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+import { getDatabase, ref, set, onValue, update, remove } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
+const firebaseConfig={apiKey:"AIzaSyA0ssLPZJTHnMojfVjwrReK87tPceAIgaQ",authDomain:"a-digital-marketing.firebaseapp.com",databaseURL:"https://a-digital-marketing-default-rtdb.firebaseio.com",projectId:"a-digital-marketing",storageBucket:"a-digital-marketing.firebasestorage.app",messagingSenderId:"43578485394",appId:"1:43578485394:web:65316a7f0b95def417544b",measurementId:"G-WJT0FX3EMN"};
+const app=initializeApp(firebaseConfig);const db=getDatabase(app);
+function showOk(){let e=document.getElementById('okMsg');e.style.display='block';setTimeout(()=>e.style.display='none',2500)}
+onValue(ref(db,'prices/'),(s)=>{let d=s.val();if(!d)return;for(let k in d){if(document.getElementById(k))document.getElementById(k).value=d[k]}});
+onValue(ref(db,'payments/'),(s)=>{let d=s.val();if(!d)return;if(document.getElementById('bkashNum'))document.getElementById('bkashNum').value=d.bkash||'';if(document.getElementById('nagadNum'))document.getElementById('nagadNum').value=d.nagad||'';if(document.getElementById('rocketNum'))document.getElementById('rocketNum').value=d.rocket||'';if(document.getElementById('waNum'))document.getElementById('waNum').value=d.whatsapp||'';});
+onValue(ref(db,'settings/banner'),(s)=>{if(s.val()&&document.getElementById('bannerUrl'))document.getElementById('bannerUrl').value=s.val()});
+onValue(ref(db,'settings/notice'),(s)=>{if(s.val()&&document.getElementById('noticeText'))document.getElementById('noticeText').value=s.val()});
+window.savePrice=function(){let data={facebook:document.getElementById('facebook').value||499,instagram:document.getElementById('instagram').value||499,tiktok:document.getElementById('tiktok').value||499,youtube:document.getElementById('youtube').value||999,whatsapp:document.getElementById('whatsapp').value||499,telegram:document.getElementById('telegram').value||399,web:document.getElementById('web').value||2999};set(ref(db,'prices/'),data).then(()=>{showOk();alert('✅ Price Saved! পুরো সাইটে চেঞ্জ হয়ে গেছে!')})};
+window.saveOnePayment=function(key){let map={bkash:'bkashNum',nagad:'nagadNum',rocket:'rocketNum',whatsapp:'waNum'};let val=document.getElementById(map[key]).value;update(ref(db,'payments/'),{[key]:val}).then(()=>{showOk();alert('✅ '+key+' Number Saved: '+val)})};
+window.saveAllPayment=function(){let data={bkash:document.getElementById('bkashNum').value,nagad:document.getElementById('nagadNum').value,rocket:document.getElementById('rocketNum').value,whatsapp:document.getElementById('waNum').value};set(ref(db,'payments/'),data).then(()=>{showOk();alert('✅ All Payment Numbers Saved!')})};
+window.saveBanner=function(){let v=document.getElementById('bannerUrl').value;set(ref(db,'settings/banner'),v).then(()=>{showOk();alert('✅ Banner Saved!')})};
+window.saveNotice=function(){let v=document.getElementById('noticeText').value;set(ref(db,'settings/notice'),v).then(()=>{showOk();alert('✅ Notice Saved!')})};
+onValue(ref(db,'orders/'),(s)=>{let d=s.val();let box=document.getElementById('orders');box.innerHTML='';if(!d){box.innerHTML='<p style="text-align:center">কোনো অর্ডার নাই</p>';return;}for(let id in d){let o=d[id];box.innerHTML+=`<div class="order"><b>${o.method} - ${o.amount}৳</b><br>👤 ${o.name||''} | 📱 ${o.phone||''}<br>🔑 TrxID: <b>${o.trx||''}</b> ${o.cardLast4? '| 💳 ....'+o.cardLast4:''}<br>📌 Status: <b>${o.status}</b><br><button class="btn-green" onclick="approveOrder('${id}')">✅ Approve</button><button class="btn-red" onclick="rejectOrder('${id}')">❌ Reject</button><button class="btn-blue" style="width:auto;padding:9px 16px;border-radius:20px;margin-top:5px" onclick="editOrder('${id}','${o.trx||''}')">✏️ Edit TrxID</button></div>`}});
+window.approveOrder=function(id){update(ref(db,'orders/'+id),{status:'approved'});alert('✅ Approved!')};
+window.rejectOrder=function(id){if(confirm('Reject করবা?'))remove(ref(db,'orders/'+id))};
+window.editOrder=function(id,oldTrx){let n=prompt('নতুন TrxID দাও:',oldTrx);if(n)update(ref(db,'orders/'+id),{trx:n}).then(()=>alert('✅ TrxID Edit Done!'))};
+</script></body></html>
