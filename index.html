@@ -1,191 +1,114 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="bn">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A Digital Marketing BD - All Services</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#f8f9ff;color:#222}
-header{background:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.08);position:sticky;top:0;z-index:99}
-.logo{font-size:20px;font-weight:900;color:#6a11cb}.logo span{color:#ff512f}
-.lang select{padding:8px 10px;border-radius:8px;border:1px solid #ddd;font-weight:700;max-width:155px;cursor:pointer}
-.hero{position:relative;width:100%;overflow:hidden;background:#111}
-.hero img{width:100%;height:auto;display:block;max-height:520px;object-fit:cover}
-.hero-btns{position:absolute;bottom:22px;left:0;right:0;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:0 15px}
-.btn{padding:14px 24px;border-radius:50px;font-weight:800;text-decoration:none;font-size:15px;box-shadow:0 4px 15px rgba(0,0,0,.3)}
-.btn-green{background:#25D366;color:#fff}.btn-white{background:#fff;color:#222}
-.wrap{max-width:1150px;margin:auto;padding:25px 15px}
-.section-title{text-align:center;font-size:27px;margin:25px 0 5px}
-.sub{text-align:center;color:#666;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.card{background:#fff;padding:20px;border-radius:16px;box-shadow:0 4px 18px rgba(0,0,0,.06);text-align:center}
-.card img{width:66px;height:66px;object-fit:contain;margin-bottom:8px}
-.card h3{margin:8px 0 6px}.card p{color:#666;font-size:14px;line-height:1.6}
-.price{font-size:21px;font-weight:900;color:#6a11cb;margin:10px 0}
-.card a.btn2{display:block;background:#6a11cb;color:#fff;padding:12px;border-radius:10px;text-decoration:none;font-weight:800;margin-top:8px}
-.card a.view{display:block;margin-top:8px;color:#6a11cb;font-weight:700;text-decoration:none;font-size:13px}
-.pay-box{background:#fff;padding:22px;border-radius:16px;text-align:center;box-shadow:0 4px 18px rgba(0,0,0,.06);margin-top:25px}
-.logos{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:15px 0}
-.logos img{height:46px;background:#fff;padding:6px 12px;border-radius:10px;border:1px solid #eee;object-fit:contain}
-.num{font-size:24px;font-weight:900;color:#e2136e}
-.policy{background:#fff;padding:22px;border-radius:16px;margin-top:25px;line-height:1.8;font-size:14px;color:#444}
-.policy h2{color:#111}.policy h3{margin-top:15px;color:#6a11cb}
-.contact{background:#111;color:#fff;padding:25px;border-radius:16px;text-align:center;margin-top:25px}
-.contact a{color:#25D366;font-weight:800;text-decoration:none;font-size:18px}
-footer{text-align:center;padding:18px;color:#888;font-size:13px}
-footer a{color:#6a11cb;text-decoration:none;font-weight:700;margin:0 6px}
-@media(max-width:600px){.hero img{max-height:300px}.hero-btns{bottom:12px}.btn{padding:11px 18px;font-size:13px}.logo{font-size:16px}}
+*{box-sizing:border-box}body{font-family:Arial;margin:0;background:#f0f2f5;color:#222}
+.top{background:#111;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:999}
+.top b{font-size:18px}.top button{background:#fff;border:none;padding:7px 12px;border-radius:20px;font-weight:700;cursor:pointer}
+.banner{width:100%;height:220px;object-fit:cover;display:block}
+.hero{text-align:center;padding:20px;background:#fff}.hero h1{margin:5px 0}.hero p{color:#666}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}
+.card{background:#fff;border-radius:15px;padding:15px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.08)}
+.card img{width:55px;height:55px;object-fit:contain;border-radius:12px}
+.card h3{margin:8px 0 3px}.card p{margin:0;color:#666;font-size:13px}.card .price{font-size:20px;font-weight:800;color:#1877F2;margin:8px 0}
+.btn{display:block;background:#25D366;color:#fff!important;text-decoration:none;padding:11px;border-radius:25px;font-weight:800;margin-top:8px}
+.btn-blue{background:#1877F2}
+.pay{background:#fff;margin:15px;padding:18px;border-radius:15px;text-align:center}
+.pay-logos{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:12px 0}
+.pay-logos img{height:38px;object-fit:contain;background:#fff;padding:4px;border-radius:8px;border:1px solid #eee}
+.pay-num{font-size:22px;font-weight:800;letter-spacing:1px}
+.policy{text-align:center;padding:10px 15px 25px}
+.policy a{display:inline-block;background:#1877F2;color:#fff;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:700}
+.wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:9999;box-shadow:0 4px 15px rgba(0,0,0,.3)}
+.footer{text-align:center;color:#888;font-size:13px;padding:0 15px 30px}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="logo">A Digital <span>Marketing BD</span></div>
-  <!-- ✅ 10 LANGUAGE GLOBAL -->
-  <div class="lang">
-    <select id="langSelect" onchange="changeLang(this.value)">
-      <option value="en">🌍 English</option>
-      <option value="bn">🇧🇩 বাংলা</option>
-      <option value="hi">🇮🇳 हिन्दी Hindi</option>
-      <option value="ur">🇵🇰 اردو Urdu</option>
-      <option value="ar">🇸🇦 العربية Arabic</option>
-      <option value="es">🇪🇸 Español Spanish</option>
-      <option value="fr">🇫🇷 Français French</option>
-      <option value="de">🇩🇪 Deutsch German</option>
-      <option value="zh">🇨🇳 中文 Chinese</option>
-      <option value="ja">🇯🇵 日本語 Japanese</option>
-    </select>
-  </div>
-</header>
+<div class="top"><b>🚀 A Digital Marketing BD</b><div><button onclick="setLang('bn')">বাংলা</button> <button onclick="setLang('en')">English</button></div></div>
 
-<!-- ✅ তোমার ব্যানার -->
+<!-- BANNER -->
+<img class="banner" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80" alt="Digital Marketing Banner">
+
 <div class="hero">
-  <img src="banner.jpeg" alt="A Digital Marketing BD Banner">
-  <div class="hero-btns">
-    <a class="btn btn-green" href="https://wa.me/8801325118555?text=Hi,%20I%20want%20to%20order" target="_blank">💬 WhatsApp: 01325118555</a>
-    <a class="btn btn-white" href="client.html">🛒 Order Now</a>
-  </div>
+<h1 id="t1">সব সার্ভিস এক জায়গায় - ১০০% Trusted</h1>
+<p id="t2">Facebook • Instagram • TikTok • YouTube • WhatsApp • Telegram • Website</p>
+<p>⭐ 5000+ Happy Customer | ⚡ Fast Delivery | 💯 Safe & Secure</p>
 </div>
 
-<div class="wrap">
-  <h2 class="section-title" id="serviceTitle">🔥 All Services - 8 Services</h2>
-  <p class="sub" id="serviceSub">Click Any Service To See Details • Trusted by 500+ Clients</p>
-
-  <div class="grid">
-    <!-- 1 FACEBOOK -->
-    <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Facebook_f_logo_%282019%29.svg/600px-Facebook_f_logo_%282019%29.svg.png" alt="Facebook">
-      <h3>Facebook Marketing</h3><p>Page Setup, Boost, Ads, Followers, Likes, Monetization</p><div class="price">From ৳499</div>
-      <a class="btn2" href="client.html">Order Now →</a><a class="view" href="facebook.html">View Facebook Services →</a>
-    </div>
-    <!-- 2 INSTAGRAM -->
-    <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/600px-Instagram_icon.png" alt="Instagram">
-      <h3>Instagram Marketing</h3><p>Followers, Likes, Views, Reels Views, Verification</p><div class="price">From ৳499</div>
-      <a class="btn2" href="client.html">Order Now →</a><a class="view" href="instagram.html">View Instagram Services →</a>
-    </div>
-    <!-- 3 TIKTOK -->
-    <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/TikTok_logo.svg/1200px-TikTok_logo.svg.png" alt="TikTok">
-      <h3>TikTok Marketing</h3><p>Followers, Views, Likes, Viral Promotion, Live Views</p><div class="price">From ৳499</div>
-      <a class="btn2" href="client.html">Order Now →</a><a class="view" href="tiktok.html">View TikTok Services →</a>
-    </div>
-    <!-- 4 YOUTUBE -->
-    <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/1024px-YouTube_full-color_icon_%282017%29.svg.png" alt="YouTube">
-      <h3>YouTube Marketing</h3><p>Subscribers, Views, Watch Time, Likes, Monetization</p><div class="price">From ৳999</div>
-      <a class="btn2" href="client.html">Order Now →</a><a class="view" href="youtube.html">View YouTube Services →</a>
-    </div>
-    <!-- 5 WHATSAPP -->
-    <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/600px-WhatsApp.svg.png" alt="WhatsApp">
-      <h3>WhatsApp Marketing</h3><p>WhatsApp Channel Followers, Group Members, Bulk SMS</p><div class="price">From ৳499</div>
-      <a class="btn2" href="client.html">Order Now →</a><a class="view" href="whatsapp.html">View WhatsApp Services →</a>
-    </div>
-    <!-- 6 TELEGRAM -->
-    <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/600px-Telegram_logo.svg.png" alt="Telegram">
-      <h3>Telegram Marketing</h3><p>Channel Members, Group Members, Post Views, Reactions</p><div class="price">From ৳399</div>
-      <a class="btn2" href="client.html">Order Now →</a><a class="view" href="telegram.html">View Telegram Services →</a>
-    </div>
-    <!-- 7 WEBSITE -->
-    <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Google_Chrome_logo.svg/600px-Google_Chrome_logo.svg.png" alt="Website">
-      <h3>Website & SEO</h3><p>Business Website, Landing Page, E-Commerce, Google Ranking</p><div class="price">From ৳2999</div>
-      <a class="btn2" href="client.html">Order Now →</a><a class="view" href="web.html">View Website Services →</a>
-    </div>
-    <!-- 8 DOLLAR -->
-    <div class="card">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/United_States_one_dollar_bill%2C_obverse%2C_series_2009.jpg/600px-United_States_one_dollar_bill%2C_obverse%2C_series_2009.jpg" alt="Dollar" style="border-radius:10px">
-      <h3>Buy Dollar / Boost</h3><p>Facebook Ads Dollar, PayPal Dollar, Virtual Card, Boost Payment</p><div class="price">Best Rate ৳125 / $1</div>
-      <a class="btn2" href="client.html">Order Now →</a><a class="view" href="dollar.html">View Dollar Rate →</a>
-    </div>
-  </div>
-
-  <!-- PAYMENT - REAL LOGOS -->
-  <div class="pay-box">
-    <h2 id="payTitle">💳 Payment Method</h2>
-    <p style="color:#666;margin-top:6px" id="paySub">Pay Easily With Your Favorite Method</p>
-    <div class="logos">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/BKash_logo.png/320px-BKash_logo.png" alt="bKash - Real Logo">
-      <img src="https://seeklogo.com/images/N/nagad-logo-7A70CCF4F3-seeklogo.com.png" alt="Nagad - Real Logo">
-      <img src="https://seeklogo.com/images/D/dutch-bangla-rocket-logo-B8D8E5B1F9-seeklogo.com.png" alt="Rocket - Real Logo">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/2560px-Visa_Inc._logo.svg.png" alt="Visa">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/1280px-Mastercard-logo.svg.png" alt="MasterCard">
-    </div>
-    <div class="num">01325 118555</div>
-    <p style="margin-top:8px"><b>bKash / Nagad / Rocket</b> - Send Money To This Number<br>Same Number: <b>01325118555</b> | WhatsApp: <b>01325118555</b></p>
-    <p style="margin-top:8px;color:#28a745;font-weight:700" id="secureTxt">✅ All Payments 100% Secure & Verified</p>
-    <a class="btn btn-green" style="display:inline-block;margin-top:12px" href="client.html" id="payBtn">Pay & Order Now →</a>
-  </div>
-
-  <div class="policy" id="privacy">
-    <h2>🔒 Privacy Policy</h2>
-    <p>Last Updated: 12 December 2026 | A Digital Marketing BD respects your privacy.</p>
-    <h3>1. What We Collect</h3><p>Only Name, Phone / WhatsApp, Order Details. Never PIN / Password.</p>
-    <h3>2. How We Use</h3><p>Only to deliver order, confirm payment, support via WhatsApp. Never sell data.</p>
-    <h3>3. Payment Security</h3><p>Official number <b>01325118555</b> (bKash / Nagad / Rocket). Never send to other number.</p>
-    <h2 style="margin-top:25px">📜 Terms & Conditions</h2><p>1. Send Transaction ID on WhatsApp.<br>2. Delivery 1-24 hours.<br>3. Refund if not delivered in time.<br>4. Fake screenshot = order cancelled.</p>
-    <h2 style="margin-top:25px">💸 Refund Policy</h2><p>If not delivered in 72 hours, full refund to same number. WhatsApp: <b>01325118555</b></p>
-  </div>
-
-  <div class="contact">
-    <h3 id="contactTitle">📞 Contact Us Anytime</h3>
-    <p style="margin:10px 0">WhatsApp / bKash / Nagad / Rocket</p>
-    <a href="https://wa.me/8801325118555">💬 01325 118555 - Chat on WhatsApp</a>
-  </div>
+<!-- SERVICES -->
+<div class="grid">
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Facebook</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-facebook">499</span></div><a class="btn" href="https://wa.me/8801325118555?text=Facebook%20Service%20Lagbe">Order Now</a></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"><h3>Instagram</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-instagram">499</span></div><a class="btn" href="https://wa.me/8801325118555?text=Instagram%20Service%20Lagbe">Order Now</a></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg"><h3>TikTok</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-tiktok">499</span></div><a class="btn" href="https://wa.me/8801325118555?text=TikTok%20Service%20Lagbe">Order Now</a></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg"><h3>YouTube</h3><p>Subscriber / Watch Time</p><div class="price">From ৳<span id="price-youtube">999</span></div><a class="btn" href="https://wa.me/8801325118555?text=YouTube%20Service%20Lagbe">Order Now</a></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"><h3>WhatsApp</h3><p>Channel / Group Member</p><div class="price">From ৳<span id="price-whatsapp">499</span></div><a class="btn" href="https://wa.me/8801325118555?text=WhatsApp%20Service%20Lagbe">Order Now</a></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"><h3>Telegram</h3><p>Member / Views</p><div class="price">From ৳<span id="price-telegram">399</span></div><a class="btn" href="https://wa.me/8801325118555?text=Telegram%20Service%20Lagbe">Order Now</a></div>
+<div class="card" style="grid-column:span 2"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"><h3>🌐 Website Making</h3><p>Business / Shop / Portfolio Website</p><div class="price">From ৳<span id="price-web">2999</span></div><a class="btn btn-blue" href="https://wa.me/8801325118555?text=Website%20Banate%20Chai">Website Order করুন</a></div>
 </div>
 
-<footer>
-<a href="#privacy">Privacy Policy</a> | <a href="#privacy">Terms</a> | <a href="#privacy">Refund Policy</a><br><br>
-© 2026 A Digital Marketing BD • All Rights Reserved 🇧🇩</footer>
+<!-- PAYMENT -->
+<div class="pay">
+<h2 id="t3">💳 Payment Method</h2>
+<p>Send Money - bKash / Nagad / Rocket</p>
+<div class="pay-logos">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/BKash_Logo.png" alt="bKash">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Nagad_Logo.png" alt="Nagad">
+<img src="https://seeklogo.com/images/R/rocket-logo-7B7B0C3B2E-seeklogo.com.png" alt="Rocket">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+</div>
+<div class="pay-num">📱 01325-118555</div>
+<p style="color:#666">bKash / Nagad / Rocket - একই নাম্বার<br>পেমেন্ট করে স্ক্রিনশট WhatsApp এ পাঠান</p>
+<a class="btn" href="https://wa.me/8801325118555?text=Payment%20Korechi%2C%20Screenshot%20Pathalam">✅ পেমেন্ট করেছি - WhatsApp করুন</a>
+</div>
+
+<!-- POLICY BUTTON -->
+<div class="policy">
+<a href="policy.html">📋 Privacy Policy | Terms | Refund Policy</a>
+</div>
+
+<div class="footer">© 2026 A Digital Marketing BD | WhatsApp: 01325-118555 | All Rights Reserved</div>
+
+<a class="wa" href="https://wa.me/8801325118555?text=Assalamualaikum%20A%20Digital%20Marketing%20BD">💬</a>
 
 <script>
-const T={
-en:{serviceTitle:"🔥 All Services - 8 Services",serviceSub:"Click Any Service To See Details • Trusted by 500+ Clients",payTitle:"💳 Payment Method",paySub:"Pay Easily With Your Favorite Method",secureTxt:"✅ All Payments 100% Secure & Verified",payBtn:"Pay & Order Now →",contactTitle:"📞 Contact Us Anytime"},
-bn:{serviceTitle:"🔥 সব সার্ভিস - ৮টি সার্ভিস",serviceSub:"যেকোনো সার্ভিসে ক্লিক করো • ৫০০+ ক্লায়েন্টের আস্থা",payTitle:"💳 পেমেন্ট মেথড",paySub:"তোমার পছন্দের মেথডে সহজে পে করো",secureTxt:"✅ সব পেমেন্ট ১০০% নিরাপদ",payBtn:"পে করে অর্ডার করো →",contactTitle:"📞 যেকোনো সময় যোগাযোগ করো"},
-hi:{serviceTitle:"🔥 सभी सर्विस - 8 सर्विस",serviceSub:"किसी भी सर्विस पर क्लिक करें • 500+ क्लाइंट का भरोसा",payTitle:"💳 भुगतान विधि",paySub:"अपनी पसंदीदा विधि से भुगतान करें",secureTxt:"✅ सभी भुगतान 100% सुरक्षित",payBtn:"भुगतान करें और ऑर्डर करें →",contactTitle:"📞 कभी भी संपर्क करें"},
-ur:{serviceTitle:"🔥 تمام سروس - 8 سروس",serviceSub:"کسی بھی سروس پر کلک کریں",payTitle:"💳 ادائیگی کا طریقہ",paySub:"اپنے پسندیدہ طریقے سے ادائیگی کریں",secureTxt:"✅ تمام ادائیگیاں 100% محفوظ",payBtn:"ادائیگی کریں →",contactTitle:"📞 کسی بھی وقت رابطہ کریں"},
-ar:{serviceTitle:"🔥 جميع الخدمات - 8 خدمات",serviceSub:"انقر على أي خدمة لعرض التفاصيل",payTitle:"💳 طريقة الدفع",paySub:"ادفع بسهولة",secureTxt:"✅ جميع المدفوعات آمنة 100%",payBtn:"ادفع واطلب الآن →",contactTitle:"📞 اتصل بنا في أي وقت"},
-es:{serviceTitle:"🔥 Todos los Servicios - 8 Servicios",serviceSub:"Haz clic en cualquier servicio",payTitle:"💳 Método de Pago",paySub:"Paga fácilmente",secureTxt:"✅ Todos los pagos 100% seguros",payBtn:"Pagar y Pedir →",contactTitle:"📞 Contáctanos en Cualquier Momento"},
-fr:{serviceTitle:"🔥 Tous les Services - 8 Services",serviceSub:"Cliquez sur un service",payTitle:"💳 Méthode de Paiement",paySub:"Payez facilement",secureTxt:"✅ Tous les paiements 100% sécurisés",payBtn:"Payer et Commander →",contactTitle:"📞 Contactez-nous à Tout Moment"},
-de:{serviceTitle:"🔥 Alle Dienste - 8 Dienste",serviceSub:"Klicken Sie auf einen Dienst",payTitle:"💳 Zahlungsmethode",paySub:"Einfach bezahlen",secureTxt:"✅ Alle Zahlungen 100% sicher",payBtn:"Bezahlen & Bestellen →",contactTitle:"📞 Kontaktieren Sie uns Jederzeit"},
-zh:{serviceTitle:"🔥 所有服务 - 8 项服务",serviceSub:"点击任意服务查看详情",payTitle:"💳 付款方式",paySub:"用您喜欢的方式付款",secureTxt:"✅ 所有付款 100% 安全",payBtn:"付款并订购 →",contactTitle:"📞 随时联系我们"},
-ja:{serviceTitle:"🔥 すべてのサービス - 8サービス",serviceSub:"任意のサービスをクリック",payTitle:"💳 お支払い方法",paySub:"お好きな方法で簡単にお支払い",secureTxt:"✅ すべてのお支払いが100%安全",payBtn:"支払って注文 →",contactTitle:"📞 いつでもお問い合わせください"}
-};
-function changeLang(v){
-  const t=T[v]||T.en;
-  document.getElementById('serviceTitle').innerHTML=t.serviceTitle;
-  document.getElementById('serviceSub').innerHTML=t.serviceSub;
-  document.getElementById('payTitle').innerHTML=t.payTitle;
-  document.getElementById('paySub').innerHTML=t.paySub;
-  document.getElementById('secureTxt').innerHTML=t.secureTxt;
-  document.getElementById('payBtn').innerHTML=t.payBtn;
-  document.getElementById('contactTitle').innerHTML=t.contactTitle;
-  localStorage.setItem('siteLang',v);
+function setLang(l){
+ if(l=='en'){
+  document.getElementById('t1').innerText='All Services In One Place - 100% Trusted';
+  document.getElementById('t2').innerText='Facebook • Instagram • TikTok • YouTube • WhatsApp • Telegram • Website';
+  document.getElementById('t3').innerText='💳 Payment Method';
+ } else {
+  document.getElementById('t1').innerText='সব সার্ভিস এক জায়গায় - ১০০% Trusted';
+  document.getElementById('t2').innerText='Facebook • Instagram • TikTok • YouTube • WhatsApp • Telegram • Website';
+  document.getElementById('t3').innerText='💳 Payment Method';
+ }
 }
-const s=localStorage.getItem('siteLang'); if(s){document.getElementById('langSelect').value=s; changeLang(s);}
+</script>
+
+<!-- 🔥 LIVE PRICE FROM ADMIN -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
+import { getDatabase, ref, onValue } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
+const firebaseConfig = {
+  apiKey: "AIzaSyA0ssLPZJTHnMojfVjwrReK87tPceAIgaQ",
+  authDomain: "a-digital-marketing.firebaseapp.com",
+  databaseURL: "https://a-digital-marketing-default-rtdb.firebaseio.com",
+  projectId: "a-digital-marketing",
+  storageBucket: "a-digital-marketing.firebasestorage.app",
+  messagingSenderId: "43578485394",
+  appId: "1:43578485394:web:65316a7f0b95def417544b",
+  measurementId: "G-WJT0FX3EMN"
+};
+const app = initializeApp(firebaseConfig);
+const db = getDatabase(app);
+onValue(ref(db, 'prices/'), (snap)=>{
+  let p = snap.val(); if(!p) return;
+  ['facebook','instagram','tiktok','youtube','whatsapp','telegram','web'].forEach(k=>{
+    let el=document.getElementById('price-'+k); if(el) el.innerText=p[k];
+  });
+});
 </script>
 </body>
 </html>
