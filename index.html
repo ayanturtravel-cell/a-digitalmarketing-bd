@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>A-Digital Marketing | Digital Marketing Agency</title>
+<title>A-Digital Marketing | Global Digital Marketing Agency</title>
 
-<meta name="description" content="A-Digital Marketing - Professional Facebook Marketing, Digital Marketing and Advertising Services.">
+<meta name="description" content="A-Digital Marketing - Global Digital Marketing, Facebook Ads, Social Media Marketing and Website Services.">
 
 <style>
 * {
@@ -15,9 +15,13 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background: #f5f7fb;
+    background: #f6f8fc;
     color: #172033;
     line-height: 1.6;
 }
@@ -37,14 +41,14 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 .logo {
     font-size: 23px;
     font-weight: 900;
-    color: #fff;
+    color: white;
 }
 
 .logo span {
@@ -53,8 +57,8 @@ header {
 
 nav {
     display: flex;
-    flex-wrap: wrap;
     gap: 17px;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -66,53 +70,66 @@ nav a:hover {
     color: #19c5ff;
 }
 
-.header-buttons {
+.header-right {
     display: flex;
-    gap: 10px;
     align-items: center;
+    gap: 10px;
+}
+
+.language-select {
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
 }
 
 .btn {
     display: inline-block;
+    background: #0878e8;
+    color: white;
     padding: 11px 20px;
     border-radius: 7px;
     border: none;
-    background: #0878e8;
-    color: white;
     font-weight: bold;
-}
-
-.btn:hover {
-    opacity: .85;
 }
 
 .btn-green {
     background: #12a85a;
 }
 
-select {
-    padding: 9px;
-    border-radius: 6px;
-    border: none;
+.btn:hover {
+    opacity: .85;
+}
+
+/* BANNER */
+
+.banner {
+    width: 100%;
+    min-height: 350px;
+    background: #071a36;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    display: block;
 }
 
 .hero {
-    min-height: 430px;
     background: linear-gradient(120deg, #061a3c, #0759a8);
     color: white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    padding: 65px 20px;
     text-align: center;
-    padding: 60px 20px;
 }
 
 .hero-content {
-    max-width: 800px;
+    max-width: 850px;
+    margin: auto;
 }
 
 .hero h1 {
-    font-size: 43px;
+    font-size: 40px;
     margin-bottom: 15px;
 }
 
@@ -136,13 +153,6 @@ select {
     font-weight: bold;
 }
 
-.rate {
-    background: white;
-    padding: 15px;
-    text-align: center;
-    font-weight: bold;
-}
-
 .section {
     padding: 55px 5%;
     text-align: center;
@@ -160,7 +170,7 @@ select {
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
     gap: 20px;
     max-width: 1150px;
     margin: auto;
@@ -178,18 +188,12 @@ select {
     transform: translateY(-5px);
 }
 
-.icon {
-    width: 65px;
-    height: 65px;
-    background: #e8f2ff;
-    color: #0878e8;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 22px;
-    font-weight: 900;
-    margin: auto auto 15px;
+.service-logo {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 18px;
 }
 
 .card h3 {
@@ -210,17 +214,25 @@ select {
     color: #c7d3e5;
 }
 
+/* PAYMENT */
+
 .payment-card {
     background: white;
-    color: #172033;
-    border-radius: 12px;
-    padding: 25px;
-    font-weight: bold;
+    border-radius: 13px;
+    padding: 25px 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
 }
 
-.payment-card h3 {
-    font-size: 23px;
+.payment-logo {
+    width: 100%;
+    max-width: 160px;
+    height: 85px;
+    object-fit: contain;
+    margin: 0 auto 12px;
+    display: block;
 }
+
+/* EXTRA SECTIONS */
 
 .extra-section {
     padding: 55px 5%;
@@ -250,6 +262,11 @@ select {
     border-radius: 15px;
     padding: 25px 15px;
     box-shadow: 0 5px 20px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.extra-card:hover {
+    transform: translateY(-5px);
 }
 
 .extra-logo {
@@ -263,7 +280,7 @@ select {
     justify-content: center;
     font-size: 23px;
     font-weight: 900;
-    margin: auto auto 15px;
+    margin: 0 auto 15px;
 }
 
 .extra-btn {
@@ -285,17 +302,19 @@ select {
     color: #d0d8e7;
 }
 
+/* SOCIAL */
+
 .extra-social {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 13px;
     margin-top: 25px;
 }
 
 .extra-social a {
-    width: 45px;
-    height: 45px;
+    width: 48px;
+    height: 48px;
     border-radius: 50%;
     background: white;
     color: #1455bd;
@@ -303,7 +322,10 @@ select {
     justify-content: center;
     align-items: center;
     font-weight: bold;
+    box-shadow: 0 3px 12px rgba(0,0,0,.07);
 }
+
+/* CONTACT */
 
 .extra-form {
     max-width: 550px;
@@ -319,41 +341,19 @@ select {
     border: 1px solid #dbe2ea;
     border-radius: 8px;
     font-size: 15px;
+    font-family: Arial, sans-serif;
 }
 
 .extra-form textarea {
     min-height: 120px;
+    resize: vertical;
 }
 
 .extra-form button {
     width: 100%;
 }
 
-.login-box {
-    max-width: 450px;
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    margin: 25px auto;
-    box-shadow: 0 5px 20px rgba(0,0,0,.07);
-}
-
-.login-box input {
-    width: 100%;
-    padding: 13px;
-    margin: 10px 0;
-    border: 1px solid #ddd;
-    border-radius: 7px;
-}
-
-.login-box button {
-    width: 100%;
-}
-
-#loginMessage {
-    margin-top: 12px;
-    color: #0878e8;
-}
+/* FOOTER */
 
 .extra-footer {
     background: #081426;
@@ -375,7 +375,18 @@ select {
     margin: 10px 0;
 }
 
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #26344a;
+    padding-top: 20px;
+    margin-top: 35px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+
 @media(max-width:768px) {
+
     header {
         justify-content: center;
         text-align: center;
@@ -385,8 +396,21 @@ select {
         justify-content: center;
     }
 
+    .header-right {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .banner img {
+        height: 240px;
+    }
+
     .hero h1 {
-        font-size: 30px;
+        font-size: 29px;
+    }
+
+    .hero p {
+        font-size: 16px;
     }
 
     .section h2,
@@ -400,6 +424,7 @@ select {
 <body>
 
 <!-- HEADER -->
+
 <header>
 
     <div class="logo">
@@ -407,44 +432,58 @@ select {
     </div>
 
     <nav>
-        <a href="#home">Home</a>
-        <a href="#services">Services</a>
-        <a href="#payment">Payment</a>
-        <a href="#contact">Contact</a>
+        <a href="#home" data-i18n="home">Home</a>
+        <a href="#services" data-i18n="services">Services</a>
+        <a href="#payment" data-i18n="payment">Payment</a>
+        <a href="#contact" data-i18n="contact">Contact</a>
     </nav>
 
-    <div class="header-buttons">
-        <select id="languageSelect" onchange="changeLanguage()">
+    <div class="header-right">
+
+        <select class="language-select" id="languageSelect" onchange="changeLanguage()">
             <option value="bn">বাংলা</option>
             <option value="en">English</option>
+            <option value="hi">हिन्दी</option>
+            <option value="ur">اردو</option>
+            <option value="ar">العربية</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="pt">Português</option>
+            <option value="id">Indonesia</option>
+            <option value="ms">Melayu</option>
         </select>
-
-        <a href="#login" class="btn">Client Login</a>
 
         <a href="https://wa.me/8801325118555" class="btn btn-green">
             WhatsApp
         </a>
+
     </div>
 
 </header>
 
+<!-- YOUR BANNER IMAGE -->
+
+<section class="banner" id="home">
+    <img src="banner.jpeg" alt="A-Digital Marketing Banner">
+</section>
+
 <!-- HERO -->
-<section class="hero" id="home">
+
+<section class="hero">
 
     <div class="hero-content">
 
-        <h1 id="heroTitle">
-            Grow Your Business With A-Digital Marketing
+        <h1 data-i18n="heroTitle">
+            A-Digital Marketing-এর সাথে আপনার ব্যবসা এগিয়ে নিন
         </h1>
 
-        <p id="heroText">
-            Professional Digital Marketing Solutions For Your Business.
-            We help your brand reach more customers.
+        <p data-i18n="heroText">
+            আপনার ব্যবসার জন্য প্রফেশনাল ডিজিটাল মার্কেটিং সেবা।
         </p>
 
         <div class="hero-buttons">
 
-            <a href="#services" class="btn">
+            <a href="#services" class="btn" data-i18n="ourServices">
                 Our Services
             </a>
 
@@ -459,71 +498,81 @@ select {
 </section>
 
 <!-- NOTICE -->
-<div class="notice" id="notice">
-    Welcome to A-Digital Marketing. Contact us for professional services.
-</div>
 
-<!-- DOLLAR RATE -->
-<div class="rate">
-    Current Dollar Rate:
-    <span id="dollarRate">Loading...</span>
+<div class="notice">
+    Welcome to A-Digital Marketing. Professional Digital Marketing Services.
 </div>
 
 <!-- SERVICES -->
+
 <section class="section" id="services">
 
-    <h2>OUR SERVICES</h2>
+    <h2 data-i18n="servicesTitle">OUR SERVICES</h2>
 
-    <p class="subtitle">
+    <p class="subtitle" data-i18n="servicesSubtitle">
         Professional Digital Marketing Services
     </p>
 
     <div class="grid">
 
         <div class="card">
-            <div class="icon">FB</div>
+            <img class="service-logo"
+                 src="https://cdn.simpleicons.org/facebook/0866FF"
+                 alt="Facebook">
             <h3>Facebook Marketing</h3>
-            <p>Facebook Page Management, Advertising and Promotion.</p>
+            <p>Page Management, Advertising and Promotion.</p>
         </div>
 
         <div class="card">
-            <div class="icon">IG</div>
+            <img class="service-logo"
+                 src="https://cdn.simpleicons.org/instagram/E4405F"
+                 alt="Instagram">
             <h3>Instagram Marketing</h3>
             <p>Grow your Instagram account and reach more customers.</p>
         </div>
 
         <div class="card">
-            <div class="icon">TT</div>
+            <img class="service-logo"
+                 src="https://cdn.simpleicons.org/tiktok/000000"
+                 alt="TikTok">
             <h3>TikTok Marketing</h3>
             <p>Promote your business through TikTok marketing.</p>
         </div>
 
         <div class="card">
-            <div class="icon">YT</div>
+            <img class="service-logo"
+                 src="https://cdn.simpleicons.org/youtube/FF0000"
+                 alt="YouTube">
             <h3>YouTube Marketing</h3>
             <p>YouTube channel promotion and marketing services.</p>
         </div>
 
         <div class="card">
-            <div class="icon">WA</div>
+            <img class="service-logo"
+                 src="https://cdn.simpleicons.org/whatsapp/25D366"
+                 alt="WhatsApp">
             <h3>WhatsApp Marketing</h3>
             <p>Reach your customers through WhatsApp.</p>
         </div>
 
         <div class="card">
-            <div class="icon">TG</div>
+            <img class="service-logo"
+                 src="https://cdn.simpleicons.org/telegram/26A5E4"
+                 alt="Telegram">
             <h3>Telegram Marketing</h3>
             <p>Telegram promotion and audience growth.</p>
         </div>
 
         <div class="card">
-            <div class="icon">WEB</div>
+            <img class="service-logo"
+                 src="https://cdn.simpleicons.org/wordpress/21759B"
+                 alt="WordPress">
             <h3>Website Design</h3>
             <p>Professional business website solutions.</p>
         </div>
 
         <div class="card">
-            <div class="icon">$</div>
+            <div class="extra-logo">$</div>
             <h3>Dollar Load</h3>
             <p>Contact us for service details and availability.</p>
         </div>
@@ -532,40 +581,11 @@ select {
 
 </section>
 
-<!-- REVIEWS -->
-<section class="section dark-section">
+<!-- PAYMENT METHODS -->
 
-    <h2>CLIENT REVIEWS</h2>
-
-    <p class="subtitle">
-        Customer feedback will appear here.
-    </p>
-
-    <div class="grid">
-
-        <div class="card">
-            <h3>Client Review</h3>
-            <p>Client feedback section.</p>
-        </div>
-
-        <div class="card">
-            <h3>Client Review</h3>
-            <p>Client feedback section.</p>
-        </div>
-
-        <div class="card">
-            <h3>Client Review</h3>
-            <p>Client feedback section.</p>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- PAYMENT -->
 <section class="section" id="payment">
 
-    <h2>PAYMENT METHODS</h2>
+    <h2 data-i18n="paymentTitle">PAYMENT METHODS</h2>
 
     <p class="subtitle">
         Available Payment Methods
@@ -574,35 +594,36 @@ select {
     <div class="grid">
 
         <div class="payment-card">
+            <img src="bikhas.jpeg" alt="bKash" class="payment-logo">
             <h3>bKash</h3>
-            <p>Payment Method</p>
         </div>
 
         <div class="payment-card">
+            <img src="nagad.jpeg" alt="Nagad" class="payment-logo">
             <h3>Nagad</h3>
-            <p>Payment Method</p>
         </div>
 
         <div class="payment-card">
+            <img src="rocket.jpeg" alt="Rocket" class="payment-logo">
             <h3>Rocket</h3>
-            <p>Payment Method</p>
         </div>
 
         <div class="payment-card">
+            <img src="visa.jpeg" alt="Visa" class="payment-logo">
             <h3>VISA</h3>
-            <p>Card Payment</p>
         </div>
 
         <div class="payment-card">
+            <img src="mastercard.jpeg" alt="MasterCard" class="payment-logo">
             <h3>MasterCard</h3>
-            <p>Card Payment</p>
         </div>
 
     </div>
 
 </section>
 
-<!-- SERVICES THAT WE SERVE WITH CARE -->
+<!-- SERVICES WITH CARE -->
+
 <section class="extra-section">
 
     <h2>SERVICES THAT WE SERVE WITH CARE</h2>
@@ -614,12 +635,14 @@ select {
         <div class="extra-card">
             <div class="extra-logo">DM</div>
             <h3>Digital Marketing</h3>
-            <p>Grow your business with professional digital marketing.</p>
+            <p>Professional digital marketing solutions.</p>
             <a href="#services" class="extra-btn">Read More</a>
         </div>
 
         <div class="extra-card">
-            <div class="extra-logo">FM</div>
+            <img class="service-logo"
+                 src="https://cdn.simpleicons.org/facebook/0866FF"
+                 alt="Facebook">
             <h3>Facebook Marketing</h3>
             <p>Reach more customers and promote your business.</p>
             <a href="#services" class="extra-btn">Read More</a>
@@ -630,6 +653,7 @@ select {
 </section>
 
 <!-- BUSINESS PLATFORMS -->
+
 <section class="extra-section">
 
     <h2>OUR BUSINESS PLATFORMS</h2>
@@ -638,36 +662,84 @@ select {
 
     <div class="extra-grid">
 
-        <div class="extra-card"><div class="extra-logo">G</div><h3>Google</h3></div>
-        <div class="extra-card"><div class="extra-logo">M</div><h3>Meta</h3></div>
-        <div class="extra-card"><div class="extra-logo">MS</div><h3>Microsoft</h3></div>
-        <div class="extra-card"><div class="extra-logo">A</div><h3>Amazon</h3></div>
-        <div class="extra-card"><div class="extra-logo">S</div><h3>Shopify</h3></div>
-        <div class="extra-card"><div class="extra-logo">W</div><h3>WordPress VIP</h3></div>
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/google/4285F4" alt="Google">
+            <h3>Google</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/meta/0866FF" alt="Meta">
+            <h3>Meta</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/microsoft/5E5E5E" alt="Microsoft">
+            <h3>Microsoft</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/amazon/FF9900" alt="Amazon">
+            <h3>Amazon</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/shopify/7AB55C" alt="Shopify">
+            <h3>Shopify</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress">
+            <h3>WordPress</h3>
+        </div>
 
     </div>
 
 </section>
 
 <!-- ADVERTISING PLATFORMS -->
+
 <section class="extra-section">
 
     <h2>OUR ADVERTISING PLATFORMS</h2>
 
     <div class="extra-grid">
 
-        <div class="extra-card"><div class="extra-logo">G</div><h3>Google Ads</h3></div>
-        <div class="extra-card"><div class="extra-logo">M</div><h3>Meta Ads</h3></div>
-        <div class="extra-card"><div class="extra-logo">YT</div><h3>YouTube</h3></div>
-        <div class="extra-card"><div class="extra-logo">TT</div><h3>TikTok</h3></div>
-        <div class="extra-card"><div class="extra-logo">WA</div><h3>WhatsApp</h3></div>
-        <div class="extra-card"><div class="extra-logo">TG</div><h3>Telegram</h3></div>
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/googleads/4285F4" alt="Google Ads">
+            <h3>Google Ads</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/meta/0866FF" alt="Meta Ads">
+            <h3>Meta Ads</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube">
+            <h3>YouTube</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/tiktok/000000" alt="TikTok">
+            <h3>TikTok</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp">
+            <h3>WhatsApp</h3>
+        </div>
+
+        <div class="extra-card">
+            <img class="service-logo" src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram">
+            <h3>Telegram</h3>
+        </div>
 
     </div>
 
 </section>
 
 <!-- INTERNATIONAL MARKETPLACE -->
+
 <section class="extra-section extra-dark">
 
     <h2>INTERNATIONAL MARKETPLACE</h2>
@@ -677,52 +749,27 @@ select {
     <div class="extra-grid">
 
         <div class="extra-card">
-            <div class="extra-logo">F</div>
+            <img class="service-logo" src="https://cdn.simpleicons.org/fiverr/1DBF73" alt="Fiverr">
             <h3>Fiverr</h3>
-            <a href="https://www.fiverr.com/" target="_blank" class="extra-btn">Visit Fiverr</a>
+            <a href="https://www.fiverr.com/" target="_blank" rel="noopener" class="extra-btn">
+                Visit Fiverr
+            </a>
         </div>
 
         <div class="extra-card">
-            <div class="extra-logo">U</div>
+            <img class="service-logo" src="https://cdn.simpleicons.org/upwork/6FDA44" alt="Upwork">
             <h3>Upwork</h3>
-            <a href="https://www.upwork.com/" target="_blank" class="extra-btn">Visit Upwork</a>
+            <a href="https://www.upwork.com/" target="_blank" rel="noopener" class="extra-btn">
+                Visit Upwork
+            </a>
         </div>
-
-    </div>
-
-</section>
-
-<!-- LOGIN -->
-<section class="section" id="login">
-
-    <h2>CLIENT & ADMIN LOGIN</h2>
-
-    <p class="subtitle">
-        Login interface demonstration. Real authentication requires backend setup.
-    </p>
-
-    <div class="login-box">
-
-        <input type="text" id="loginEmail" placeholder="Email or Username">
-
-        <input type="password" id="loginPassword" placeholder="Password">
-
-        <select id="loginType" style="width:100%;margin:10px 0;">
-            <option value="client">Client Login</option>
-            <option value="admin">Admin Login</option>
-        </select>
-
-        <button class="btn" onclick="demoLogin()">
-            Login
-        </button>
-
-        <p id="loginMessage"></p>
 
     </div>
 
 </section>
 
 <!-- SOCIAL MEDIA -->
+
 <section class="extra-section">
 
     <h2>FOLLOW US</h2>
@@ -731,25 +778,31 @@ select {
 
     <div class="extra-social">
 
-        <a href="YOUR_FACEBOOK_PAGE" target="_blank">f</a>
-        <a href="YOUR_INSTAGRAM" target="_blank">IG</a>
-        <a href="YOUR_LINKEDIN" target="_blank">in</a>
-        <a href="YOUR_X_PROFILE" target="_blank">X</a>
-        <a href="YOUR_YOUTUBE" target="_blank">▶</a>
-        <a href="https://wa.me/8801325118555" target="_blank">WA</a>
+        <a href="YOUR_FACEBOOK_PAGE" target="_blank" aria-label="Facebook">f</a>
+
+        <a href="YOUR_INSTAGRAM" target="_blank" aria-label="Instagram">IG</a>
+
+        <a href="YOUR_LINKEDIN" target="_blank" aria-label="LinkedIn">in</a>
+
+        <a href="YOUR_X_PROFILE" target="_blank" aria-label="X">X</a>
+
+        <a href="YOUR_YOUTUBE" target="_blank" aria-label="YouTube">▶</a>
+
+        <a href="https://wa.me/8801325118555" target="_blank" aria-label="WhatsApp">WA</a>
 
     </div>
 
 </section>
 
-<!-- CONTACT -->
+<!-- CONTACT FORM -->
+
 <section class="extra-section" id="contact">
 
     <h2>CONTACT US</h2>
 
     <p>Send us a message through WhatsApp.</p>
 
-    <form class="extra-form" id="extraContactForm">
+    <form class="extra-form" id="contactForm">
 
         <input
             type="text"
@@ -780,6 +833,7 @@ select {
 </section>
 
 <!-- FACEBOOK GROUP -->
+
 <section class="extra-section">
 
     <h2>JOIN OUR FACEBOOK COMMUNITY</h2>
@@ -793,6 +847,7 @@ select {
 </section>
 
 <!-- FOOTER -->
+
 <footer class="extra-footer">
 
     <div class="extra-footer-grid">
@@ -812,9 +867,11 @@ select {
 
         <div>
             <h3>Contact</h3>
+
             <a href="https://wa.me/8801325118555" target="_blank">
                 WhatsApp: 01325118555
             </a>
+
             <a href="mailto:your-email@example.com">
                 Email Us
             </a>
@@ -827,20 +884,17 @@ select {
 
     </div>
 
-    <p style="text-align:center;margin-top:35px;">
+    <div class="footer-bottom">
         © 2026 A-Digital Marketing. All Rights Reserved.
-    </p>
+    </div>
 
 </footer>
 
 <script>
 
-/* DOLLAR RATE DEMO */
-document.getElementById("dollarRate").textContent = "Admin Update Required";
-
 /* WHATSAPP CONTACT FORM */
-document.getElementById("extraContactForm")
-.addEventListener("submit", function(e) {
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
 
     e.preventDefault();
 
@@ -861,62 +915,188 @@ document.getElementById("extraContactForm")
         "Email: " + email + "\n" +
         "Message: " + message;
 
-    const whatsappURL =
+    const url =
         "https://wa.me/" + phone +
         "?text=" + encodeURIComponent(text);
 
-    window.open(whatsappURL, "_blank");
+    window.open(url, "_blank");
 
 });
 
-/* LANGUAGE SWITCH */
+
+/* 10 LANGUAGE TRANSLATION */
+
+const translations = {
+
+    bn: {
+        home: "হোম",
+        services: "সার্ভিস",
+        payment: "পেমেন্ট",
+        contact: "যোগাযোগ",
+        heroTitle: "A-Digital Marketing-এর সাথে আপনার ব্যবসা এগিয়ে নিন",
+        heroText: "আপনার ব্যবসার জন্য প্রফেশনাল ডিজিটাল মার্কেটিং সেবা।",
+        ourServices: "আমাদের সার্ভিস",
+        servicesTitle: "আমাদের সার্ভিসসমূহ",
+        servicesSubtitle: "প্রফেশনাল ডিজিটাল মার্কেটিং সেবা",
+        paymentTitle: "পেমেন্ট মেথড"
+    },
+
+    en: {
+        home: "Home",
+        services: "Services",
+        payment: "Payment",
+        contact: "Contact",
+        heroTitle: "Grow Your Business With A-Digital Marketing",
+        heroText: "Professional Digital Marketing Solutions For Your Business.",
+        ourServices: "Our Services",
+        servicesTitle: "OUR SERVICES",
+        servicesSubtitle: "Professional Digital Marketing Services",
+        paymentTitle: "PAYMENT METHODS"
+    },
+
+    hi: {
+        home: "होम",
+        services: "सेवाएं",
+        payment: "भुगतान",
+        contact: "संपर्क",
+        heroTitle: "A-Digital Marketing के साथ अपना व्यवसाय बढ़ाएं",
+        heroText: "आपके व्यवसाय के लिए प्रोफेशनल डिजिटल मार्केटिंग सेवाएं।",
+        ourServices: "हमारी सेवाएं",
+        servicesTitle: "हमारी सेवाएं",
+        servicesSubtitle: "प्रोफेशनल डिजिटल मार्केटिंग सेवाएं",
+        paymentTitle: "भुगतान के तरीके"
+    },
+
+    ur: {
+        home: "ہوم",
+        services: "سروسز",
+        payment: "ادائیگی",
+        contact: "رابطہ",
+        heroTitle: "A-Digital Marketing کے ساتھ اپنا کاروبار بڑھائیں",
+        heroText: "آپ کے کاروبار کے لیے پروفیشنل ڈیجیٹل مارکیٹنگ سروسز۔",
+        ourServices: "ہماری سروسز",
+        servicesTitle: "ہماری سروسز",
+        servicesSubtitle: "پروفیشنل ڈیجیٹل مارکیٹنگ سروسز",
+        paymentTitle: "ادائیگی کے طریقے"
+    },
+
+    ar: {
+        home: "الرئيسية",
+        services: "الخدمات",
+        payment: "الدفع",
+        contact: "اتصل بنا",
+        heroTitle: "طوّر أعمالك مع A-Digital Marketing",
+        heroText: "حلول تسويق رقمي احترافية لأعمالك.",
+        ourServices: "خدماتنا",
+        servicesTitle: "خدماتنا",
+        servicesSubtitle: "خدمات التسويق الرقمي الاحترافية",
+        paymentTitle: "طرق الدفع"
+    },
+
+    es: {
+        home: "Inicio",
+        services: "Servicios",
+        payment: "Pagos",
+        contact: "Contacto",
+        heroTitle: "Haz crecer tu negocio con A-Digital Marketing",
+        heroText: "Soluciones profesionales de marketing digital.",
+        ourServices: "Nuestros servicios",
+        servicesTitle: "NUESTROS SERVICIOS",
+        servicesSubtitle: "Servicios profesionales de marketing digital",
+        paymentTitle: "MÉTODOS DE PAGO"
+    },
+
+    fr: {
+        home: "Accueil",
+        services: "Services",
+        payment: "Paiement",
+        contact: "Contact",
+        heroTitle: "Développez votre entreprise avec A-Digital Marketing",
+        heroText: "Solutions professionnelles de marketing numérique.",
+        ourServices: "Nos services",
+        servicesTitle: "NOS SERVICES",
+        servicesSubtitle: "Services professionnels de marketing numérique",
+        paymentTitle: "MODES DE PAIEMENT"
+    },
+
+    pt: {
+        home: "Início",
+        services: "Serviços",
+        payment: "Pagamento",
+        contact: "Contato",
+        heroTitle: "Faça seu negócio crescer com A-Digital Marketing",
+        heroText: "Soluções profissionais de marketing digital.",
+        ourServices: "Nossos serviços",
+        servicesTitle: "NOSSOS SERVIÇOS",
+        servicesSubtitle: "Serviços profissionais de marketing digital",
+        paymentTitle: "MÉTODOS DE PAGAMENTO"
+    },
+
+    id: {
+        home: "Beranda",
+        services: "Layanan",
+        payment: "Pembayaran",
+        contact: "Kontak",
+        heroTitle: "Kembangkan Bisnis Anda dengan A-Digital Marketing",
+        heroText: "Solusi pemasaran digital profesional untuk bisnis Anda.",
+        ourServices: "Layanan Kami",
+        servicesTitle: "LAYANAN KAMI",
+        servicesSubtitle: "Layanan pemasaran digital profesional",
+        paymentTitle: "METODE PEMBAYARAN"
+    },
+
+    ms: {
+        home: "Utama",
+        services: "Perkhidmatan",
+        payment: "Pembayaran",
+        contact: "Hubungi",
+        heroTitle: "Kembangkan Perniagaan Anda dengan A-Digital Marketing",
+        heroText: "Penyelesaian pemasaran digital profesional untuk perniagaan anda.",
+        ourServices: "Perkhidmatan Kami",
+        servicesTitle: "PERKHIDMATAN KAMI",
+        servicesSubtitle: "Perkhidmatan pemasaran digital profesional",
+        paymentTitle: "KAEDAH PEMBAYARAN"
+    }
+
+};
+
+
 function changeLanguage() {
 
     const language = document.getElementById("languageSelect").value;
 
-    if (language === "en") {
+    const data = translations[language];
 
-        document.getElementById("heroTitle").textContent =
-            "Grow Your Business With A-Digital Marketing";
+    document.querySelectorAll("[data-i18n]").forEach(function(element) {
 
-        document.getElementById("heroText").textContent =
-            "Professional Digital Marketing Solutions For Your Business.";
+        const key = element.getAttribute("data-i18n");
 
-        document.getElementById("notice").textContent =
-            "Welcome to A-Digital Marketing.";
+        if (data[key]) {
+            element.textContent = data[key];
+        }
 
-    } else {
+    });
 
-        document.getElementById("heroTitle").textContent =
-            "A-Digital Marketing-এর সাথে আপনার ব্যবসা এগিয়ে নিন";
+    document.documentElement.lang = language;
 
-        document.getElementById("heroText").textContent =
-            "আপনার ব্যবসার জন্য প্রফেশনাল ডিজিটাল মার্কেটিং সেবা।";
+    document.documentElement.dir = language === "ar" || language === "ur"
+        ? "rtl"
+        : "ltr";
 
-        document.getElementById("notice").textContent =
-            "A-Digital Marketing-এ আপনাকে স্বাগতম।";
-
-    }
+    localStorage.setItem("selectedLanguage", language);
 
 }
 
-/* LOGIN DEMO */
-function demoLogin() {
 
-    const email = document.getElementById("loginEmail").value.trim();
-    const password = document.getElementById("loginPassword").value.trim();
-    const type = document.getElementById("loginType").value;
+/* LOAD SAVED LANGUAGE */
 
-    const message = document.getElementById("loginMessage");
+const savedLanguage = localStorage.getItem("selectedLanguage");
 
-    if (!email || !password) {
-        message.textContent = "Please enter your login information.";
-        return;
-    }
+if (savedLanguage && translations[savedLanguage]) {
 
-    message.textContent =
-        type.toUpperCase() +
-        " login requires Firebase Authentication setup.";
+    document.getElementById("languageSelect").value = savedLanguage;
+
+    changeLanguage();
 
 }
 
