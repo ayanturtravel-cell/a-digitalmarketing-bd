@@ -1,80 +1,92 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin - All Services Rate</title>
-<style>body{font-family:Arial;background:#f0f2f5;padding:12px;margin:0}h1{text-align:center;font-size:20px}.box{background:#fff;padding:18px;border-radius:18px;max-width:600px;margin:12px auto;box-shadow:0 4px 12px rgba(0,0,0,.08)}h2{margin:0}h3{margin:20px 0 5px;color:#1877F2}label{font-weight:700;display:block;margin-top:12px;font-size:14px}input{width:100%;padding:12px;margin-top:5px;border:1px solid #ddd;border-radius:12px;font-size:15px;box-sizing:border-box}button{width:100%;padding:14px;background:#25D366;color:#fff;border:none;border-radius:25px;font-weight:800;margin-top:15px;font-size:16px;cursor:pointer}.btn-blue{background:#1877F2}.btn-purple{background:#8A2A8B}.btn-orange{background:#F6921E}.btn-red{background:#ff3b30;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.btn-green{background:#25D366;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.order{background:#fff;padding:15px;border-radius:15px;margin:10px auto;max-width:600px;box-shadow:0 2px 8px rgba(0,0,0,.1)}.edit-row{display:flex;gap:8px}.edit-row input{flex:1}.edit-row button{width:90px;padding:11px;margin-top:5px}.ok{background:#d4edda;padding:12px;border-radius:10px;text-align:center;margin-top:12px;display:none}</style></head>
-<body><h1>🔐 Admin - সকল সার্ভিসের রেট Edit</h1>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin Panel - A Digital Marketing</title>
+<style>body{font-family:Arial;background:#f0f2f5;padding:12px;margin:0}h1{text-align:center;font-size:21px}.box{background:#fff;padding:18px;border-radius:18px;max-width:600px;margin:12px auto;box-shadow:0 4px 12px rgba(0,0,0,.08)}h2{margin:0;font-size:18px}h3{margin:20px 0 5px;color:#1877F2}label{font-weight:700;display:block;margin-top:12px;font-size:14px}input{width:100%;padding:12px;margin-top:5px;border:1px solid #ddd;border-radius:12px;font-size:15px;box-sizing:border-box}button{width:100%;padding:14px;background:#25D366;color:#fff;border:none;border-radius:25px;font-weight:800;margin-top:15px;font-size:16px;cursor:pointer}.btn-blue{background:#1877F2}.btn-purple{background:#8A2A8B}.btn-orange{background:#F6921E}.btn-black{background:#000}.btn-red{background:#ff3b30;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.btn-green{background:#25D366;width:auto;padding:9px 16px;margin:5px 5px 0 0;border-radius:20px}.order{background:#fff;padding:15px;border-radius:15px;margin:10px auto;max-width:600px;box-shadow:0 2px 8px rgba(0,0,0,.1)}.edit-row{display:flex;gap:8px}.edit-row input{flex:1}.edit-row button{width:90px;padding:11px;margin-top:5px}.ok{background:#d4edda;padding:12px;border-radius:10px;text-align:center;margin-top:12px;display:none}.dollar{background:#fff3cd;border:2px solid #ffc107}.note{font-size:13px;color:#666;margin:5px 0}</style></head>
+<body><h1>🔐 Admin Panel - A Digital Marketing</h1>
 
-<div class="box"><h2>🏠 Homepage From Price</h2>
-<label>Facebook From</label><input id="facebook" type="number">
-<label>Instagram From</label><input id="instagram" type="number">
-<label>TikTok From</label><input id="tiktok" type="number">
-<label>YouTube From</label><input id="youtube" type="number">
-<label>WhatsApp From</label><input id="whatsapp" type="number">
-<label>Telegram From</label><input id="telegram" type="number">
-<label>Website From</label><input id="web" type="number">
+<div class="box dollar"><h2>💵 Dollar Rate - তুমি নির্ধারণ করবা!</h2>
+<p class="note">⚠️ এখানে আমি কোনো দাম বসাই নাই। তুমি তোমার ইচ্ছা মতো রেট বসাবা!</p>
+<label>💵 1 Dollar = কত টাকা? (তোমার রেট লিখো)</label><input id="dollarRate" type="number" placeholder="এখানে তোমার রেট লিখো - যেমন 130">
+<label>$5 Dollar Load = কত টাকা?</label><input id="dollar_5" type="number" placeholder="তোমার রেট দিয়ে হিসাব করো">
+<label>$10 Dollar Load = কত টাকা?</label><input id="dollar_10" type="number" placeholder="তোমার রেট দিয়ে হিসাব করো">
+<label>$20 Dollar Load = কত টাকা?</label><input id="dollar_20" type="number" placeholder="তোমার রেট দিয়ে হিসাব করো">
+<label>$50 Dollar Load = কত টাকা?</label><input id="dollar_50" type="number" placeholder="তোমার রেট দিয়ে হিসাব করো">
+<label>$100 Dollar Load = কত টাকা?</label><input id="dollar_100" type="number" placeholder="তোমার রেট দিয়ে হিসাব করো">
+<label>Custom Dollar Load - 1$ = কত টাকা? (কাস্টম অর্ডারের জন্য)</label><input id="dollar_custom_rate" type="number" placeholder="তোমার রেট লিখো">
+<button style="background:#FFC107;color:#000" onclick="autoCalcDollar()">🧮 Auto হিসাব করো - তোমার রেট দিয়ে গুণ হবে</button>
+<button style="background:#000" onclick="saveDollar()">💾 Save Dollar Rate + Dollar Load</button></div>
+
+<div class="box"><h2>🏠 Homepage - From Price</h2>
+<label>Facebook From - ৳</label><input id="facebook" type="number" placeholder="499">
+<label>Instagram From - ৳</label><input id="instagram" type="number" placeholder="499">
+<label>TikTok From - ৳</label><input id="tiktok" type="number" placeholder="499">
+<label>YouTube From - ৳</label><input id="youtube" type="number" placeholder="999">
+<label>WhatsApp From - ৳</label><input id="whatsapp" type="number" placeholder="499">
+<label>Telegram From - ৳</label><input id="telegram" type="number" placeholder="399">
+<label>Website From - ৳</label><input id="web" type="number" placeholder="2999">
 <button onclick="savePrice()">💾 Save Homepage Price</button></div>
 
 <div class="box"><h2>📘 Facebook - সব সার্ভিস</h2>
-<label>Weekly Basic ($)</label><input id="fb_weekly_basic" type="number" placeholder="15">
-<label>Weekly Pro ($)</label><input id="fb_weekly_pro" type="number" placeholder="30">
-<label>Weekly Premium ($)</label><input id="fb_weekly_premium" type="number" placeholder="50">
-<label>Monthly Basic ($)</label><input id="fb_monthly_basic" type="number" placeholder="49">
-<label>Monthly Pro ($)</label><input id="fb_monthly_pro" type="number" placeholder="99">
-<label>Monthly Premium ($)</label><input id="fb_monthly_premium" type="number" placeholder="199">
-<label>Followers $ / 1000</label><input id="fb_followers" type="number" step="0.01" placeholder="1.20">
-<label>Page Likes $ / 1000</label><input id="fb_page_likes" type="number" step="0.01" placeholder="0.90">
+<label>Weekly Basic - $</label><input id="fb_weekly_basic" type="number" placeholder="তোমার দাম">
+<label>Weekly Pro - $</label><input id="fb_weekly_pro" type="number" placeholder="তোমার দাম">
+<label>Weekly Premium - $</label><input id="fb_weekly_premium" type="number" placeholder="তোমার দাম">
+<label>Monthly Basic - $</label><input id="fb_monthly_basic" type="number" placeholder="তোমার দাম">
+<label>Monthly Pro - $</label><input id="fb_monthly_pro" type="number" placeholder="তোমার দাম">
+<label>Monthly Premium - $</label><input id="fb_monthly_premium" type="number" placeholder="তোমার দাম">
+<label>Followers - $ / 1000</label><input id="fb_followers" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Page Likes - $ / 1000</label><input id="fb_page_likes" type="number" step="0.01" placeholder="তোমার দাম">
 <button class="btn-blue" onclick="saveFB()">💾 Save Facebook</button></div>
 
 <div class="box"><h2>📸 Instagram - সব সার্ভিস</h2>
-<label>Followers $ / 1000</label><input id="ig_followers" type="number" step="0.01" placeholder="1.50">
-<label>Post Like $ / 1000</label><input id="ig_likes" type="number" step="0.01" placeholder="0.80">
-<label>Reels Views $ / 1000</label><input id="ig_views" type="number" step="0.01" placeholder="0.50">
-<label>Story Views $ / 1000</label><input id="ig_story" type="number" step="0.01" placeholder="0.40">
+<label>Followers - $ / 1000</label><input id="ig_followers" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Post Like - $ / 1000</label><input id="ig_likes" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Reels Views - $ / 1000</label><input id="ig_views" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Story Views - $ / 1000</label><input id="ig_story" type="number" step="0.01" placeholder="তোমার দাম">
 <button class="btn-purple" onclick="saveIG()">💾 Save Instagram</button></div>
 
 <div class="box"><h2>🎵 TikTok - সব সার্ভিস</h2>
-<label>Followers $ / 1000</label><input id="tt_followers" type="number" step="0.01" placeholder="1.20">
-<label>Likes $ / 1000</label><input id="tt_likes" type="number" step="0.01" placeholder="0.60">
-<label>Views $ / 1000</label><input id="tt_views" type="number" step="0.01" placeholder="0.30">
-<button style="background:#000" onclick="saveTT()">💾 Save TikTok</button></div>
+<label>Followers - $ / 1000</label><input id="tt_followers" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Likes - $ / 1000</label><input id="tt_likes" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Views - $ / 1000</label><input id="tt_views" type="number" step="0.01" placeholder="তোমার দাম">
+<button class="btn-black" onclick="saveTT()">💾 Save TikTok</button></div>
 
 <div class="box"><h2>▶️ YouTube - সব সার্ভিস</h2>
-<label>Subscriber $ / 1000</label><input id="yt_sub" type="number" step="0.01" placeholder="8.00">
-<label>Views $ / 1000</label><input id="yt_views" type="number" step="0.01" placeholder="1.50">
-<label>Likes $ / 1000</label><input id="yt_likes" type="number" step="0.01" placeholder="0.90">
-<label>Watch Time $ / 1000 hrs</label><input id="yt_watch" type="number" step="0.01" placeholder="12.00">
+<label>Subscriber - $ / 1000</label><input id="yt_sub" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Views - $ / 1000</label><input id="yt_views" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Likes - $ / 1000</label><input id="yt_likes" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Watch Time - $ / 1000 hrs</label><input id="yt_watch" type="number" step="0.01" placeholder="তোমার দাম">
 <button class="btn-red" style="width:100%" onclick="saveYT()">💾 Save YouTube</button></div>
 
 <div class="box"><h2>💚 WhatsApp - সব সার্ভিস</h2>
-<label>Channel Followers $ / 1000</label><input id="wa_followers" type="number" step="0.01" placeholder="1.00">
-<label>Bulk Message $ / 1000</label><input id="wa_bulk" type="number" step="0.01" placeholder="5.00">
-<label>Group Members $ / 1000</label><input id="wa_group" type="number" step="0.01" placeholder="2.00">
+<label>Channel Followers - $ / 1000</label><input id="wa_followers" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Bulk Message - $ / 1000</label><input id="wa_bulk" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Group Members - $ / 1000</label><input id="wa_group" type="number" step="0.01" placeholder="তোমার দাম">
 <button onclick="saveWA()">💾 Save WhatsApp</button></div>
 
 <div class="box"><h2>✈️ Telegram - সব সার্ভিস</h2>
-<label>Channel Members $ / 1000</label><input id="tg_members" type="number" step="0.01" placeholder="1.10">
-<label>Post Views $ / 1000</label><input id="tg_views" type="number" step="0.01" placeholder="0.35">
-<label>Reactions $ / 1000</label><input id="tg_react" type="number" step="0.01" placeholder="0.50">
+<label>Channel Members - $ / 1000</label><input id="tg_members" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Post Views - $ / 1000</label><input id="tg_views" type="number" step="0.01" placeholder="তোমার দাম">
+<label>Reactions - $ / 1000</label><input id="tg_react" type="number" step="0.01" placeholder="তোমার দাম">
 <button class="btn-blue" onclick="saveTG()">💾 Save Telegram</button></div>
 
 <div class="box"><h2>🌐 Website - সব সার্ভিস</h2>
-<label>Landing Page ($)</label><input id="web_landing" type="number" placeholder="49">
-<label>Business Website ($)</label><input id="web_business" type="number" placeholder="99">
-<label>E-Commerce Website ($)</label><input id="web_ecom" type="number" placeholder="199">
+<label>Landing Page - $</label><input id="web_landing" type="number" placeholder="তোমার দাম">
+<label>Business Website - $</label><input id="web_business" type="number" placeholder="তোমার দাম">
+<label>E-Commerce Website - $</label><input id="web_ecom" type="number" placeholder="তোমার দাম">
 <button class="btn-orange" onclick="saveWEB()">💾 Save Website</button></div>
 
 <div class="box"><h2>💳 Payment Number Edit</h2>
-<label>bKash</label><div class="edit-row"><input id="bkashNum"><button class="btn-blue" onclick="saveOnePayment('bkash')">Edit</button></div>
-<label>Nagad</label><div class="edit-row"><input id="nagadNum"><button class="btn-blue" onclick="saveOnePayment('nagad')">Edit</button></div>
-<label>Rocket</label><div class="edit-row"><input id="rocketNum"><button class="btn-blue" onclick="saveOnePayment('rocket')">Edit</button></div>
-<label>WhatsApp</label><div class="edit-row"><input id="waNum"><button class="btn-blue" onclick="saveOnePayment('whatsapp')">Edit</button></div>
-<button onclick="saveAllPayment()">💾 Save All Payments</button></div>
+<label>bKash Number</label><div class="edit-row"><input id="bkashNum" placeholder="তোমার bKash নাম্বার"><button class="btn-blue" onclick="saveOnePayment('bkash')">Edit</button></div>
+<label>Nagad Number</label><div class="edit-row"><input id="nagadNum" placeholder="তোমার Nagad নাম্বার"><button class="btn-blue" onclick="saveOnePayment('nagad')">Edit</button></div>
+<label>Rocket Number</label><div class="edit-row"><input id="rocketNum" placeholder="তোমার Rocket নাম্বার"><button class="btn-blue" onclick="saveOnePayment('rocket')">Edit</button></div>
+<label>WhatsApp Number</label><div class="edit-row"><input id="waNum" placeholder="8801XXXXXXXXX"><button class="btn-blue" onclick="saveOnePayment('whatsapp')">Edit</button></div>
+<button onclick="saveAllPayment()">💾 Save All Payment Numbers</button></div>
 
 <div class="box"><h2>🖼️ Banner / Notice</h2>
-<label>Banner Link</label><input id="bannerUrl">
+<label>Banner Image Link</label><input id="bannerUrl" placeholder="https://...">
 <button class="btn-purple" onclick="saveBanner()">💾 Save Banner</button>
-<label>Notice</label><input id="noticeText">
+<label>হোমপেজ নোটিশ</label><input id="noticeText" placeholder="তোমার নোটিশ লিখো">
 <button class="btn-orange" onclick="saveNotice()">💾 Save Notice</button></div>
 
-<h2 style="text-align:center">📩 Orders</h2><div id="orders"></div>
+<h2 style="text-align:center">📩 Payment Orders</h2><div id="orders"></div>
 <div id="okMsg" class="ok">✅ Saved!</div>
 
 <script type="module">
@@ -84,24 +96,26 @@ const firebaseConfig={apiKey:"AIzaSyA0ssLPZJTHnMojfVjwrReK87tPceAIgaQ",authDomai
 const app=initializeApp(firebaseConfig);const db=getDatabase(app);
 function showOk(){let e=document.getElementById('okMsg');e.style.display='block';setTimeout(()=>e.style.display='none',2500)}
 function loadTo(path){onValue(ref(db,path),(s)=>{let d=s.val();if(!d)return;for(let k in d){if(document.getElementById(k))document.getElementById(k).value=d[k]}})}
-loadTo('prices/');loadTo('packages/facebook/');loadTo('packages/instagram/');loadTo('packages/tiktok/');loadTo('packages/youtube/');loadTo('packages/whatsapp/');loadTo('packages/telegram/');loadTo('packages/website/');
+loadTo('prices/');loadTo('packages/facebook/');loadTo('packages/instagram/');loadTo('packages/tiktok/');loadTo('packages/youtube/');loadTo('packages/whatsapp/');loadTo('packages/telegram/');loadTo('packages/website/');loadTo('packages/dollar/');
 onValue(ref(db,'payments/'),(s)=>{let d=s.val();if(!d)return;document.getElementById('bkashNum').value=d.bkash||'';document.getElementById('nagadNum').value=d.nagad||'';document.getElementById('rocketNum').value=d.rocket||'';document.getElementById('waNum').value=d.whatsapp||''});
 onValue(ref(db,'settings/banner'),(s)=>{if(s.val())document.getElementById('bannerUrl').value=s.val()});
 onValue(ref(db,'settings/notice'),(s)=>{if(s.val())document.getElementById('noticeText').value=s.val()});
 function get(id,def){return document.getElementById(id).value||def}
-window.savePrice=function(){set(ref(db,'prices/'),{facebook:get('facebook',499),instagram:get('instagram',499),tiktok:get('tiktok',499),youtube:get('youtube',999),whatsapp:get('whatsapp',499),telegram:get('telegram',399),web:get('web',2999)}).then(()=>{showOk();alert('✅ Homepage Saved!')})};
-window.saveFB=function(){set(ref(db,'packages/facebook/'),{fb_weekly_basic:get('fb_weekly_basic',15),fb_weekly_pro:get('fb_weekly_pro',30),fb_weekly_premium:get('fb_weekly_premium',50),fb_monthly_basic:get('fb_monthly_basic',49),fb_monthly_pro:get('fb_monthly_pro',99),fb_monthly_premium:get('fb_monthly_premium',199),fb_followers:get('fb_followers',1.20),fb_page_likes:get('fb_page_likes',0.90)}).then(()=>{showOk();alert('✅ Facebook Saved!')})};
-window.saveIG=function(){set(ref(db,'packages/instagram/'),{ig_followers:get('ig_followers',1.5),ig_likes:get('ig_likes',0.8),ig_views:get('ig_views',0.5),ig_story:get('ig_story',0.4)}).then(()=>{showOk();alert('✅ Instagram Saved!')})};
-window.saveTT=function(){set(ref(db,'packages/tiktok/'),{tt_followers:get('tt_followers',1.2),tt_likes:get('tt_likes',0.6),tt_views:get('tt_views',0.3)}).then(()=>{showOk();alert('✅ TikTok Saved!')})};
-window.saveYT=function(){set(ref(db,'packages/youtube/'),{yt_sub:get('yt_sub',8),yt_views:get('yt_views',1.5),yt_likes:get('yt_likes',0.9),yt_watch:get('yt_watch',12)}).then(()=>{showOk();alert('✅ YouTube Saved!')})};
-window.saveWA=function(){set(ref(db,'packages/whatsapp/'),{wa_followers:get('wa_followers',1),wa_bulk:get('wa_bulk',5),wa_group:get('wa_group',2)}).then(()=>{showOk();alert('✅ WhatsApp Saved!')})};
-window.saveTG=function(){set(ref(db,'packages/telegram/'),{tg_members:get('tg_members',1.10),tg_views:get('tg_views',0.35),tg_react:get('tg_react',0.5)}).then(()=>{showOk();alert('✅ Telegram Saved!')})};
-window.saveWEB=function(){set(ref(db,'packages/website/'),{web_landing:get('web_landing',49),web_business:get('web_business',99),web_ecom:get('web_ecom',199)}).then(()=>{showOk();alert('✅ Website Saved!')})};
+window.autoCalcDollar=function(){let r=parseFloat(document.getElementById('dollarRate').value);if(!r){alert('আগে তোমার Dollar Rate লিখো! যেমন 130');return}document.getElementById('dollar_5').value=r*5;document.getElementById('dollar_10').value=r*10;document.getElementById('dollar_20').value=r*20;document.getElementById('dollar_50').value=r*50;document.getElementById('dollar_100').value=r*100;alert('✅ হিসাব Done! তোমার রেট '+r+' দিয়ে গুণ করা হইছে!')};
+window.saveDollar=function(){if(!document.getElementById('dollarRate').value){alert('আগে তোমার Dollar Rate লিখো!');return}set(ref(db,'packages/dollar/'),{dollarRate:get('dollarRate',''),dollar_5:get('dollar_5',''),dollar_10:get('dollar_10',''),dollar_20:get('dollar_20',''),dollar_50:get('dollar_50',''),dollar_100:get('dollar_100',''),dollar_custom_rate:get('dollar_custom_rate','')}).then(()=>{showOk();alert('✅ Dollar Rate Saved! তোমার রেটই সাইটে দেখাবে!')})};
+window.savePrice=function(){set(ref(db,'prices/'),{facebook:get('facebook',''),instagram:get('instagram',''),tiktok:get('tiktok',''),youtube:get('youtube',''),whatsapp:get('whatsapp',''),telegram:get('telegram',''),web:get('web','')}).then(()=>{showOk();alert('✅ Homepage Saved!')})};
+window.saveFB=function(){set(ref(db,'packages/facebook/'),{fb_weekly_basic:get('fb_weekly_basic',''),fb_weekly_pro:get('fb_weekly_pro',''),fb_weekly_premium:get('fb_weekly_premium',''),fb_monthly_basic:get('fb_monthly_basic',''),fb_monthly_pro:get('fb_monthly_pro',''),fb_monthly_premium:get('fb_monthly_premium',''),fb_followers:get('fb_followers',''),fb_page_likes:get('fb_page_likes','')}).then(()=>{showOk();alert('✅ Facebook Saved!')})};
+window.saveIG=function(){set(ref(db,'packages/instagram/'),{ig_followers:get('ig_followers',''),ig_likes:get('ig_likes',''),ig_views:get('ig_views',''),ig_story:get('ig_story','')}).then(()=>{showOk();alert('✅ Instagram Saved!')})};
+window.saveTT=function(){set(ref(db,'packages/tiktok/'),{tt_followers:get('tt_followers',''),tt_likes:get('tt_likes',''),tt_views:get('tt_views','')}).then(()=>{showOk();alert('✅ TikTok Saved!')})};
+window.saveYT=function(){set(ref(db,'packages/youtube/'),{yt_sub:get('yt_sub',''),yt_views:get('yt_views',''),yt_likes:get('yt_likes',''),yt_watch:get('yt_watch','')}).then(()=>{showOk();alert('✅ YouTube Saved!')})};
+window.saveWA=function(){set(ref(db,'packages/whatsapp/'),{wa_followers:get('wa_followers',''),wa_bulk:get('wa_bulk',''),wa_group:get('wa_group','')}).then(()=>{showOk();alert('✅ WhatsApp Saved!')})};
+window.saveTG=function(){set(ref(db,'packages/telegram/'),{tg_members:get('tg_members',''),tg_views:get('tg_views',''),tg_react:get('tg_react','')}).then(()=>{showOk();alert('✅ Telegram Saved!')})};
+window.saveWEB=function(){set(ref(db,'packages/website/'),{web_landing:get('web_landing',''),web_business:get('web_business',''),web_ecom:get('web_ecom','')}).then(()=>{showOk();alert('✅ Website Saved!')})};
 window.saveOnePayment=function(key){let map={bkash:'bkashNum',nagad:'nagadNum',rocket:'rocketNum',whatsapp:'waNum'};update(ref(db,'payments/'),{[key]:document.getElementById(map[key]).value}).then(()=>{showOk();alert('✅ '+key+' Saved!')})};
 window.saveAllPayment=function(){set(ref(db,'payments/'),{bkash:get('bkashNum',''),nagad:get('nagadNum',''),rocket:get('rocketNum',''),whatsapp:get('waNum','')}).then(()=>{showOk();alert('✅ All Payments Saved!')})};
 window.saveBanner=function(){set(ref(db,'settings/banner'),get('bannerUrl','')).then(()=>{showOk();alert('✅ Banner Saved!')})};
 window.saveNotice=function(){set(ref(db,'settings/notice'),get('noticeText','')).then(()=>{showOk();alert('✅ Notice Saved!')})};
-onValue(ref(db,'orders/'),(s)=>{let d=s.val();let box=document.getElementById('orders');box.innerHTML='';if(!d){box.innerHTML='<p style="text-align:center">কোনো অর্ডার নাই</p>';return;}for(let id in d){let o=d[id];box.innerHTML+=`<div class="order"><b>${o.method} - ${o.amount}৳</b><br>👤 ${o.name||''} | 📱 ${o.phone||''}<br>🔑 TrxID: <b>${o.trx||''}</b><br>📌 Status: <b>${o.status}</b><br><button class="btn-green" onclick="approveOrder('${id}')">✅ Approve</button><button class="btn-red" onclick="rejectOrder('${id}')">❌ Reject</button></div>`}});
+onValue(ref(db,'orders/'),(s)=>{let d=s.val();let box=document.getElementById('orders');box.innerHTML='';if(!d){box.innerHTML='<p style="text-align:center">কোনো অর্ডার নাই</p>';return}for(let id in d){let o=d[id];box.innerHTML+=`<div class="order"><b>${o.method} - ${o.amount}৳</b><br>👤 ${o.name||''} | 📱 ${o.phone||''}<br>🔑 TrxID: <b>${o.trx||''}</b><br>📌 Status: <b>${o.status}</b><br><button class="btn-green" onclick="approveOrder('${id}')">✅ Approve</button><button class="btn-red" onclick="rejectOrder('${id}')">❌ Reject</button></div>`}});
 window.approveOrder=function(id){update(ref(db,'orders/'+id),{status:'approved'});alert('✅ Approved!')};
 window.rejectOrder=function(id){if(confirm('Reject করবা?'))remove(ref(db,'orders/'+id))};
 </script></body></html>
