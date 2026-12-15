@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="bn">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>A-Digital Marketing | Global Digital Marketing Agency</title>
+<title>A-Digital Marketing</title>
 
-<meta name="description" content="A-Digital Marketing - Global Digital Marketing, Facebook Ads, Social Media Marketing and Website Services.">
+<meta name="description" content="A-Digital Marketing - Professional Digital Marketing Services">
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -21,28 +23,25 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background: #f6f8fc;
+    background: #f5f7fb;
     color: #172033;
-    line-height: 1.6;
 }
 
 a {
     text-decoration: none;
 }
 
-button {
-    cursor: pointer;
-}
+/* HEADER */
 
 header {
     background: #071a36;
     color: white;
     padding: 15px 5%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 15px;
+    justify-content: space-between;
     flex-wrap: wrap;
+    gap: 15px;
 }
 
 .logo {
@@ -57,13 +56,15 @@ header {
 
 nav {
     display: flex;
-    gap: 17px;
+    align-items: center;
     flex-wrap: wrap;
+    gap: 17px;
 }
 
 nav a {
     color: white;
     font-size: 14px;
+    font-weight: bold;
 }
 
 nav a:hover {
@@ -82,31 +83,19 @@ nav a:hover {
     border: none;
 }
 
-.btn {
-    display: inline-block;
-    background: #0878e8;
-    color: white;
-    padding: 11px 20px;
-    border-radius: 7px;
-    border: none;
-    font-weight: bold;
-}
-
-.btn-green {
+.whatsapp-btn {
     background: #12a85a;
-}
-
-.btn:hover {
-    opacity: .85;
+    color: white;
+    padding: 10px 17px;
+    border-radius: 7px;
+    font-weight: bold;
 }
 
 /* BANNER */
 
 .banner {
     width: 100%;
-    min-height: 350px;
     background: #071a36;
-    overflow: hidden;
 }
 
 .banner img {
@@ -116,42 +105,45 @@ nav a:hover {
     display: block;
 }
 
+/* HERO */
+
 .hero {
-    background: linear-gradient(120deg, #061a3c, #0759a8);
+    background: linear-gradient(120deg,#061a3c,#0759a8);
     color: white;
-    padding: 65px 20px;
+    padding: 55px 20px;
     text-align: center;
 }
 
-.hero-content {
-    max-width: 850px;
-    margin: auto;
-}
-
 .hero h1 {
-    font-size: 40px;
+    font-size: 36px;
     margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 18px;
-    margin-bottom: 25px;
+    font-size: 17px;
+    margin-bottom: 22px;
 }
 
-.hero-buttons {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
+.hero-btn {
+    display: inline-block;
+    background: #12a85a;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-weight: bold;
 }
+
+/* NOTICE */
 
 .notice {
     background: #fff2d6;
     color: #765000;
     text-align: center;
-    padding: 12px;
+    padding: 13px;
     font-weight: bold;
 }
+
+/* SECTION */
 
 .section {
     padding: 55px 5%;
@@ -160,7 +152,7 @@ nav a:hover {
 
 .section h2 {
     font-size: 29px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
 .subtitle {
@@ -168,222 +160,270 @@ nav a:hover {
     margin-bottom: 30px;
 }
 
-.grid {
+/* SERVICE BUTTONS */
+
+.service-grid {
+    max-width: 1100px;
+    margin: 30px auto;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
     gap: 20px;
-    max-width: 1150px;
-    margin: auto;
 }
 
-.card {
+.service-button {
     background: white;
-    padding: 25px 18px;
-    border-radius: 13px;
-    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+    border-radius: 14px;
+    padding: 22px 15px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #172033;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    border: 1px solid #edf0f5;
     transition: .3s;
+    text-align: left;
 }
 
-.card:hover {
-    transform: translateY(-5px);
+.service-button:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
 }
 
-.service-logo {
-    width: 68px;
-    height: 68px;
+.service-button img {
+    width: 48px;
+    height: 48px;
     object-fit: contain;
-    display: block;
-    margin: 0 auto 18px;
+    flex-shrink: 0;
 }
 
-.card h3 {
-    margin-bottom: 8px;
+.service-info {
+    flex: 1;
 }
 
-.card p {
-    color: #69778a;
-    font-size: 14px;
+.service-info h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
 }
 
-.dark-section {
-    background: #0b1d38;
-    color: white;
-}
-
-.dark-section .subtitle {
-    color: #c7d3e5;
+.service-info span {
+    color: #0878e8;
+    font-size: 12px;
+    font-weight: bold;
 }
 
 /* PAYMENT */
 
+.payment-grid {
+    max-width: 1100px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+    gap: 20px;
+}
+
 .payment-card {
     background: white;
-    border-radius: 13px;
-    padding: 25px 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+    border-radius: 14px;
+    padding: 22px 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    transition: .3s;
+    color: #172033;
 }
 
-.payment-logo {
+.payment-card:hover {
+    transform: translateY(-6px);
+}
+
+.payment-card img {
     width: 100%;
-    max-width: 160px;
     height: 85px;
     object-fit: contain;
-    margin: 0 auto 12px;
-    display: block;
-}
-
-/* EXTRA SECTIONS */
-
-.extra-section {
-    padding: 55px 5%;
-    text-align: center;
-    background: #f8fafc;
-}
-
-.extra-section h2 {
-    font-size: 28px;
     margin-bottom: 12px;
 }
 
-.extra-section p {
-    color: #64748b;
+.payment-card h3 {
+    font-size: 17px;
 }
 
-.extra-grid {
-    max-width: 1100px;
-    margin: 30px auto 0;
+/* PLATFORM SECTION */
+
+.platform-section {
+    background: #0b1d38;
+    color: white;
+}
+
+.platform-section .subtitle {
+    color: #c7d3e5;
+}
+
+.platform-grid {
+    max-width: 1050px;
+    margin: 30px auto;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 18px;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 20px;
 }
 
-.extra-card {
+.platform-card {
+    background: white;
+    color: #172033;
+    border-radius: 13px;
+    padding: 25px 15px;
+}
+
+.platform-card img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+/* MARKETPLACE */
+
+.marketplace-grid {
+    max-width: 700px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+}
+
+.marketplace-card {
     background: white;
     border-radius: 15px;
-    padding: 25px 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,.06);
-    transition: .3s;
+    padding: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
 }
 
-.extra-card:hover {
-    transform: translateY(-5px);
+.marketplace-card img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 15px;
 }
 
-.extra-logo {
-    width: 75px;
-    height: 75px;
-    border-radius: 50%;
-    background: #e8f1ff;
-    color: #1455bd;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 23px;
-    font-weight: 900;
-    margin: 0 auto 15px;
-}
-
-.extra-btn {
+.marketplace-card a {
     display: inline-block;
-    background: #1455bd;
+    background: #0878e8;
     color: white;
-    padding: 11px 23px;
-    border-radius: 8px;
-    font-weight: 700;
-    margin-top: 12px;
-}
-
-.extra-dark {
-    background: #101d35;
-    color: white;
-}
-
-.extra-dark p {
-    color: #d0d8e7;
+    padding: 10px 22px;
+    border-radius: 7px;
+    margin-top: 15px;
 }
 
 /* SOCIAL */
 
-.extra-social {
+.social-links {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 13px;
+    gap: 15px;
     margin-top: 25px;
 }
 
-.extra-social a {
+.social-links a {
     width: 48px;
     height: 48px;
-    border-radius: 50%;
     background: white;
-    color: #1455bd;
+    border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
-    font-weight: bold;
-    box-shadow: 0 3px 12px rgba(0,0,0,.07);
+    box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+.social-links img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
 }
 
 /* CONTACT */
 
-.extra-form {
+.contact-form {
     max-width: 550px;
-    margin: 25px auto 0;
-    text-align: left;
+    margin: 25px auto;
 }
 
-.extra-form input,
-.extra-form textarea {
+.contact-form input,
+.contact-form textarea {
     width: 100%;
     padding: 14px;
     margin-bottom: 14px;
     border: 1px solid #dbe2ea;
     border-radius: 8px;
     font-size: 15px;
-    font-family: Arial, sans-serif;
 }
 
-.extra-form textarea {
+.contact-form textarea {
     min-height: 120px;
-    resize: vertical;
 }
 
-.extra-form button {
+.contact-form button {
     width: 100%;
+    padding: 14px;
+    border: none;
+    background: #0878e8;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* POLICY */
+
+.policy-grid {
+    max-width: 1000px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+}
+
+.policy-card {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.06);
+}
+
+.policy-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #0878e8;
+    font-weight: bold;
 }
 
 /* FOOTER */
 
-.extra-footer {
+footer {
     background: #081426;
     color: white;
     padding: 45px 5%;
 }
 
-.extra-footer-grid {
+.footer-grid {
     max-width: 1100px;
     margin: auto;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
     gap: 25px;
 }
 
-.extra-footer a {
-    color: #d7e5ff;
+footer a {
     display: block;
+    color: #d7e5ff;
     margin: 10px 0;
 }
 
 .footer-bottom {
     text-align: center;
     border-top: 1px solid #26344a;
+    margin-top: 30px;
     padding-top: 20px;
-    margin-top: 35px;
-    font-size: 14px;
 }
 
-/* RESPONSIVE */
+/* MOBILE */
 
 @media(max-width:768px) {
 
@@ -402,22 +442,23 @@ nav a:hover {
     }
 
     .banner img {
-        height: 240px;
+        height: 230px;
     }
 
     .hero h1 {
-        font-size: 29px;
+        font-size: 27px;
     }
 
-    .hero p {
-        font-size: 16px;
-    }
-
-    .section h2,
-    .extra-section h2 {
+    .section h2 {
         font-size: 23px;
     }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
 }
+
 </style>
 </head>
 
@@ -432,28 +473,29 @@ nav a:hover {
     </div>
 
     <nav>
-        <a href="#home" data-i18n="home">Home</a>
-        <a href="#services" data-i18n="services">Services</a>
-        <a href="#payment" data-i18n="payment">Payment</a>
-        <a href="#contact" data-i18n="contact">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#payment">Payment</a>
+        <a href="#policy">Policy</a>
+        <a href="#contact">Contact</a>
     </nav>
 
     <div class="header-right">
 
-        <select class="language-select" id="languageSelect" onchange="changeLanguage()">
+        <select class="language-select" id="languageSelect">
             <option value="bn">বাংলা</option>
             <option value="en">English</option>
-            <option value="hi">हिन्दी</option>
-            <option value="ur">اردو</option>
-            <option value="ar">العربية</option>
-            <option value="es">Español</option>
-            <option value="fr">Français</option>
-            <option value="pt">Português</option>
-            <option value="id">Indonesia</option>
-            <option value="ms">Melayu</option>
+            <option value="hi">Hindi</option>
+            <option value="ur">Urdu</option>
+            <option value="ar">Arabic</option>
+            <option value="es">Spanish</option>
+            <option value="fr">French</option>
+            <option value="pt">Portuguese</option>
+            <option value="id">Indonesian</option>
+            <option value="ms">Malay</option>
         </select>
 
-        <a href="https://wa.me/8801325118555" class="btn btn-green">
+        <a href="https://wa.me/8801325118555" class="whatsapp-btn">
             WhatsApp
         </a>
 
@@ -461,348 +503,395 @@ nav a:hover {
 
 </header>
 
-<!-- YOUR BANNER IMAGE -->
+
+<!-- BANNER -->
 
 <section class="banner" id="home">
+
     <img src="banner.jpeg" alt="A-Digital Marketing Banner">
+
 </section>
+
 
 <!-- HERO -->
 
 <section class="hero">
 
-    <div class="hero-content">
+    <h1>GROW YOUR BRAND WITH A-DIGITAL MARKETING</h1>
 
-        <h1 data-i18n="heroTitle">
-            A-Digital Marketing-এর সাথে আপনার ব্যবসা এগিয়ে নিন
-        </h1>
+    <p>
+        Professional Digital Marketing Services For Your Business.
+    </p>
 
-        <p data-i18n="heroText">
-            আপনার ব্যবসার জন্য প্রফেশনাল ডিজিটাল মার্কেটিং সেবা।
-        </p>
-
-        <div class="hero-buttons">
-
-            <a href="#services" class="btn" data-i18n="ourServices">
-                Our Services
-            </a>
-
-            <a href="https://wa.me/8801325118555" class="btn btn-green">
-                Contact Us
-            </a>
-
-        </div>
-
-    </div>
+    <a href="#services" class="hero-btn">
+        Explore Our Services
+    </a>
 
 </section>
+
 
 <!-- NOTICE -->
 
 <div class="notice">
-    Welcome to A-Digital Marketing. Professional Digital Marketing Services.
+    Welcome to A-Digital Marketing | Professional Digital Marketing Services
 </div>
 
-<!-- SERVICES -->
+
+<!-- ALL SERVICES -->
 
 <section class="section" id="services">
 
-    <h2 data-i18n="servicesTitle">OUR SERVICES</h2>
+    <h2>OUR SERVICES</h2>
 
-    <p class="subtitle" data-i18n="servicesSubtitle">
-        Professional Digital Marketing Services
+    <p class="subtitle">
+        Choose Your Service And Explore More
     </p>
 
-    <div class="grid">
+    <div class="service-grid">
 
-        <div class="card">
-            <img class="service-logo"
-                 src="https://cdn.simpleicons.org/facebook/0866FF"
-                 alt="Facebook">
-            <h3>Facebook Marketing</h3>
-            <p>Page Management, Advertising and Promotion.</p>
-        </div>
+        <!-- FACEBOOK -->
 
-        <div class="card">
-            <img class="service-logo"
-                 src="https://cdn.simpleicons.org/instagram/E4405F"
-                 alt="Instagram">
-            <h3>Instagram Marketing</h3>
-            <p>Grow your Instagram account and reach more customers.</p>
-        </div>
+        <a href="facebook.html" class="service-button">
 
-        <div class="card">
-            <img class="service-logo"
-                 src="https://cdn.simpleicons.org/tiktok/000000"
-                 alt="TikTok">
-            <h3>TikTok Marketing</h3>
-            <p>Promote your business through TikTok marketing.</p>
-        </div>
+            <img src="https://cdn.simpleicons.org/facebook/0866FF" alt="Facebook">
 
-        <div class="card">
-            <img class="service-logo"
-                 src="https://cdn.simpleicons.org/youtube/FF0000"
-                 alt="YouTube">
-            <h3>YouTube Marketing</h3>
-            <p>YouTube channel promotion and marketing services.</p>
-        </div>
+            <div class="service-info">
+                <h3>Facebook Service</h3>
+                <span>Explore Service →</span>
+            </div>
 
-        <div class="card">
-            <img class="service-logo"
-                 src="https://cdn.simpleicons.org/whatsapp/25D366"
-                 alt="WhatsApp">
-            <h3>WhatsApp Marketing</h3>
-            <p>Reach your customers through WhatsApp.</p>
-        </div>
+        </a>
 
-        <div class="card">
-            <img class="service-logo"
-                 src="https://cdn.simpleicons.org/telegram/26A5E4"
-                 alt="Telegram">
-            <h3>Telegram Marketing</h3>
-            <p>Telegram promotion and audience growth.</p>
-        </div>
 
-        <div class="card">
-            <img class="service-logo"
-                 src="https://cdn.simpleicons.org/wordpress/21759B"
-                 alt="WordPress">
-            <h3>Website Design</h3>
-            <p>Professional business website solutions.</p>
-        </div>
+        <!-- YOUTUBE -->
 
-        <div class="card">
-            <div class="extra-logo">$</div>
-            <h3>Dollar Load</h3>
-            <p>Contact us for service details and availability.</p>
-        </div>
+        <a href="youtube.html" class="service-button">
+
+            <img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube">
+
+            <div class="service-info">
+                <h3>YouTube Service</h3>
+                <span>Explore Service →</span>
+            </div>
+
+        </a>
+
+
+        <!-- TELEGRAM -->
+
+        <a href="telegram.html" class="service-button">
+
+            <img src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram">
+
+            <div class="service-info">
+                <h3>Telegram Service</h3>
+                <span>Explore Service →</span>
+            </div>
+
+        </a>
+
+
+        <!-- INSTAGRAM -->
+
+        <a href="instagram.html" class="service-button">
+
+            <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram">
+
+            <div class="service-info">
+                <h3>Instagram Service</h3>
+                <span>Explore Service →</span>
+            </div>
+
+        </a>
+
+
+        <!-- TIKTOK -->
+
+        <a href="tiktok.html" class="service-button">
+
+            <img src="https://cdn.simpleicons.org/tiktok/000000" alt="TikTok">
+
+            <div class="service-info">
+                <h3>TikTok Service</h3>
+                <span>Explore Service →</span>
+            </div>
+
+        </a>
+
+
+        <!-- WEBSITE -->
+
+        <a href="website.html" class="service-button">
+
+            <img src="https://cdn.simpleicons.org/wordpress/21759B" alt="Website">
+
+            <div class="service-info">
+                <h3>Website Create & Sell</h3>
+                <span>Explore Service →</span>
+            </div>
+
+        </a>
+
+
+        <!-- DOLLAR -->
+
+        <a href="dollar.html" class="service-button">
+
+            <img src="https://cdn.simpleicons.org/cashapp/00D632" alt="Dollar">
+
+            <div class="service-info">
+                <h3>Dollar Load</h3>
+                <span>Explore Service →</span>
+            </div>
+
+        </a>
+
+
+        <!-- POLICY -->
+
+        <a href="policy.html" class="service-button">
+
+            <div style="font-size:35px;color:#0878e8;">
+                ⚖
+            </div>
+
+            <div class="service-info">
+                <h3>Our Policy</h3>
+                <span>Read Policy →</span>
+            </div>
+
+        </a>
 
     </div>
 
 </section>
+
 
 <!-- PAYMENT METHODS -->
 
 <section class="section" id="payment">
 
-    <h2 data-i18n="paymentTitle">PAYMENT METHODS</h2>
+    <h2>PAYMENT METHODS</h2>
 
     <p class="subtitle">
-        Available Payment Methods
+        Select Your Payment Method
     </p>
 
-    <div class="grid">
+    <div class="payment-grid">
 
-        <div class="payment-card">
-            <img src="bikhas.jpeg" alt="bKash" class="payment-logo">
+
+        <!-- BKASH -->
+
+        <a href="bkash.html" class="payment-card">
+
+            <img src="bkash.jpeg" alt="bKash">
+
             <h3>bKash</h3>
-        </div>
 
-        <div class="payment-card">
-            <img src="nagad.jpeg" alt="Nagad" class="payment-logo">
+        </a>
+
+
+        <!-- NAGAD -->
+
+        <a href="nagad.html" class="payment-card">
+
+            <img src="nagad.jpeg" alt="Nagad">
+
             <h3>Nagad</h3>
-        </div>
 
-        <div class="payment-card">
-            <img src="rocket.jpeg" alt="Rocket" class="payment-logo">
+        </a>
+
+
+        <!-- ROCKET -->
+
+        <a href="rocket.html" class="payment-card">
+
+            <img src="rocket.jpeg" alt="Rocket">
+
             <h3>Rocket</h3>
-        </div>
 
-        <div class="payment-card">
-            <img src="visa.jpeg" alt="Visa" class="payment-logo">
-            <h3>VISA</h3>
-        </div>
+        </a>
 
-        <div class="payment-card">
-            <img src="mastercard.jpeg" alt="MasterCard" class="payment-logo">
+
+        <!-- VISA -->
+
+        <a href="visa.html" class="payment-card">
+
+            <img src="visa.jpeg" alt="Visa">
+
+            <h3>Visa</h3>
+
+        </a>
+
+
+        <!-- MASTERCARD -->
+
+        <a href="mastercard.html" class="payment-card">
+
+            <img src="mastercard.jpeg" alt="MasterCard">
+
             <h3>MasterCard</h3>
-        </div>
+
+        </a>
 
     </div>
 
 </section>
 
-<!-- SERVICES WITH CARE -->
-
-<section class="extra-section">
-
-    <h2>SERVICES THAT WE SERVE WITH CARE</h2>
-
-    <p>We help businesses grow with smart digital marketing solutions.</p>
-
-    <div class="extra-grid">
-
-        <div class="extra-card">
-            <div class="extra-logo">DM</div>
-            <h3>Digital Marketing</h3>
-            <p>Professional digital marketing solutions.</p>
-            <a href="#services" class="extra-btn">Read More</a>
-        </div>
-
-        <div class="extra-card">
-            <img class="service-logo"
-                 src="https://cdn.simpleicons.org/facebook/0866FF"
-                 alt="Facebook">
-            <h3>Facebook Marketing</h3>
-            <p>Reach more customers and promote your business.</p>
-            <a href="#services" class="extra-btn">Read More</a>
-        </div>
-
-    </div>
-
-</section>
 
 <!-- BUSINESS PLATFORMS -->
 
-<section class="extra-section">
+<section class="section platform-section">
 
     <h2>OUR BUSINESS PLATFORMS</h2>
 
-    <p>Platforms and tools used in our digital marketing work.</p>
+    <p class="subtitle">
+        Platforms and tools used in our digital marketing work.
+    </p>
 
-    <div class="extra-grid">
+    <div class="platform-grid">
 
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/google/4285F4" alt="Google">
-            <h3>Google</h3>
+        <div class="platform-card">
+            <a href="https://www.google.com/" target="_blank" rel="noopener">
+                <img src="https://cdn.simpleicons.org/google/4285F4" alt="Google">
+                <h3>Google</h3>
+            </a>
         </div>
 
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/meta/0866FF" alt="Meta">
-            <h3>Meta</h3>
+        <div class="platform-card">
+            <a href="https://www.meta.com/" target="_blank" rel="noopener">
+                <img src="https://cdn.simpleicons.org/meta/0866FF" alt="Meta">
+                <h3>Meta</h3>
+            </a>
         </div>
 
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/microsoft/5E5E5E" alt="Microsoft">
-            <h3>Microsoft</h3>
+        <div class="platform-card">
+            <a href="https://www.microsoft.com/" target="_blank" rel="noopener">
+                <img src="https://cdn.simpleicons.org/microsoft/5E5E5E" alt="Microsoft">
+                <h3>Microsoft</h3>
+            </a>
         </div>
 
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/amazon/FF9900" alt="Amazon">
-            <h3>Amazon</h3>
+        <div class="platform-card">
+            <a href="https://www.amazon.com/" target="_blank" rel="noopener">
+                <img src="https://cdn.simpleicons.org/amazon/FF9900" alt="Amazon">
+                <h3>Amazon</h3>
+            </a>
         </div>
 
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/shopify/7AB55C" alt="Shopify">
-            <h3>Shopify</h3>
+        <div class="platform-card">
+            <a href="https://www.shopify.com/" target="_blank" rel="noopener">
+                <img src="https://cdn.simpleicons.org/shopify/7AB55C" alt="Shopify">
+                <h3>Shopify</h3>
+            </a>
         </div>
 
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress">
-            <h3>WordPress</h3>
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ADVERTISING PLATFORMS -->
-
-<section class="extra-section">
-
-    <h2>OUR ADVERTISING PLATFORMS</h2>
-
-    <div class="extra-grid">
-
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/googleads/4285F4" alt="Google Ads">
-            <h3>Google Ads</h3>
-        </div>
-
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/meta/0866FF" alt="Meta Ads">
-            <h3>Meta Ads</h3>
-        </div>
-
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube">
-            <h3>YouTube</h3>
-        </div>
-
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/tiktok/000000" alt="TikTok">
-            <h3>TikTok</h3>
-        </div>
-
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp">
-            <h3>WhatsApp</h3>
-        </div>
-
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram">
-            <h3>Telegram</h3>
+        <div class="platform-card">
+            <a href="https://wordpress.org/" target="_blank" rel="noopener">
+                <img src="https://cdn.simpleicons.org/wordpress/21759B" alt="WordPress">
+                <h3>WordPress</h3>
+            </a>
         </div>
 
     </div>
 
 </section>
+
 
 <!-- INTERNATIONAL MARKETPLACE -->
 
-<section class="extra-section extra-dark">
+<section class="section">
 
     <h2>INTERNATIONAL MARKETPLACE</h2>
 
-    <p>Explore popular freelance marketplaces.</p>
+    <p class="subtitle">
+        Explore International Freelance Marketplaces
+    </p>
 
-    <div class="extra-grid">
+    <div class="marketplace-grid">
 
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/fiverr/1DBF73" alt="Fiverr">
+        <div class="marketplace-card">
+
+            <img src="https://cdn.simpleicons.org/fiverr/1DBF73" alt="Fiverr">
+
             <h3>Fiverr</h3>
-            <a href="https://www.fiverr.com/" target="_blank" rel="noopener" class="extra-btn">
+
+            <a href="https://www.fiverr.com/" target="_blank" rel="noopener">
                 Visit Fiverr
             </a>
+
         </div>
 
-        <div class="extra-card">
-            <img class="service-logo" src="https://cdn.simpleicons.org/upwork/6FDA44" alt="Upwork">
+
+        <div class="marketplace-card">
+
+            <img src="https://cdn.simpleicons.org/upwork/6FDA44" alt="Upwork">
+
             <h3>Upwork</h3>
-            <a href="https://www.upwork.com/" target="_blank" rel="noopener" class="extra-btn">
+
+            <a href="https://www.upwork.com/" target="_blank" rel="noopener">
                 Visit Upwork
             </a>
+
         </div>
 
     </div>
 
 </section>
+
 
 <!-- SOCIAL MEDIA -->
 
-<section class="extra-section">
+<section class="section">
 
     <h2>FOLLOW US</h2>
 
-    <p>Connect with A-Digital Marketing on social media.</p>
+    <p class="subtitle">
+        Connect With A-Digital Marketing
+    </p>
 
-    <div class="extra-social">
+    <div class="social-links">
 
-        <a href="YOUR_FACEBOOK_PAGE" target="_blank" aria-label="Facebook">f</a>
+        <a href="YOUR_FACEBOOK_PAGE" target="_blank" aria-label="Facebook">
+            <img src="https://cdn.simpleicons.org/facebook/0866FF" alt="Facebook">
+        </a>
 
-        <a href="YOUR_INSTAGRAM" target="_blank" aria-label="Instagram">IG</a>
+        <a href="YOUR_INSTAGRAM" target="_blank" aria-label="Instagram">
+            <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram">
+        </a>
 
-        <a href="YOUR_LINKEDIN" target="_blank" aria-label="LinkedIn">in</a>
+        <a href="YOUR_LINKEDIN" target="_blank" aria-label="LinkedIn">
+            <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn">
+        </a>
 
-        <a href="YOUR_X_PROFILE" target="_blank" aria-label="X">X</a>
+        <a href="YOUR_X_PROFILE" target="_blank" aria-label="X">
+            <img src="https://cdn.simpleicons.org/x/000000" alt="X">
+        </a>
 
-        <a href="YOUR_YOUTUBE" target="_blank" aria-label="YouTube">▶</a>
+        <a href="YOUR_YOUTUBE" target="_blank" aria-label="YouTube">
+            <img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube">
+        </a>
 
-        <a href="https://wa.me/8801325118555" target="_blank" aria-label="WhatsApp">WA</a>
+        <a href="https://wa.me/8801325118555" target="_blank" aria-label="WhatsApp">
+            <img src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp">
+        </a>
 
     </div>
 
 </section>
 
-<!-- CONTACT FORM -->
 
-<section class="extra-section" id="contact">
+<!-- CONTACT -->
+
+<section class="section" id="contact">
 
     <h2>CONTACT US</h2>
 
-    <p>Send us a message through WhatsApp.</p>
+    <p class="subtitle">
+        Send Us A Message Through WhatsApp
+    </p>
 
-    <form class="extra-form" id="contactForm">
+    <form class="contact-form" id="contactForm">
 
         <input
             type="text"
@@ -820,11 +909,11 @@ nav a:hover {
 
         <textarea
             id="contactMessage"
-            placeholder="Write your message..."
+            placeholder="Write Your Message..."
             required
         ></textarea>
 
-        <button type="submit" class="btn">
+        <button type="submit">
             Send Message on WhatsApp
         </button>
 
@@ -832,63 +921,132 @@ nav a:hover {
 
 </section>
 
+
 <!-- FACEBOOK GROUP -->
 
-<section class="extra-section">
+<section class="section">
 
     <h2>JOIN OUR FACEBOOK COMMUNITY</h2>
 
-    <p>Stay connected with our digital marketing community.</p>
+    <p class="subtitle">
+        Stay Connected With Our Community
+    </p>
 
-    <a href="YOUR_FACEBOOK_GROUP" target="_blank" class="extra-btn">
+    <a href="YOUR_FACEBOOK_GROUP"
+       target="_blank"
+       class="hero-btn">
+
         Join Facebook Group
+
     </a>
 
 </section>
 
+
+<!-- POLICY -->
+
+<section class="section" id="policy">
+
+    <h2>OUR POLICIES</h2>
+
+    <p class="subtitle">
+        Please Read Our Website Policies
+    </p>
+
+    <div class="policy-grid">
+
+        <div class="policy-card">
+            <h3>Privacy Policy</h3>
+            <p>Learn how customer information is handled.</p>
+            <a href="policy.html">Read More →</a>
+        </div>
+
+        <div class="policy-card">
+            <h3>Terms & Conditions</h3>
+            <p>Review the terms of our services.</p>
+            <a href="policy.html">Read More →</a>
+        </div>
+
+        <div class="policy-card">
+            <h3>Refund Policy</h3>
+            <p>Review our refund and cancellation conditions.</p>
+            <a href="policy.html">Read More →</a>
+        </div>
+
+    </div>
+
+</section>
+
+
 <!-- FOOTER -->
 
-<footer class="extra-footer">
+<footer>
 
-    <div class="extra-footer-grid">
+    <div class="footer-grid">
 
         <div>
+
             <h2>A-DIGITAL MARKETING</h2>
-            <p>Let's grow your brand with smart digital marketing solutions.</p>
+
+            <p>
+                Let's grow your brand with smart digital marketing solutions.
+            </p>
+
         </div>
 
+
         <div>
+
             <h3>Quick Links</h3>
+
             <a href="#home">Home</a>
-            <a href="#services">Our Services</a>
+            <a href="#services">Services</a>
             <a href="#payment">Payment</a>
-            <a href="#contact">Contact</a>
+            <a href="#policy">Policy</a>
+
         </div>
 
+
         <div>
+
+            <h3>Our Services</h3>
+
+            <a href="facebook.html">Facebook</a>
+            <a href="youtube.html">YouTube</a>
+            <a href="instagram.html">Instagram</a>
+            <a href="telegram.html">Telegram</a>
+            <a href="tiktok.html">TikTok</a>
+            <a href="website.html">Website</a>
+            <a href="dollar.html">Dollar Load</a>
+
+        </div>
+
+
+        <div>
+
             <h3>Contact</h3>
 
-            <a href="https://wa.me/8801325118555" target="_blank">
+            <a href="https://wa.me/8801325118555">
                 WhatsApp: 01325118555
             </a>
 
-            <a href="mailto:your-email@example.com">
-                Email Us
-            </a>
-        </div>
-
-        <div>
-            <h3>Address</h3>
             <p>Bangladesh</p>
+
         </div>
 
     </div>
 
+
     <div class="footer-bottom">
+
         © 2026 A-Digital Marketing. All Rights Reserved.
+
     </div>
 
 </footer>
+
+
+<!-- JAVASCRIPT -->
 
 <script>
 
@@ -899,12 +1057,17 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
     e.preventDefault();
 
     const name = document.getElementById("contactName").value.trim();
+
     const email = document.getElementById("contactEmail").value.trim();
+
     const message = document.getElementById("contactMessage").value.trim();
 
     if (!name || !email || !message) {
+
         alert("Please fill in all fields.");
+
         return;
+
     }
 
     const phone = "8801325118555";
@@ -924,7 +1087,7 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
 });
 
 
-/* 10 LANGUAGE TRANSLATION */
+/* 10 LANGUAGE SELECTOR */
 
 const translations = {
 
@@ -932,171 +1095,112 @@ const translations = {
         home: "হোম",
         services: "সার্ভিস",
         payment: "পেমেন্ট",
-        contact: "যোগাযোগ",
-        heroTitle: "A-Digital Marketing-এর সাথে আপনার ব্যবসা এগিয়ে নিন",
-        heroText: "আপনার ব্যবসার জন্য প্রফেশনাল ডিজিটাল মার্কেটিং সেবা।",
-        ourServices: "আমাদের সার্ভিস",
-        servicesTitle: "আমাদের সার্ভিসসমূহ",
-        servicesSubtitle: "প্রফেশনাল ডিজিটাল মার্কেটিং সেবা",
-        paymentTitle: "পেমেন্ট মেথড"
+        contact: "যোগাযোগ"
     },
 
     en: {
         home: "Home",
         services: "Services",
         payment: "Payment",
-        contact: "Contact",
-        heroTitle: "Grow Your Business With A-Digital Marketing",
-        heroText: "Professional Digital Marketing Solutions For Your Business.",
-        ourServices: "Our Services",
-        servicesTitle: "OUR SERVICES",
-        servicesSubtitle: "Professional Digital Marketing Services",
-        paymentTitle: "PAYMENT METHODS"
+        contact: "Contact"
     },
 
     hi: {
         home: "होम",
         services: "सेवाएं",
         payment: "भुगतान",
-        contact: "संपर्क",
-        heroTitle: "A-Digital Marketing के साथ अपना व्यवसाय बढ़ाएं",
-        heroText: "आपके व्यवसाय के लिए प्रोफेशनल डिजिटल मार्केटिंग सेवाएं।",
-        ourServices: "हमारी सेवाएं",
-        servicesTitle: "हमारी सेवाएं",
-        servicesSubtitle: "प्रोफेशनल डिजिटल मार्केटिंग सेवाएं",
-        paymentTitle: "भुगतान के तरीके"
+        contact: "संपर्क"
     },
 
     ur: {
         home: "ہوم",
         services: "سروسز",
         payment: "ادائیگی",
-        contact: "رابطہ",
-        heroTitle: "A-Digital Marketing کے ساتھ اپنا کاروبار بڑھائیں",
-        heroText: "آپ کے کاروبار کے لیے پروفیشنل ڈیجیٹل مارکیٹنگ سروسز۔",
-        ourServices: "ہماری سروسز",
-        servicesTitle: "ہماری سروسز",
-        servicesSubtitle: "پروفیشنل ڈیجیٹل مارکیٹنگ سروسز",
-        paymentTitle: "ادائیگی کے طریقے"
+        contact: "رابطہ"
     },
 
     ar: {
         home: "الرئيسية",
         services: "الخدمات",
         payment: "الدفع",
-        contact: "اتصل بنا",
-        heroTitle: "طوّر أعمالك مع A-Digital Marketing",
-        heroText: "حلول تسويق رقمي احترافية لأعمالك.",
-        ourServices: "خدماتنا",
-        servicesTitle: "خدماتنا",
-        servicesSubtitle: "خدمات التسويق الرقمي الاحترافية",
-        paymentTitle: "طرق الدفع"
+        contact: "اتصل بنا"
     },
 
     es: {
         home: "Inicio",
         services: "Servicios",
         payment: "Pagos",
-        contact: "Contacto",
-        heroTitle: "Haz crecer tu negocio con A-Digital Marketing",
-        heroText: "Soluciones profesionales de marketing digital.",
-        ourServices: "Nuestros servicios",
-        servicesTitle: "NUESTROS SERVICIOS",
-        servicesSubtitle: "Servicios profesionales de marketing digital",
-        paymentTitle: "MÉTODOS DE PAGO"
+        contact: "Contacto"
     },
 
     fr: {
         home: "Accueil",
         services: "Services",
         payment: "Paiement",
-        contact: "Contact",
-        heroTitle: "Développez votre entreprise avec A-Digital Marketing",
-        heroText: "Solutions professionnelles de marketing numérique.",
-        ourServices: "Nos services",
-        servicesTitle: "NOS SERVICES",
-        servicesSubtitle: "Services professionnels de marketing numérique",
-        paymentTitle: "MODES DE PAIEMENT"
+        contact: "Contact"
     },
 
     pt: {
         home: "Início",
         services: "Serviços",
         payment: "Pagamento",
-        contact: "Contato",
-        heroTitle: "Faça seu negócio crescer com A-Digital Marketing",
-        heroText: "Soluções profissionais de marketing digital.",
-        ourServices: "Nossos serviços",
-        servicesTitle: "NOSSOS SERVIÇOS",
-        servicesSubtitle: "Serviços profissionais de marketing digital",
-        paymentTitle: "MÉTODOS DE PAGAMENTO"
+        contact: "Contato"
     },
 
     id: {
         home: "Beranda",
         services: "Layanan",
         payment: "Pembayaran",
-        contact: "Kontak",
-        heroTitle: "Kembangkan Bisnis Anda dengan A-Digital Marketing",
-        heroText: "Solusi pemasaran digital profesional untuk bisnis Anda.",
-        ourServices: "Layanan Kami",
-        servicesTitle: "LAYANAN KAMI",
-        servicesSubtitle: "Layanan pemasaran digital profesional",
-        paymentTitle: "METODE PEMBAYARAN"
+        contact: "Kontak"
     },
 
     ms: {
         home: "Utama",
         services: "Perkhidmatan",
         payment: "Pembayaran",
-        contact: "Hubungi",
-        heroTitle: "Kembangkan Perniagaan Anda dengan A-Digital Marketing",
-        heroText: "Penyelesaian pemasaran digital profesional untuk perniagaan anda.",
-        ourServices: "Perkhidmatan Kami",
-        servicesTitle: "PERKHIDMATAN KAMI",
-        servicesSubtitle: "Perkhidmatan pemasaran digital profesional",
-        paymentTitle: "KAEDAH PEMBAYARAN"
+        contact: "Hubungi"
     }
 
 };
 
 
-function changeLanguage() {
+document.getElementById("languageSelect").addEventListener("change", function() {
 
-    const language = document.getElementById("languageSelect").value;
+    const lang = this.value;
 
-    const data = translations[language];
+    document.querySelectorAll("nav a").forEach(function(link) {
 
-    document.querySelectorAll("[data-i18n]").forEach(function(element) {
+        const key = link.getAttribute("href").replace("#","");
 
-        const key = element.getAttribute("data-i18n");
+        if (translations[lang] && translations[lang][key]) {
 
-        if (data[key]) {
-            element.textContent = data[key];
+            link.textContent = translations[lang][key];
+
         }
 
     });
 
-    document.documentElement.lang = language;
+    document.documentElement.lang = lang;
 
-    document.documentElement.dir = language === "ar" || language === "ur"
-        ? "rtl"
-        : "ltr";
+    document.documentElement.dir =
+        (lang === "ar" || lang === "ur") ? "rtl" : "ltr";
 
-    localStorage.setItem("selectedLanguage", language);
+    localStorage.setItem("selectedLanguage", lang);
 
-}
+});
 
 
-/* LOAD SAVED LANGUAGE */
+/* SAVE LANGUAGE */
 
 const savedLanguage = localStorage.getItem("selectedLanguage");
 
-if (savedLanguage && translations[savedLanguage]) {
+if (savedLanguage) {
 
     document.getElementById("languageSelect").value = savedLanguage;
 
-    changeLanguage();
+    document.getElementById("languageSelect").dispatchEvent(
+        new Event("change")
+    );
 
 }
 
