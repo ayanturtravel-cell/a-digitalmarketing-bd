@@ -1,114 +1,49 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A Digital Marketing BD - All Services</title>
+<title>A Digital Marketing BD</title>
 <style>
-*{box-sizing:border-box}body{font-family:Arial;margin:0;background:#f0f2f5;color:#222}
-.top{background:#111;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:999}
-.top b{font-size:18px}.top button{background:#fff;border:none;padding:7px 12px;border-radius:20px;font-weight:700;cursor:pointer}
-.banner{width:100%;height:220px;object-fit:cover;display:block}
-.hero{text-align:center;padding:20px;background:#fff}.hero h1{margin:5px 0}.hero p{color:#666}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}
-.card{background:#fff;border-radius:15px;padding:15px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.08)}
-.card img{width:55px;height:55px;object-fit:contain;border-radius:12px}
-.card h3{margin:8px 0 3px}.card p{margin:0;color:#666;font-size:13px}.card .price{font-size:20px;font-weight:800;color:#1877F2;margin:8px 0}
-.btn{display:block;background:#25D366;color:#fff!important;text-decoration:none;padding:11px;border-radius:25px;font-weight:800;margin-top:8px}
-.btn-blue{background:#1877F2}
-.pay{background:#fff;margin:15px;padding:18px;border-radius:15px;text-align:center}
-.pay-logos{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:12px 0}
-.pay-logos img{height:38px;object-fit:contain;background:#fff;padding:4px;border-radius:8px;border:1px solid #eee}
-.pay-num{font-size:22px;font-weight:800;letter-spacing:1px}
-.policy{text-align:center;padding:10px 15px 25px}
-.policy a{display:inline-block;background:#1877F2;color:#fff;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:700}
-.wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:9999;box-shadow:0 4px 15px rgba(0,0,0,.3)}
-.footer{text-align:center;color:#888;font-size:13px;padding:0 15px 30px}
+body{font-family:Arial;margin:0;background:#f0f2f5}.top{background:#111;color:#fff;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:999}.top button{background:#fff;border:none;padding:7px 12px;border-radius:20px;font-weight:700;cursor:pointer}
+.banner{width:100%;height:220px;object-fit:cover;display:block}.hero{text-align:center;padding:20px;background:#fff}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:15px}.card{background:#fff;border-radius:15px;padding:15px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.08);text-decoration:none;color:#222;display:block}
+.card img{width:55px;height:55px;object-fit:contain}.card h3{margin:8px 0 3px}.card p{margin:0;color:#666;font-size:13px}.price{font-size:20px;font-weight:800;color:#1877F2;margin:8px 0}.btn{display:block;background:#25D366;color:#fff!important;padding:11px;border-radius:25px;font-weight:800;margin-top:8px}
+.pay{background:#fff;margin:15px;padding:18px;border-radius:15px;text-align:center}.pay-logos{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.pay-logos img{height:38px;padding:4px;border:1px solid #eee;border-radius:8px}
+.policy{text-align:center;padding:10px 15px 25px}.policy a{display:inline-block;background:#1877F2;color:#fff;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:700}
+.wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;text-decoration:none;z-index:9999}
 </style>
 </head>
 <body>
-
 <div class="top"><b>🚀 A Digital Marketing BD</b><div><button onclick="setLang('bn')">বাংলা</button> <button onclick="setLang('en')">English</button></div></div>
 
-<!-- BANNER -->
-<img class="banner" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80" alt="Digital Marketing Banner">
+<!-- 👇 তোমার নিজের ব্যানার -->
+<img class="banner" src="banner.jpg">
 
-<div class="hero">
-<h1 id="t1">সব সার্ভিস এক জায়গায় - ১০০% Trusted</h1>
-<p id="t2">Facebook • Instagram • TikTok • YouTube • WhatsApp • Telegram • Website</p>
-<p>⭐ 5000+ Happy Customer | ⚡ Fast Delivery | 💯 Safe & Secure</p>
-</div>
+<div class="hero"><h1 id="t1">সব সার্ভিস এক জায়গায় - ১০০% Trusted</h1><p>Facebook • Instagram • TikTok • YouTube • WhatsApp • Telegram • Website</p><p>⭐ 5000+ Happy Customer | ⚡ Fast Delivery</p></div>
 
-<!-- SERVICES -->
 <div class="grid">
-<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Facebook</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-facebook">499</span></div><a class="btn" href="https://wa.me/8801325118555?text=Facebook%20Service%20Lagbe">Order Now</a></div>
-<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"><h3>Instagram</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-instagram">499</span></div><a class="btn" href="https://wa.me/8801325118555?text=Instagram%20Service%20Lagbe">Order Now</a></div>
-<div class="card"><img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg"><h3>TikTok</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-tiktok">499</span></div><a class="btn" href="https://wa.me/8801325118555?text=TikTok%20Service%20Lagbe">Order Now</a></div>
-<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg"><h3>YouTube</h3><p>Subscriber / Watch Time</p><div class="price">From ৳<span id="price-youtube">999</span></div><a class="btn" href="https://wa.me/8801325118555?text=YouTube%20Service%20Lagbe">Order Now</a></div>
-<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"><h3>WhatsApp</h3><p>Channel / Group Member</p><div class="price">From ৳<span id="price-whatsapp">499</span></div><a class="btn" href="https://wa.me/8801325118555?text=WhatsApp%20Service%20Lagbe">Order Now</a></div>
-<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"><h3>Telegram</h3><p>Member / Views</p><div class="price">From ৳<span id="price-telegram">399</span></div><a class="btn" href="https://wa.me/8801325118555?text=Telegram%20Service%20Lagbe">Order Now</a></div>
-<div class="card" style="grid-column:span 2"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png"><h3>🌐 Website Making</h3><p>Business / Shop / Portfolio Website</p><div class="price">From ৳<span id="price-web">2999</span></div><a class="btn btn-blue" href="https://wa.me/8801325118555?text=Website%20Banate%20Chai">Website Order করুন</a></div>
+<a class="card" href="facebook.html"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg"><h3>Facebook</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-facebook">499</span></div><span class="btn">View Packages →</span></a>
+<a class="card" href="instagram.html"><img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"><h3>Instagram</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-instagram">499</span></div><span class="btn">View Packages →</span></a>
+<a class="card" href="tiktok.html"><img src="https://upload.wikimedia.org/wikipedia/en/a/a9/TikTok_logo.svg"><h3>TikTok</h3><p>Follower / Like / Views</p><div class="price">From ৳<span id="price-tiktok">499</span></div><span class="btn">View Packages →</span></a>
+<a class="card" href="youtube.html"><img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg"><h3>YouTube</h3><p>Subscriber / Watch Time</p><div class="price">From ৳<span id="price-youtube">999</span></div><span class="btn">View Packages →</span></a>
+<a class="card" href="whatsapp.html"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"><h3>WhatsApp</h3><p>Channel / Group Member</p><div class="price">From ৳<span id="price-whatsapp">499</span></div><span class="btn">View Packages →</span></a>
+<a class="card" href="telegram.html"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"><h3>Telegram</h3><p>Member / Views</p><div class="price">From ৳<span id="price-telegram">399</span></div><span class="btn">View Packages →</span></a>
+<a class="card" href="web.html" style="grid-column:span 2"><h3>🌐 Website Making</h3><p>Business / Shop / Portfolio</p><div class="price">From ৳<span id="price-web">2999</span></div><span class="btn" style="background:#1877F2">View Packages →</span></a>
 </div>
 
-<!-- PAYMENT -->
-<div class="pay">
-<h2 id="t3">💳 Payment Method</h2>
-<p>Send Money - bKash / Nagad / Rocket</p>
+<div class="pay"><h2>💳 Payment Method</h2><p>bKash / Nagad / Rocket - একই নাম্বার</p>
 <div class="pay-logos">
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/BKash_Logo.png" alt="bKash">
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Nagad_Logo.png" alt="Nagad">
-<img src="https://seeklogo.com/images/R/rocket-logo-7B7B0C3B2E-seeklogo.com.png" alt="Rocket">
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa">
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
-</div>
-<div class="pay-num">📱 01325-118555</div>
-<p style="color:#666">bKash / Nagad / Rocket - একই নাম্বার<br>পেমেন্ট করে স্ক্রিনশট WhatsApp এ পাঠান</p>
-<a class="btn" href="https://wa.me/8801325118555?text=Payment%20Korechi%2C%20Screenshot%20Pathalam">✅ পেমেন্ট করেছি - WhatsApp করুন</a>
-</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/BKash_Logo.png"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Nagad_Logo.png"><img src="https://seeklogo.com/images/R/rocket-logo-7B7B0C3B2E-seeklogo.com.png"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg">
+</div><h2>📱 01325-118555</h2><a class="btn" href="https://wa.me/8801325118555">✅ পেমেন্ট করেছি - WhatsApp করুন</a></div>
 
-<!-- POLICY BUTTON -->
-<div class="policy">
-<a href="policy.html">📋 Privacy Policy | Terms | Refund Policy</a>
-</div>
-
-<div class="footer">© 2026 A Digital Marketing BD | WhatsApp: 01325-118555 | All Rights Reserved</div>
-
-<a class="wa" href="https://wa.me/8801325118555?text=Assalamualaikum%20A%20Digital%20Marketing%20BD">💬</a>
-
-<script>
-function setLang(l){
- if(l=='en'){
-  document.getElementById('t1').innerText='All Services In One Place - 100% Trusted';
-  document.getElementById('t2').innerText='Facebook • Instagram • TikTok • YouTube • WhatsApp • Telegram • Website';
-  document.getElementById('t3').innerText='💳 Payment Method';
- } else {
-  document.getElementById('t1').innerText='সব সার্ভিস এক জায়গায় - ১০০% Trusted';
-  document.getElementById('t2').innerText='Facebook • Instagram • TikTok • YouTube • WhatsApp • Telegram • Website';
-  document.getElementById('t3').innerText='💳 Payment Method';
- }
-}
-</script>
-
-<!-- 🔥 LIVE PRICE FROM ADMIN -->
+<div class="policy"><a href="policy.html">📋 Privacy Policy | Terms | Refund Policy</a></div>
+<a class="wa" href="https://wa.me/8801325118555">💬</a>
+<script>function setLang(l){ if(l=='en'){document.getElementById('t1').innerText='All Services In One Place - 100% Trusted'} else {document.getElementById('t1').innerText='সব সার্ভিস এক জায়গায় - ১০০% Trusted'} }</script>
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js";
 import { getDatabase, ref, onValue } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js";
-const firebaseConfig = {
-  apiKey: "AIzaSyA0ssLPZJTHnMojfVjwrReK87tPceAIgaQ",
-  authDomain: "a-digital-marketing.firebaseapp.com",
-  databaseURL: "https://a-digital-marketing-default-rtdb.firebaseio.com",
-  projectId: "a-digital-marketing",
-  storageBucket: "a-digital-marketing.firebasestorage.app",
-  messagingSenderId: "43578485394",
-  appId: "1:43578485394:web:65316a7f0b95def417544b",
-  measurementId: "G-WJT0FX3EMN"
-};
-const app = initializeApp(firebaseConfig);
-const db = getDatabase(app);
-onValue(ref(db, 'prices/'), (snap)=>{
-  let p = snap.val(); if(!p) return;
-  ['facebook','instagram','tiktok','youtube','whatsapp','telegram','web'].forEach(k=>{
-    let el=document.getElementById('price-'+k); if(el) el.innerText=p[k];
-  });
-});
+const firebaseConfig={apiKey:"AIzaSyA0ssLPZJTHnMojfVjwrReK87tPceAIgaQ",authDomain:"a-digital-marketing.firebaseapp.com",databaseURL:"https://a-digital-marketing-default-rtdb.firebaseio.com",projectId:"a-digital-marketing",storageBucket:"a-digital-marketing.firebasestorage.app",messagingSenderId:"43578485394",appId:"1:43578485394:web:65316a7f0b95def417544b",measurementId:"G-WJT0FX3EMN"};
+const app=initializeApp(firebaseConfig);const db=getDatabase(app);
+onValue(ref(db,'prices/'),(s)=>{let p=s.val();if(!p)return;['facebook','instagram','tiktok','youtube','whatsapp','telegram','web'].forEach(k=>{let e=document.getElementById('price-'+k);if(e)e.innerText=p[k]})});
 </script>
 </body>
 </html>
