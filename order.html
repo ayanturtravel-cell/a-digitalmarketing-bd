@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Place Order - A-Digital Marketing</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial,sans-serif;background:#f5f7fb;color:#172033}a{text-decoration:none}
+.header{background:linear-gradient(120deg,#061a3c,#0759a8);color:#fff;padding:30px 20px;text-align:center}.header h1{font-size:24px}
+.back{padding:12px 5%}.back a{color:#0878e8;font-weight:bold}
+.box{max-width:550px;margin:auto;padding:10px 4% 40px}
+.card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 5px 20px rgba(0,0,0,.07);margin-bottom:16px}.card h3{margin-bottom:10px}.card p{font-size:14px;color:#555;line-height:1.7}
+input,select,textarea{width:100%;padding:13px;margin-bottom:12px;border:1px solid #dbe2ea;border-radius:8px;font-size:14px;font-family:Arial}textarea{min-height:80px}
+label{font-weight:bold;font-size:13px;display:block;margin-bottom:6px}
+.submit{width:100%;background:#0878e8;color:#fff;padding:14px;border:none;border-radius:8px;font-weight:900;font-size:15px;cursor:pointer}
+.success{display:none;background:#e6f9ed;border:1px solid #12a85a;padding:18px;border-radius:12px;text-align:center}.success h3{color:#12a85a;margin-bottom:8px}.success a{display:inline-block;margin-top:12px;background:#071a36;color:#fff;padding:10px 20px;border-radius:8px;font-weight:bold}
+.pay-note{background:#fff2d6;padding:12px;border-radius:8px;font-size:13px;line-height:1.7;margin-bottom:12px}
+</style>
+</head>
+<body>
+<div class="header"><h1>Place Your Order</h1><p>A-Digital Marketing</p></div>
+<div class="back"><a href="index.html">← Back to Home</a></div>
+<div class="box">
+<div class="card"><h3>Selected Package</h3><p id="packageName" style="font-weight:900;color:#0878e8;font-size:16px">Loading...</p><p id="packagePrice"></p></div>
+<div class="pay-note"><b>Payment:</b> আগে bKash / Nagad / Rocket / Visa / MasterCard দিয়ে পেমেন্ট করো, তারপর নিচে TrxID দাও।<br><b>bKash:</b> 01325118555 (Send Money)</div>
+<form id="orderForm" class="card">
+<label>Your Full Name *</label><input type="text" id="oName" placeholder="Your Name" required>
+<label>Mobile Number *</label><input type="tel" id="oPhone" placeholder="01XXXXXXXXX" required>
+<label>Your Page / Channel / Profile Link *</label><input type="url" id="oLink" placeholder="https://facebook.com/yourpage" required>
+<label>Payment Method *</label>
+<select id="oPay" required><option value="">Select Payment Method</option><option value="bKash">bKash</option><option value="Nagad">Nagad</option><option value="Rocket">Rocket</option><option value="Visa">Visa</option><option value="MasterCard">MasterCard</option><option value="Dollar">Dollar</option></select>
+<label>Transaction ID (TrxID) *</label><input type="text" id="oTrx" placeholder="Ex: 9KX7..." required>
+<label>Note (Optional)</label><textarea id="oNote" placeholder="Any message..."></textarea>
+<button class="submit" type="submit">Confirm Order → Go to Admin</button>
+<div id="msg" style="margin-top:10px;font-weight:bold"></div>
+</form>
+<div class="success" id="successBox"><h3>✅ Order Placed Successfully!</h3><p>Your order has been sent to Admin. Admin will contact you soon.</p><p style="margin-top:8px;font-size:13px">Order ID: <b id="orderId"></b></p><a href="index.html">Back to Home</a> <a href="admin.html" style="background:#12a85a">View Admin</a></div>
+</div>
+<script>
+const params=new URLSearchParams(location.search);
+const pkg=params.get("p")||"General Order";const price=params.get("price")||"";
+document.getElementById("packageName").textContent=pkg;
+document.getElementById("packagePrice").textContent=price;
+document.getElementById("orderForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const name=document.getElementById("oName").value.trim();const phone=document.getElementById("oPhone").value.trim();const link=document.getElementById("oLink").value.trim();const pay=document.getElementById("oPay").value;const trx=document.getElementById("oTrx").value.trim();const note=document.getElementById("oNote").value.trim();const msg=document.getElementById("msg");
+ if(!name||!phone||!link||!pay||!trx){msg.style.color="red";msg.textContent="সব ঘর পূরণ করো।";return;}
+ const clean=phone.replace(/[\s-]/g,"");
+ if(!/^(?:\+?8801|01)[3-9]\d{8}$/.test(clean)){msg.style.color="red";msg.textContent="সঠিক মোবাইল নম্বর দাও।";return;}
+ const orders=JSON.parse(localStorage.getItem("adigital_orders")||"[]");
+ const order={id:"AD-"+Date.now().toString().slice(-6),package:pkg,price:price,name:name,phone:clean,link:link,pay:pay,trx:trx,note:note,status:"New",date:new Date().toLocaleString("bn-BD")};
+ orders.push(order);localStorage.setItem("adigital_orders",JSON.stringify(orders));
+ document.getElementById("orderForm").style.display="none";document.getElementById("successBox").style.display="block";document.getElementById("orderId").textContent=order.id;
+});
+</script>
+</body>
+</html>
